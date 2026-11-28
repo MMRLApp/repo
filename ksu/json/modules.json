@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795876774.873
+    "timestamp": 1795906927.134
   },
   "modules": [
     {
@@ -247,7 +247,7 @@
       "size": 1407652,
       "permissions": [],
       "features": {},
-      "stars": 107,
+      "stars": 109,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -833,7 +833,7 @@
       "size": 3174952,
       "permissions": [],
       "features": {},
-      "stars": 32,
+      "stars": 33,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1075,7 +1075,7 @@
       "size": 2208,
       "permissions": [],
       "features": {},
-      "stars": 129,
+      "stars": 130,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792015008,
@@ -1974,8 +1974,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v5.0",
-      "versionCode": 215,
+      "version": "v5.0.1",
+      "versionCode": 217,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -1990,8 +1990,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1795873930,
-      "size": 3444,
+      "timestamp": 1795878524,
+      "size": 3456,
       "permissions": [],
       "features": {},
       "stars": 74,
@@ -2026,6 +2026,14 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0/magic_v2ray-v5.0-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.md",
           "size": 3444
+        },
+        {
+          "timestamp": 1795878524,
+          "version": "v5.0.1",
+          "versionCode": 217,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0.1/magic_v2ray-v5.0.1-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.1.md",
+          "size": 3456
         }
       ]
     },
@@ -3017,8 +3025,8 @@
     {
       "id": "sidewire",
       "name": "sidewire",
-      "version": "1.1.0",
-      "versionCode": 36,
+      "version": "1.2.0",
+      "versionCode": 37,
       "author": "mzggr0914",
       "description": "native bridge for controlling rooted Android devices from Windows, macOS, or Linux. It does not rely on ADB.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/README.md",
@@ -3028,8 +3036,8 @@
         "tools"
       ],
       "added": 1792763658,
-      "timestamp": 1795144711.071,
-      "size": 1178399,
+      "timestamp": 1795881176,
+      "size": 1212305,
       "permissions": [],
       "features": {},
       "stars": 48,
@@ -3088,6 +3096,14 @@
           "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.1.0/SideWire-KernelSU-v1.1.0-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.1.0.md",
           "size": 1178399
+        },
+        {
+          "timestamp": 1795881176,
+          "version": "1.2.0",
+          "versionCode": 37,
+          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.2.0.md",
+          "size": 1212305
         }
       ]
     },
@@ -3153,7 +3169,7 @@
       "size": 30505,
       "permissions": [],
       "features": {},
-      "stars": 8,
+      "stars": 9,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793207635,
@@ -3209,7 +3225,7 @@
       "size": 155681,
       "permissions": [],
       "features": {},
-      "stars": 37,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -3337,7 +3353,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 20,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -3394,8 +3410,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.0-10163",
-      "versionCode": 10163,
+      "version": "v0.5.0-10165",
+      "versionCode": 10165,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -3406,28 +3422,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1794095268,
-      "timestamp": 1795826123,
-      "size": 3597856,
+      "added": 1794105735,
+      "timestamp": 1795878030,
+      "size": 3687074,
       "permissions": [],
       "features": {},
-      "stars": 162,
+      "stars": 165,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794095268,
+        "added": 1794105735,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794095268,
-          "version": "v0.4.0-10145",
-          "versionCode": 10145,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42426535128/YukiZygisk-v0.4.0-10145-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10145.md",
-          "size": 3391702
-        },
         {
           "timestamp": 1794105735,
           "version": "v0.4.0-10146",
@@ -3499,6 +3507,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46088250765/YukiZygisk-v0.5.0-10163-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10163.md",
           "size": 3597856
+        },
+        {
+          "timestamp": 1795878030,
+          "version": "v0.5.0-10165",
+          "versionCode": 10165,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10165.md",
+          "size": 3687074
         }
       ]
     },

@@ -1,6 +1,6 @@
 # SideWire
 
-[한국어](https://github.com/mzggr0914/sidewire/blob/750c21b8afc310e15efaf1ab346b59913580a37d/README.ko.md)
+[한국어](https://github.com/mzggr0914/sidewire/blob/a209c8a128373c6b3f9d57bdcde4af8ee98b3f49/README.ko.md)
 
 KernelSU Module URL: [https://modules.kernelsu.org/en/modules/sidewire/](https://modules.kernelsu.org/en/modules/sidewire/)
 
@@ -75,9 +75,7 @@ sidewire exec --as root id
 
 ```
 
-Interactive shells use the Android shell's line editing, history, and Tab completion.
-On Windows, this also keeps pasted input and shell prompts in the same output stream.
-The `--raw` option remains available for compatibility and uses the same interactive mode.
+On Windows Terminal, protocol 1.4 peers edit ordinary command lines locally and hand input back to Android for programs, password reads and continuations. Tab completes against the device. Use `sidewire shell --raw` for native remote editing. While a network shell is open, the device holds a partial wake lock and sends short activity frames. Closing the last shell releases the lock.
 
 ## Android clipboard
 
@@ -122,7 +120,7 @@ Secure mode uses SPAKE2 for the short-lived pairing PIN and Noise for authentica
 
 Plaintext mode exists for trusted development networks, but both sides must explicitly opt into it. Secure connections never silently downgrade.
 
-See [SECURITY.md](https://github.com/mzggr0914/sidewire/blob/750c21b8afc310e15efaf1ab346b59913580a37d/SECURITY.md) for vulnerability reporting.
+See [SECURITY.md](https://github.com/mzggr0914/sidewire/blob/a209c8a128373c6b3f9d57bdcde4af8ee98b3f49/SECURITY.md) for vulnerability reporting.
 
 ## Building
 
@@ -162,8 +160,8 @@ cargo test --workspace
 
 ```
 
-The wire protocol is currently `1.2` with capability negotiation for optional features.
+The wire protocol is currently `1.4` with capability negotiation for optional features.
 
 ## License
 
-GNU General Public License v3.0 (`GPL-3.0-only`). See [LICENSE](https://github.com/mzggr0914/sidewire/blob/750c21b8afc310e15efaf1ab346b59913580a37d/LICENSE).
+GNU General Public License v3.0 (`GPL-3.0-only`). See [LICENSE](https://github.com/mzggr0914/sidewire/blob/a209c8a128373c6b3f9d57bdcde4af8ee98b3f49/LICENSE).
