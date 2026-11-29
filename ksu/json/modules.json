@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795925767.383
+    "timestamp": 1795963216.777
   },
   "modules": [
     {
@@ -111,7 +111,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 8,
+      "stars": 10,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -1233,7 +1233,7 @@
       "size": 101044,
       "permissions": [],
       "features": {},
-      "stars": 1,
+      "stars": 2,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793104276,
@@ -1502,7 +1502,7 @@
       "size": 424059,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794746772,
@@ -1853,7 +1853,7 @@
       "size": 27300879,
       "permissions": [],
       "features": {},
-      "stars": 45,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792255814,
@@ -2461,7 +2461,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1489,
+      "stars": 1495,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -2900,7 +2900,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 178,
+      "stars": 180,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3396,7 +3396,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 67,
+      "stars": 66,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -3642,8 +3642,8 @@
     {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (595-9857c07-release)",
-      "versionCode": 595,
+      "version": "v13.5.4.3 (596-dfbb97c-release)",
+      "versionCode": 596,
       "author": "XiaoTong, RikkaW, Sui Contributors",
       "description": "Fork by XiaoTong. Modern super user interface implementation on Android.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/README.md",
@@ -3657,28 +3657,20 @@
         "sui",
         "zygisk"
       ],
-      "added": 1793949381,
-      "timestamp": 1795757906,
-      "size": 1608246,
+      "added": 1794077621,
+      "timestamp": 1795954124,
+      "size": 1608430,
       "permissions": [],
       "features": {},
       "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1793949381,
+        "added": 1794077621,
         "source": "https://github.com/XiaoTong6666/zygisk-sui",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1793949381,
-          "version": "v13.5.4.3 (576-3af0920-release)",
-          "versionCode": 576,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v576-3af0920/Sui-v13.5.4.3_576-3af0920-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__576-3af0920-release_.md",
-          "size": 1452547
-        },
         {
           "timestamp": 1794077621,
           "version": "v13.5.4.3 (577-c5cbf06-release)",
@@ -3750,6 +3742,14 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v595-9857c07/Sui-v13.5.4.3_595-9857c07-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__595-9857c07-release_.md",
           "size": 1608246
+        },
+        {
+          "timestamp": 1795954124,
+          "version": "v13.5.4.3 (596-dfbb97c-release)",
+          "versionCode": 596,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__596-dfbb97c-release_.md",
+          "size": 1608430
         }
       ]
     },
