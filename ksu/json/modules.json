@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795906927.134
+    "timestamp": 1795925767.383
   },
   "modules": [
     {
@@ -170,7 +170,7 @@
       "size": 171514,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794060061,
@@ -297,7 +297,7 @@
       "size": 4027697,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -472,7 +472,7 @@
       "size": 5622549,
       "permissions": [],
       "features": {},
-      "stars": 74,
+      "stars": 76,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -751,7 +751,7 @@
       "size": 11548251,
       "permissions": [],
       "features": {},
-      "stars": 442,
+      "stars": 443,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -914,7 +914,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 930,
+      "stars": 932,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1930,13 +1930,13 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/d03aff7290c7f834.png",
       "added": 1792146836,
-      "timestamp": 1795855770.867,
+      "timestamp": 1795917236.346,
       "size": 5854640,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 641,
+      "stars": 643,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -1974,8 +1974,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v5.0.1",
-      "versionCode": 217,
+      "version": "v5.1",
+      "versionCode": 219,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -1990,8 +1990,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1795878524,
-      "size": 3456,
+      "timestamp": 1795920976,
+      "size": 3447,
       "permissions": [],
       "features": {},
       "stars": 74,
@@ -2034,6 +2034,14 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0.1/magic_v2ray-v5.0.1-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.1.md",
           "size": 3456
+        },
+        {
+          "timestamp": 1795920976,
+          "version": "v5.1",
+          "versionCode": 219,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.1/magic_v2ray-v5.1-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.1.md",
+          "size": 3447
         }
       ]
     },
@@ -2568,7 +2576,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 752,
+      "stars": 757,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3654,7 +3662,7 @@
       "size": 1608246,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793949381,
