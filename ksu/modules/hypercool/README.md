@@ -116,7 +116,7 @@ Everything is configured via WebUI and applied on the next boot. Only lightweigh
 
 - UI blur off and cooler charging
 
-- Heat guard (experimental): lower refresh rate and big-core limit while the battery is hot
+- Heat guard: lower refresh rate and big-core limit while the battery is hot; can also hold the busiest background apps, stop app optimizing on the charger and turn on Battery Saver with the screen off
 
 - Pause / bypass charging when hot, at a level or while gaming (charging switch, 0 mA current limit or charger input off; Qualcomm and MediaTek), battery temperature warning that names the busiest app
 
@@ -134,29 +134,31 @@ Everything is configured via WebUI and applied on the next boot. Only lightweigh
 
 - Hibernate background apps a few minutes after the screen goes off (Protected, default and in-use apps are skipped), plus Hibernate apps now on Home
 
-- Screen-off drain check: drain per screen-off, alert when high, and the app that kept the phone awake
+- Screen-off drain check: drain per screen-off, time really asleep, alert when high, and the app that kept the phone awake
+
+- Wake lock hunter and alarm hunter: apps that keep the phone awake or wake it too often are held back
 
 - F2FS cleanup and app optimization (dex2oat) once a week with the screen off
 
-- Battery history: 48 h chart of level, temperature and screen-on / screen-off drain
+- Battery history: 48 h chart of level, temperature and screen-on / screen-off drain, hours at 40 / 45 °C, capacity measured from charges
 
 **Apps**
 
 - Keep important apps alive, restrict other user apps
 
-- Block apps in background, disable apps
+- Block apps in background (exact alarms too, if you want), disable apps, hibernate never-used apps
 
 **Battery drain (system)**
 
-- Cached app freezer, aggressive Doze, GMS Doze, App Standby
+- Cached app freezer, aggressive Doze, fewer alarms in Doze, GMS Doze, App Standby, Android background drain monitor, clean the not-optimized list
 
-- Wi-Fi / BT scanning off, limited background location, network standby saving
+- Wi-Fi / BT scanning off, Fast Pair scanning off, slower Bluetooth scans with the screen off, limited background location, network standby saving
 
 - Less stats, logging and telemetry; analytics, ad packages and Joyose off
 
 **Long battery**
 
-- Stronger Battery Saver with auto level, screen dimming, Smart Pixels
+- Stronger Battery Saver with auto level, night Battery Saver, staged low-battery mode, screen dimming, Smart Pixels
 
 - Refresh rate cap, adaptive refresh rate, lower rate for chosen apps, animation scale, lower screen resolution
 
@@ -236,6 +238,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/1449515501023d340890858caa9950fee4fd6d32/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/e3ff2ba86925f0256c1d54a327be1015be95a649/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).
