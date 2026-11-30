@@ -1,8 +1,9 @@
-![](/assets/5c50ecbf7b90d900.png)
+![](/assets/1e70326bfe6b485a.jpg)
 
   ![](/assets/d9b69f00f36c268e.svg)
   ![](/assets/9d047b7163230935.svg)
-  ![](/assets/ec17c291fa743cb0.svg)
+  ![](/assets/d5232c357001ad23.svg)
+  ![](/assets/6ccc1f466d3b9eac.svg)
 
 ## Overview
 
@@ -164,6 +165,9 @@ immediately:
 
 ## Installation
 
+**Requirements:** Android 10 (API 29) or newer, with Magisk / KernelSU / APatch.
+**Deprecation notice:** Support for Android 10–11 (API 29–30) is **deprecated** and may be dropped in a future release. Android 12+ (API 31+) is recommended for full Material You, blur effects, and long-term support.
+
 Magisk module — install through your root manager (KernelSU /
 Magisk):
 
@@ -227,5 +231,5 @@ Game Preload
 ## License
 
 This project is licensed under the **Apache License, Version 2.0** —
-see [LICENSE](https://github.com/Liliya2727/AZenith/blob/4f96533305572302d5bf333432d85f441b4b8629/LICENSE) for the full text and [NOTICE.md](https://github.com/Liliya2727/AZenith/blob/4f96533305572302d5bf333432d85f441b4b8629/NOTICE.md)
+see [LICENSE](https://github.com/Liliya2727/AZenith/blob/f0a1fcf919c0f855b4266647e7041b954ac4b3f7/LICENSE) for the full text and [NOTICE.md](https://github.com/Liliya2727/AZenith/blob/f0a1fcf919c0f855b4266647e7041b954ac4b3f7/NOTICE.md)
 for third-party notices.

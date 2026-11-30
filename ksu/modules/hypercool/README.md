@@ -1,190 +1,148 @@
 # HyperCool - Heat & Battery Fix
 
-![](/assets/c0f56903a89ab462.jpg)
+  ![](/assets/ca24631f40f70972.jpg)
 
-KernelSU / Magisk module for Qualcomm and MediaTek phones. Less heat, less battery drain, longer battery life.
-Focused on battery life, not peak performance.
-
-  [![](/assets/9f1f44d58ac3c0b0.svg)](https://github.com/yudharn/HyperCool/releases)
-  [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
+  [![](/assets/54f12148827eaa1f.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/7f2044c5833131c0.svg)](https://github.com/yudharn/HyperCool/releases)
   ![](/assets/f00e750980c4236b.svg)
-  [![](/assets/9e6b3c9baee2b26e.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
-Everything is configured via WebUI and applied on the next boot. Only lightweight keepers run in the background, and only when enabled.
+  KernelSU / Magisk module for Qualcomm and MediaTek phones.
 
-## Screenshots
+  Less heat while you game and charge, less drain while the screen is off.
 
-  
-    
-      ![](/assets/1300e645013e74b2.png)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/7b6f7e76089a9922ae8e22fe562449571ce07fa0/docs/hypercool-showcase.gif)
 
-      **Home**
-    
-    
-      ![](/assets/d6f2539cbceda4fc.png)
+HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
-      **Heat control**
-    
-    
-      ![](/assets/8118b2c0563103da.png)
+## Install
 
-      **Battery drain (kernel)**
-    
-  
-  
-    
-      ![](/assets/40c705d6a44b1e3c.png)
+- Download the zip from [Releases](https://github.com/yudharn/HyperCool/releases/latest).
 
-      **Protected apps**
-    
-    
-      ![](/assets/2f8e4ddf39963286.png)
+- Flash it in KernelSU, KernelSU Next, APatch or Magisk, then reboot.
 
-      **Battery calibration**
-    
-    
-      ![](/assets/e34564357902e16e.png)
+- Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-      **Long battery**
-    
-  
-  
-    
-      ![](/assets/220787f992830f27.png)
-
-      **Advanced**
-    
-    
-      ![](/assets/532c49587c4ebbe4.png)
-
-      **Extra kernel tuning**
-    
-    
-      ![](/assets/d5a3c4a80d343cb6.png)
-
-      **RAM management**
-    
-  
-  
-    
-      ![](/assets/16a0be75da31d17f.png)
-
-      **Google services**
-    
-    
-      ![](/assets/d8e8463c91e54408.png)
-
-      **Storage**
-    
-    
-      ![](/assets/74ec72f4f19a4a5f.png)
-
-      **App cache**
-    
-  
-  
-    
-      ![](/assets/3347687bf3716f0f.png)
-
-      **Tools**
-    
-    
-      ![](/assets/bda66521b1ec297d.png)
-
-      **Extra power saving**
-    
-    
-      ![](/assets/8a861d6bc183ba1d.png)
-
-      **Battery drain (system)**
-    
-  
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/7b6f7e76089a9922ae8e22fe562449571ce07fa0/CHANGELOG.md).
 
 ## Features
 
-`Every feature has its own switch in the WebUI. Changes apply at boot; turning a feature off (or uninstalling) restores the original values. Unsupported features are skipped.`
+**Heat and charging**
 
-**Heat control**
+- Heat guard: lower big-core limit and refresh rate while the battery is hot; can also hold the busiest background apps, stop app optimizing on the charger and turn on Battery Saver with the screen off
 
-- Big / little core, GPU and memory bus frequency caps (with lock), GPU power collapse
+- Pause / bypass charging when hot, at a level or while gaming (Qualcomm and MediaTek), cooler charging with a current limit
 
-- Calmer CPU governor (WALT / schedutil), kernel touch boost off
+- Battery temperature warning that names the busiest app
 
-- Background apps on little cores, prime core parking (Qualcomm)
+- Game battery mode: Android Game Mode with your own FPS cap and render resolution
 
-- CPU keeper: puts the caps back when the ROM undoes them
+**CPU and GPU**
 
-- UI blur off and cooler charging
+- Big / little core, GPU and memory bus caps (with lock), GPU power collapse
 
-- Heat guard: lower refresh rate and big-core limit while the battery is hot; can also hold the busiest background apps, stop app optimizing on the charger and turn on Battery Saver with the screen off
+- Calmer CPU governor (WALT / schedutil), touch boost off, background apps on little cores, prime core parking (Qualcomm)
 
-- Pause / bypass charging when hot, at a level or while gaming (charging switch, 0 mA current limit or charger input off; Qualcomm and MediaTek), battery temperature warning that names the busiest app
+- CPU keeper puts the caps back when the ROM undoes them
 
-- Game battery mode: Android Game Mode with a 60 FPS cap and lower render resolution for games
+**Screen off**
 
-**Battery drain (kernel)**
+- Adaptive screen-off profile, deep CPU sleep, UFS power saving
 
-- Adaptive screen-off power profile, deep CPU sleep, UFS power saving
+- Keep Wi-Fi on; Location / Bluetooth, mobile data / NFC and 5G off after a few minutes (back at screen-on)
 
-- Fewer writeback wakeups, kernel debug off, kernel wakelock blocker
+- Hibernate background apps a few minutes after screen-off (protected, default and in-use apps skipped)
 
-- Screen-off: keep Wi-Fi on, Location / Bluetooth off, mobile data / NFC off (back on at screen-on)
+- Wake lock hunter and alarm hunter
 
-- 5G off (4G kept) during screen-off and / or while Heat guard cools the phone
-
-- Hibernate background apps a few minutes after the screen goes off (Protected, default and in-use apps are skipped), plus Hibernate apps now on Home
-
-- Screen-off drain check: drain per screen-off, time really asleep, alert when high, and the app that kept the phone awake
-
-- Wake lock hunter and alarm hunter: apps that keep the phone awake or wake it too often are held back
-
-- F2FS cleanup and app optimization (dex2oat) once a week with the screen off
-
-- Battery history: 48 h chart of level, temperature and screen-on / screen-off drain, hours at 40 / 45 °C, capacity measured from charges
+- F2FS cleanup and app optimization once a week
 
 **Apps**
 
 - Keep important apps alive, restrict other user apps
 
-- Block apps in background (exact alarms too, if you want), disable apps, hibernate never-used apps
+- Block apps in the background (exact alarms too, if you want), disable apps, hibernate never-used apps
 
-**Battery drain (system)**
+**Standby drain**
 
-- Cached app freezer, aggressive Doze, fewer alarms in Doze, GMS Doze, App Standby, Android background drain monitor, clean the not-optimized list
+- Cached app freezer, aggressive Doze, fewer alarms in Doze, GMS Doze, App Standby, Android's drain monitor, clean the not-optimized list
 
-- Wi-Fi / BT scanning off, Fast Pair scanning off, slower Bluetooth scans with the screen off, limited background location, network standby saving
+- Wi-Fi / Bluetooth scanning off, Fast Pair off, slower screen-off Bluetooth scans, limited background location
 
 - Less stats, logging and telemetry; analytics, ad packages and Joyose off
 
-**Long battery**
+**Battery Saver and screen**
 
-- Stronger Battery Saver with auto level, night Battery Saver, staged low-battery mode, screen dimming, Smart Pixels
+- Stronger Battery Saver with auto level, night Battery Saver, staged low-battery mode, screen dimming
 
-- Refresh rate cap, adaptive refresh rate, lower rate for chosen apps, animation scale, lower screen resolution
+- Refresh rate cap, adaptive refresh rate, lower rate for chosen apps, Smart Pixels, animation scale, lower resolution
 
 **Extras**
 
-- Scheduler, I/O and common kernel tuning, balanced system defaults, MiGT / Metis off
-
-- Faster network connections (TCP / BBR; for speed, not battery)
+- Scheduler, I/O and kernel tuning, balanced system defaults, MiGT / Metis / perfmgr off
 
 - RAM optimizer, multitasking profile, ZRAM size and compression
 
-- GMS ads / analytics freeze, log cleanup, vendor diagnostics off
+- Faster network connections (TCP / BBR, for speed rather than battery)
 
-- Kernel power saving, Energy Aware Scheduler (C-state aware), idle USB / I2C / SPI power saving
-
-- Fewer background jobs, compact background apps when RAM is low
-
-- Auto app cache clean, on-demand app optimization, leftover app folder cleanup, boot notification
+- Auto app cache clean, fewer background jobs, compact background apps when RAM is low
 
 **Home**
 
-- Search, Recent activity and Keeper status
+- Quick presets: Recommended, Max battery, Cool gaming, Custom
 
-- Idle drain, battery check, battery history and battery calibration
+- Recent activity, keeper status, search
 
-- Top battery use, Wake sources (with the apps holding wake locks), CPU use now
+- Battery check, battery history, idle drain, top battery use, wake sources, CPU use now, battery calibration
+
+- Bug report in one tap
+
+## Screenshots
+
+  
+    
+      ![](/assets/21f45b1a781334f1.jpg)
+
+      **Home**
+    
+    
+      ![](/assets/a69a6bfa0a83d2b1.jpg)
+
+      **Quick presets**
+    
+    
+      ![](/assets/8f1507efd57c16fd.jpg)
+
+      **Heat and charging**
+    
+    
+      ![](/assets/2e6bd70d388bca90.jpg)
+
+      **CPU and GPU**
+    
+  
+  
+    
+      ![](/assets/9591a1c32bc80487.jpg)
+
+      **Battery health**
+    
+    
+      ![](/assets/0d919c35225c1d49.jpg)
+
+      **Storage and app cache**
+    
+    
+      ![](/assets/a1cf2240a0685c81.jpg)
+
+      **App cache**
+    
+    
+      ![](/assets/95b84f6554dc2e4b.jpg)
+
+      **Apps**
+    
+  
 
 ## Requirements
 
@@ -200,9 +158,9 @@ Everything is configured via WebUI and applied on the next boot. Only lightweigh
 
 - `/data/adb/hypercool/status.conf` last boot result
 
-- `/data/adb/hypercool/boot.log` log
+- `/data/adb/hypercool/boot.log` boot log
 
-- `sh /data/adb/hypercool/restore.sh --all` restore every system change by hand
+- `sh /data/adb/hypercool/restore.sh --all` puts every system change back by hand
 
 ## Credits
 
@@ -238,6 +196,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/e3ff2ba86925f0256c1d54a327be1015be95a649/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/7b6f7e76089a9922ae8e22fe562449571ce07fa0/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).
