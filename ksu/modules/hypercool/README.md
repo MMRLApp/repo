@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/7b6f7e76089a9922ae8e22fe562449571ce07fa0/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/1ebf772227af7de221a134497145131e92341b86/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/7b6f7e76089a9922ae8e22fe562449571ce07fa0/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/1ebf772227af7de221a134497145131e92341b86/CHANGELOG.md).
 
 ## Features
 
@@ -31,7 +31,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Heat guard: lower big-core limit and refresh rate while the battery is hot; can also hold the busiest background apps, stop app optimizing on the charger and turn on Battery Saver with the screen off
 
-- Pause / bypass charging when hot, at a level or while gaming (Qualcomm and MediaTek), cooler charging with a current limit
+- Bypass Charging when hot, at a level or while gaming (Qualcomm and MediaTek), cooler charging with a current limit
 
 - Battery temperature warning that names the busiest app
 
@@ -196,6 +196,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/7b6f7e76089a9922ae8e22fe562449571ce07fa0/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/1ebf772227af7de221a134497145131e92341b86/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796060236.51
+    "timestamp": 1796111996.823
   },
   "modules": [
     {
@@ -72,7 +72,7 @@
       "size": 548317,
       "permissions": [],
       "features": {},
-      "stars": 14,
+      "stars": 15,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -111,7 +111,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -297,7 +297,7 @@
       "size": 4027697,
       "permissions": [],
       "features": {},
-      "stars": 44,
+      "stars": 45,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -914,7 +914,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 935,
+      "stars": 937,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1483,8 +1483,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.0",
-      "versionCode": 250,
+      "version": "v2.5.3",
+      "versionCode": 253,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -1497,36 +1497,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1794826863,
-      "timestamp": 1796055106,
-      "size": 444000,
+      "added": 1794898766,
+      "timestamp": 1796109871,
+      "size": 789576,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 45,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794826863,
+        "added": 1794898766,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794826863,
-          "version": "v2.3.3",
-          "versionCode": 233,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.3/HyperCool_v2.3.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.3.3.md",
-          "size": 342105
-        },
-        {
-          "timestamp": 1794883488,
-          "version": "v2.3.4",
-          "versionCode": 234,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.4/HyperCool_v2.3.4.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.3.4.md",
-          "size": 352486
-        },
         {
           "timestamp": 1794898766,
           "version": "v2.3.5",
@@ -1590,6 +1574,22 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.0.md",
           "size": 444000
+        },
+        {
+          "timestamp": 1796087692,
+          "version": "v2.5.2",
+          "versionCode": 252,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.2.md",
+          "size": 449477
+        },
+        {
+          "timestamp": 1796109871,
+          "version": "v2.5.3",
+          "versionCode": 253,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.3.md",
+          "size": 789576
         }
       ]
     },
@@ -1896,7 +1896,7 @@
       "size": 642548,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -1936,7 +1936,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 645,
+      "stars": 648,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2373,7 +2373,7 @@
       "size": 35100,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794816467,
@@ -2584,7 +2584,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 769,
+      "stars": 775,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -2698,7 +2698,7 @@
       "size": 168486,
       "permissions": [],
       "features": {},
-      "stars": 7,
+      "stars": 8,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -2850,7 +2850,7 @@
       "size": 4686532,
       "permissions": [],
       "features": {},
-      "stars": 82,
+      "stars": 83,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -3241,7 +3241,7 @@
       "size": 155681,
       "permissions": [],
       "features": {},
-      "stars": 40,
+      "stars": 42,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -3426,8 +3426,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.0-10165",
-      "versionCode": 10165,
+      "version": "v0.5.0-10166",
+      "versionCode": 10166,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -3438,28 +3438,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1794105735,
-      "timestamp": 1795878030,
-      "size": 3687074,
+      "added": 1794163824,
+      "timestamp": 1796088298,
+      "size": 3688941,
       "permissions": [],
       "features": {},
       "stars": 172,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794105735,
+        "added": 1794163824,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794105735,
-          "version": "v0.4.0-10146",
-          "versionCode": 10146,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42439380654/YukiZygisk-v0.4.0-10146-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10146.md",
-          "size": 3392351
-        },
         {
           "timestamp": 1794163824,
           "version": "v0.4.0-10147",
@@ -3531,6 +3523,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10165.md",
           "size": 3687074
+        },
+        {
+          "timestamp": 1796088298,
+          "version": "v0.5.0-10166",
+          "versionCode": 10166,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10166.md",
+          "size": 3688941
         }
       ]
     },
@@ -3556,7 +3556,7 @@
       "size": 7969306,
       "permissions": [],
       "features": {},
-      "stars": 39,
+      "stars": 40,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796008327,
