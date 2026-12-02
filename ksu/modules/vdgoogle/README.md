@@ -1,0 +1,154 @@
+# VD Google
+
+  ![](/assets/9282de0691661771.png)
+
+  [![](/assets/659d80476017aa3f.svg)](https://github.com/VD171/VD-Google/releases/latest)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/LICENSE)
+  [![](/assets/b55d3efa4b649423.svg)](https://github.com/VD171/VD-Google/releases)
+  [![](/assets/067417a9c5c8d180.svg)](https://github.com/VD171/VD-Google/stargazers)
+
+  **Your Google services, read on your device. No internet, ever.**
+
+  VD Google shows what Google itself records on your phone about RCS, Wallet and Play Integrity, and explains each item, without sending anything anywhere.
+
+  [Releases](https://github.com/VD171/VD-Google/releases) ·
+  [Wiki](https://github.com/VD171/VD-Google/wiki) ·
+  [User guide](https://github.com/VD171/VD-Google/wiki/USER-GUIDE) ·
+  [Architecture](https://github.com/VD171/VD-Google/wiki/ARCHITECTURE) ·
+  [Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY) ·
+  [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) ·
+  [File structure](https://github.com/VD171/VD-Google/wiki/FILE-STRUCTURE) ·
+  [Changelog](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/CHANGELOG.md) ·
+  [XDA thread](https://xdaforums.com/t/VD-Google.4803837/)
+
+**Languages:** English · [العربية](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.ar.md) · [Čeština](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.de.md) · [Español](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.es.md) · [فارسی](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.fa.md) · [Français](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.id.md) · [Italiano](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.it.md) · [日本語](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.ja.md) · [한국어](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.nl.md) · [Polski](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.pl.md) · [Português](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.pt.md) · [Русский](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.ru.md) · [Svenska](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.sv.md) · [ไทย](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.th.md) · [Türkçe](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.tr.md) · [Українська](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.vi.md) · [中文](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/README.zh.md)
+
+  ![](/assets/306810362128b7fa.png)
+  ![](/assets/dc57f59a0cc3228f.png)
+  ![](/assets/9450057b92a49320.png)
+  ![](/assets/f7a64af47dbb0d34.png)
+  ![](/assets/9f6953aee912c6fb.png)
+
+## App or WebUI
+
+Every release comes two ways, and both read the same things on your device with no internet:
+
+- **App**: the `.apk`, a normal Android app.
+
+- **WebUI**: the `.zip`, a module you flash in your root manager (KernelSU, APatch or Magisk) and open from there.
+
+Either way, root is required.
+
+## What it shows
+
+### RCS
+
+Whether RCS is available for your line, your RCS number, the RCS state, the configuration version, how many of your contacts support RCS, the carrier entitlement, presence (UCE), and the related timestamps (provisioning, sync, last message, token expiry, and more). It also shows whether Gemini in Google Messages is ready: Magic Compose (Gemini's writing help), the on-device AI engine (AICore, which runs Gemini Nano), and Gemini chat, which is delivered over RCS.
+
+### Google Wallet
+
+Whether your device is attested for payments, whether it has NFC hardware, whether Wallet is installed, the payment service and tap-to-pay state, whether your screen lock is accepted, and whether a card has ever been added.
+
+### DroidGuard
+
+Whether Google Play recognizes this device as certified. This is the Play Protect certification shown in the Play Store. Attestations this device has cached for Play Integrity and DroidGuard. The time shown is when each one expires.
+
+### Attestations (Play Integrity)
+
+The apps that recently asked Google Play Integrity to vouch for your device, each with its icon, its name, the full time of its last request, and how many requests it made in the current window.
+
+Every item carries a short, plain-language explanation of what it really means.
+
+## Privacy: no internet
+
+VD Google declares **no permissions at all**, not even internet access. Nothing it reads ever leaves your device. You can confirm this in the manifest and in the source.
+
+## Requirements
+
+- Android 8.0 (API 26) or newer.
+
+- Runs on arm, arm64, x86 and x86_64 devices: phones, tablets, emulators and ChromeOS.
+
+- **Root is required.** The information above lives in protected, system-only areas of Android. VD Google reads it with superuser access and does nothing else with it. Without root, the app only shows a screen explaining why root is needed.
+
+## Timestamps
+
+All times are shown in your device's current timezone, and the timezone is always labelled.
+
+## AI agents
+
+VD Google writes a single JSON **export**: a structured, machine-readable snapshot of what Google records on your device about RCS, Wallet and Play Integrity, with no personal data in it. An agent auditing a device reads that one file instead of scraping several Google apps and databases by hand. The App and the WebUI produce the exact same schema, and neither ever touches the network. See [docs/AI-AGENTS.md](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/docs/AI-AGENTS.md).
+
+## Build
+
+Always release, never debug. The Android app builds from `VDGoogle/` with `./gradlew assembleRelease`, the WebUI module is packaged with `webui/package.sh`. The only native binary is `sqlite3`, fetched from the Termux repository with its library closure and recorded with its SHA-256. See [Contributing](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/CONTRIBUTING.md), [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) and the [wiki](https://github.com/VD171/VD-Google/wiki).
+
+## Documentation
+
+- **[Wiki](https://github.com/VD171/VD-Google/wiki)**: all the docs, browsable online.
+
+- **[User guide](https://github.com/VD171/VD-Google/wiki/USER-GUIDE)**: what each screen reads and what every result means.
+
+- **[Architecture](https://github.com/VD171/VD-Google/wiki/ARCHITECTURE)** and **[File structure](https://github.com/VD171/VD-Google/wiki/FILE-STRUCTURE)**: how it works and where everything lives.
+
+- **[Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY)**: no internet permission, every read goes through root, nothing ever leaves the device.
+
+- **[Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES)**: provenance and SHA-256 of every prebuilt binary, for full auditing.
+
+- **[Contributing](https://github.com/VD171/VD-Google/wiki/CONTRIBUTING)** and **[Security](https://github.com/VD171/VD-Google/wiki/SECURITY)**.
+
+- **[Changelog](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-Google/wiki/CODE_OF_CONDUCT)**.
+
+## See also
+
+- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint / Play Integrity spoofing, whole-device with per-app scope and a WebUI.
+
+- **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
+
+- **[VD-dropbear](https://github.com/VD171/VD-dropbear)**: a standalone rooted SSH daemon (Dropbear).
+
+- **[VDInstaller](https://github.com/VD171/VD-Installer)**: a frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoofing.
+
+- **[VDInfos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
+
+- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
+
+- **[VD-Modules](https://github.com/VD171/VD-Modules)**: our MMRL/WebUI-X module repository (install all of these from your root manager).
+
+- **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of @T3SL4).
+
+- **[@VictorGabriel7Dev/mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)**: use Telegram as an object store from a tiny Go CLI.
+
+## Contacts
+
+- [https://vd171.ru](https://vd171.ru/)
+
+- [https://vd.priv8.ru](https://vd.priv8.ru/)
+
+- **Telegram:** @VD_Priv8 [https://t.me/VD_Priv8](https://t.me/VD_Priv8)
+
+- **Channel:** @Priv8_VD [https://t.me/Priv8_VD](https://t.me/Priv8_VD)
+
+- **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
+
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f48290da84869d82ccb48499da9991)
+
+- **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
+
+- **XDA thread:** [https://xdaforums.com/t/VD-Google.4803837/](https://xdaforums.com/t/VD-Google.4803837/)
+
+- **GitHub:** @VD171 [https://github.com/VD171](https://github.com/VD171)
+
+## License
+
+**GNU AGPL-3.0-or-later**. See [LICENSE](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/LICENSE). Copyleft, including the network clause: anyone who runs a modified version (even as a service) must offer its source. Chosen deliberately to keep forks open.
+
+## Trademarks
+
+VD Google is an independent, unofficial project. It is not affiliated with, endorsed by, or sponsored by Google LLC. "Google", "Google Wallet", "Google Play", "Play Integrity", "Android" and related names and logos are trademarks of Google LLC. VD Google only reads what is already on your device and sends nothing anywhere.
+
+## Tags
+
+`android` `privacy` `security` `rcs` `google-wallet` `play-integrity` `attestation` `nfc` `tap-to-pay` `no-internet` `root` `kernelsu` `magisk` `lsposed` `on-device` `kotlin` `jetpack-compose` `material3` `vdgoogle`
+
+📣 **Join the channel for updates:** @Priv8_VD [https://t.me/Priv8_VD](https://t.me/Priv8_VD)

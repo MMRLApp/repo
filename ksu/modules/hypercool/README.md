@@ -2,8 +2,8 @@
 
   ![](/assets/ca24631f40f70972.jpg)
 
-  [![](/assets/54f12148827eaa1f.svg)](https://github.com/yudharn/HyperCool/releases/latest)
-  [![](/assets/7f2044c5833131c0.svg)](https://github.com/yudharn/HyperCool/releases)
+  [![](/assets/366aea0a6357b026.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/ff5f8a40f46587d8.svg)](https://github.com/yudharn/HyperCool/releases)
   ![](/assets/f00e750980c4236b.svg)
   [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/1ebf772227af7de221a134497145131e92341b86/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/9bbb41223565e52576bc905165eeea85b1b0eacd/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/1ebf772227af7de221a134497145131e92341b86/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/9bbb41223565e52576bc905165eeea85b1b0eacd/CHANGELOG.md).
 
 ## Features
 
@@ -196,6 +196,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/1ebf772227af7de221a134497145131e92341b86/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/9bbb41223565e52576bc905165eeea85b1b0eacd/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).

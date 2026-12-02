@@ -1,0 +1,159 @@
+**Languages:** English · [العربية](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.ar.md) · [Čeština](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.de.md) · [Español](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.es.md) · [فارسی](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.fa.md) · [Français](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.id.md) · [Italiano](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.it.md) · [日本語](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.ja.md) · [한국어](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.nl.md) · [Polski](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.pl.md) · [Português](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.pt.md) · [Русский](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.ru.md) · [Svenska](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.sv.md) · [ไทย](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.th.md) · [Türkçe](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.tr.md) · [Українська](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.vi.md) · [中文](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/README.zh.md)
+
+  ![](/assets/c1050c02f03eaf5f.png)
+
+  [![](/assets/e5f74c58048771d4.svg)](https://github.com/VD171/VD-Installer/releases/latest)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/LICENSE)
+  [![](/assets/1192d83a08e4cd5d.svg)](https://github.com/VD171/VD-Installer/releases)
+  [![](/assets/63eeccdad29d5a62.svg)](https://github.com/VD171/VD-Installer/stargazers)
+
+  [Releases](https://github.com/VD171/VD-Installer/releases) ·
+  [Wiki](https://github.com/VD171/VD-Installer/wiki) ·
+  [User guide](https://github.com/VD171/VD-Installer/wiki/USER-GUIDE) ·
+  [AI agents](https://github.com/VD171/VD-Installer/wiki/AI-AGENTS) ·
+  [Architecture](https://github.com/VD171/VD-Installer/wiki/ARCHITECTURE) ·
+  [File structure](https://github.com/VD171/VD-Installer/wiki/FILE-STRUCTURE) ·
+  [Binaries](https://github.com/VD171/VD-Installer/wiki/BINARIES) ·
+  [Changelog](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/CHANGELOG.md) ·
+  [XDA thread](https://xdaforums.com/t/VD-Installer.4809504/)
+
+# VD Installer
+
+Frictionless root sideload installer: KernelSU / APatch / Magisk WebUI.
+
+## Screenshots
+
+  ![](/assets/c8788f620caa7f24.png) ![](/assets/5c3e5702b4e121a7.png) ![](/assets/f1f635416fb4f3e9.png) ![](/assets/41668fe5ac29fe20.png)
+
+## Why
+
+Installing a sideloaded APK on a rooted phone is noisier than it should be: Play Protect's package
+verifier can throw `INSTALL_FAILED_VERIFICATION_FAILURE`, split apps (`.xapk` / `.apkm` / `.apks`)
+need the session API by hand, and a freshly installed app announces itself as "sideloaded" to every
+app that reads its install source. VDInstaller does all of that for you, already as root, with no
+"grant su" prompt and no terminal.
+
+## Features
+
+- **Every shape of APK:** a single `.apk`, a whole folder of independent APKs (batch), a grouped
+split archive (`.xapk` / `.apkm` / `.apks` / `.zip`), or a folder of loose split APKs.
+
+- **No verification wall:** a 3-way toggle for the Play Protect package verifier: keep it as it
+was (off only during the install, restored exactly), always on, or always off.
+
+- **Honest about Developer Verification:** a root install is already exempt from Android's 2026
+Developer Verification, the toggle is best-effort and says so, never a fake switch.
+
+- **Not "sideloaded":** optionally presents the install source as the Play Store, both the
+installer (at install time) and the initiator (via an ABX-aware `packages.xml` edit).
+
+- **Detached and resumable:** installs run as a detached root process, closing the WebUI never
+interrupts them, and the UI reattaches by operation id.
+
+- **Your call:** test packages, grant all runtime permissions, target user, bypass the
+low-target-SDK block: all optional.
+
+- **Offline, self-contained, reboot-free:** a WebUI module with its binaries bundled, usable the
+moment it is flashed.
+
+## AI agents
+
+This project welcomes AI and agent contributors. The engine speaks JSON over a small headless
+contract (`scripts/helper.sh <verb> <base64(JSON)>`), documented in
+[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/docs/AI-AGENTS.md), so an agent can drive every action the WebUI can, do not
+scrape the WebUI. Patches from AI are held to the same review bar as any other.
+
+## Install
+
+Flash the zip in KernelSU, APatch or Magisk and open the VDInstaller WebUI from your root manager.
+The installer keeps only your device's ABI and runs the mandatory `.sha256` integrity gate
+(aborts on a corrupted or truncated zip). Android 8.0 (API 26) or newer.
+
+## Security
+
+VDInstaller runs as root and installs APKs you choose, turning the package verifier off for an
+install disables a malware scan, so install only APKs you trust. It never weakens device security
+silently: the verifier is restored to its exact prior state by default, and it never touches your
+HMA-OSS setup. Report issues per [SECURITY.md](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/SECURITY.md).
+
+## Build
+
+Always release, never debug. `.github/scripts/build_bin.sh` fetches `jq` from the Termux apt
+repository (with its shared-library closure) and the standalone `abx2xml` / `xml2abx` converters,
+for all four ABIs, each with a `PROVENANCE.json`. The release workflow assembles the flashable
+zips, writes `.sha256` companions, fills `update.json` and publishes as `github-actions[bot]`.
+
+## Incremental updates (VDLU)
+
+VD Installer ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDLU)** engine (vendored in `module/vdlu/`): the module updates itself by fetching only the
+files that changed (content-addressed blobs + a signed `manifest.json`), instead of re-downloading the
+whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downgrades are blocked, the
+full `.zip` stays valid as a fallback.
+
+- **LIVE-only** (no reboot): updates apply on the next boot via `service.sh`, backgrounded, a no-op when
+no feed is reachable.
+
+- **State** in `/data/adb/vdinstaller/vdlu/`, outside the module, so it survives a reflash.
+
+- **WebUI:** an **Updates** panel with a progress toast and cancel, auto-update is opt-in.
+
+## Documentation
+
+Guides live in [docs/](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/docs/) and mirror to the GitHub wiki. See
+[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/docs/AI-AGENTS.md) for the headless contract.
+
+## See also
+
+- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint / Play Integrity spoofing, whole-device with per-app scope and a WebUI.
+
+- **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
+
+- **[VD-dropbear](https://github.com/VD171/VD-dropbear)**: a standalone rooted SSH daemon (Dropbear).
+
+- **[VDGoogle](https://github.com/VD171/VD-Google)**: your Google services (RCS, Wallet, Play Integrity attestations), read on your device with no internet.
+
+- **[VDInfos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
+
+- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
+
+- **[VD-Modules](https://github.com/VD171/VD-Modules)**: our MMRL/WebUI-X module repository (install all of these from your root manager).
+
+- **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of @T3SL4).
+
+- **[@VictorGabriel7Dev/mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)**: use Telegram as an object store from a tiny Go CLI.
+
+## Contacts
+
+- [https://vd171.ru](https://vd171.ru/)
+
+- [https://vd.priv8.ru](https://vd.priv8.ru/)
+
+- **Telegram:** @VD_Priv8 [https://t.me/VD_Priv8](https://t.me/VD_Priv8)
+
+- **Channel:** @Priv8_VD [https://t.me/Priv8_VD](https://t.me/Priv8_VD)
+
+- **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
+
+- **E-mail:** [vd.priv8@pm.me](mailto:vd.priv8@pm.me)
+
+- **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
+
+- **XDA thread:** [https://xdaforums.com/t/VD-Installer.4809504/](https://xdaforums.com/t/VD-Installer.4809504/)
+
+- **GitHub:** @VD171 [https://github.com/VD171](https://github.com/VD171)
+
+## License
+
+VDInstaller is licensed under the GNU AGPL-3.0-or-later. See [LICENSE](https://github.com/VD171/VD-Installer/blob/339f979e2977f0f5621cfeba73874b9dce8ed3fd/LICENSE). NETWORK COPYLEFT:
+run a modified version, even as a service, and you must offer its source.
+
+## Trademarks
+
+Android, KernelSU, APatch, Magisk, Google Play and Play Protect belong to their respective owners.
+This project is independent and not affiliated with or endorsed by them.
+
+## Tags
+
+`android` `root` `kernelsu` `magisk` `apatch` `webui` `apk-installer` `sideload` `split-apk` `xapk` `vdinstaller`
+
+📣 **Join the channel for updates:** @Priv8_VD [https://t.me/Priv8_VD](https://t.me/Priv8_VD)

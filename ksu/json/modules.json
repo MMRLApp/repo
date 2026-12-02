@@ -7,21 +7,22 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796111996.823
+    "timestamp": 1796204283.653
   },
   "modules": [
     {
       "id": "A-STEPS",
       "name": "拟步[HyperOS]",
-      "version": "1128",
-      "versionCode": 20261128,
+      "version": "1202",
+      "versionCode": 20261202,
       "author": "xiaoji0308",
       "description": "拟步 · 智能步数与步数管理",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/README.md",
       "support": "https://github.com/xiaoji0308/Steps",
+      "icon": "https://modules.kernelsu.org/assets/d9b91231a002a670.png",
       "added": 1794280035,
-      "timestamp": 1795852540,
-      "size": 131682,
+      "timestamp": 1796201162,
+      "size": 120811,
       "permissions": [],
       "features": {},
       "stars": 19,
@@ -48,6 +49,14 @@
           "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1128/26.1128.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1128.md",
           "size": 131682
+        },
+        {
+          "timestamp": 1796201162,
+          "version": "1202",
+          "versionCode": 20261202,
+          "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1203/26.1202.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1202.md",
+          "size": 120811
         }
       ]
     },
@@ -68,11 +77,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/26ef13138d9c44b8.png",
       "added": 1793897102,
-      "timestamp": 1795433696.067,
+      "timestamp": 1796203379.285,
       "size": 548317,
       "permissions": [],
       "features": {},
-      "stars": 15,
+      "stars": 16,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -230,6 +239,54 @@
       ]
     },
     {
+      "id": "adblocker",
+      "name": "ADBlocker",
+      "version": "v0.1.17",
+      "versionCode": 18,
+      "author": "Mercury Li",
+      "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
+      "support": "https://github.com/lihenggui/ADBlocker/issues",
+      "license": "GPL-3.0-only",
+      "categories": [
+        "adblock",
+        "privacy",
+        "network"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
+      "added": 1796055085,
+      "timestamp": 1796194817,
+      "size": 22147957,
+      "permissions": [],
+      "features": {},
+      "stars": 14,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796055085,
+        "source": "https://github.com/lihenggui/ADBlocker",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796055085,
+          "version": "v0.1.16",
+          "versionCode": 17,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.16/adblocker-v0.1.16.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.16.md",
+          "size": 22144409
+        },
+        {
+          "timestamp": 1796194817,
+          "version": "v0.1.17",
+          "versionCode": 18,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.17.md",
+          "size": 22147957
+        }
+      ]
+    },
+    {
       "id": "altdb",
       "name": "altdb",
       "version": "v0.3.0",
@@ -247,7 +304,7 @@
       "size": 1407652,
       "permissions": [],
       "features": {},
-      "stars": 111,
+      "stars": 112,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -275,6 +332,56 @@
       ]
     },
     {
+      "id": "ancli",
+      "name": "AnCLI",
+      "version": "v1.2.671",
+      "versionCode": 82,
+      "author": "AHLLX",
+      "description": "在 Root 安卓设备上运行 Ubuntu Linux 命令行工具和 AI Agent。",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/README.md",
+      "support": "https://github.com/AHLLX/AnCLI/issues",
+      "license": "MIT",
+      "categories": [
+        "root",
+        "terminal",
+        "linux",
+        "proot",
+        "tools"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/a8204981e4610cd4.png",
+      "added": 1795696784,
+      "timestamp": 1796132540.876,
+      "size": 1209324,
+      "permissions": [],
+      "features": {},
+      "stars": 4,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795696784,
+        "source": "https://github.com/AHLLX/AnCLI",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795696784,
+          "version": "v1.2.671",
+          "versionCode": 82,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.671.md",
+          "size": 1209324
+        },
+        {
+          "timestamp": 1796133481,
+          "version": "v1.2.675-beta",
+          "versionCode": 86,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.675-beta/ancli-86-v1.2.675-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.675-beta.md",
+          "size": 1211243
+        }
+      ]
+    },
+    {
       "id": "auriya",
       "name": "Auriya",
       "version": "2.2.2 (870-d62e265-release)",
@@ -297,7 +404,7 @@
       "size": 4027697,
       "permissions": [],
       "features": {},
-      "stars": 45,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -333,6 +440,41 @@
       ]
     },
     {
+      "id": "autousb",
+      "name": "Auto USB",
+      "version": "1.1.0",
+      "versionCode": 10100,
+      "author": "Shuos118",
+      "description": "Plug in to automatically turn on USB Automatically turns off when unplugged",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/autousb/README.md",
+      "support": "https://github.com/Shuoh118/Auto-USB/issues",
+      "license": "GPL-3.0-or-later",
+      "icon": "https://modules.kernelsu.org/assets/79e9414f0d5b9391.png",
+      "added": 1795702172,
+      "timestamp": 1796132540.876,
+      "size": 217542,
+      "permissions": [],
+      "features": {},
+      "stars": 3,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795702172,
+        "source": "https://github.com/Shuos118/Auto-USB",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795702172,
+          "version": "1.1.0",
+          "versionCode": 10100,
+          "zipUrl": "https://github.com/Shuos118/Auto-USB/releases/download/1.1.0/autousb-1.1.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/autousb/changelogs/1.1.0.md",
+          "size": 217542
+        }
+      ]
+    },
+    {
       "id": "AZenith",
       "name": "AZenith火",
       "version": "5.3 (2049-56aa3446-Stellars-Beta)",
@@ -352,7 +494,7 @@
       "size": 9981861,
       "permissions": [],
       "features": {},
-      "stars": 155,
+      "stars": 154,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -368,6 +510,48 @@
           "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.3/AZenith-5.3-2049-56aa3446-Stellars-Beta.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AZenith/changelogs/5.3__2049-56aa3446-Stellars-Beta_.md",
           "size": 9981861
+        }
+      ]
+    },
+    {
+      "id": "big_brother",
+      "name": "Big Brother",
+      "version": "v0.6.1",
+      "versionCode": 15,
+      "author": "Mercury Li",
+      "description": "Records which apps access shared files or request device identifiers and other private data. Jail lets you isolate selected apps and control what they can access.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/README.md",
+      "support": "https://github.com/lihenggui/bigbrother/issues",
+      "license": "GPL-3.0-only",
+      "added": 1796073623,
+      "timestamp": 1796175940,
+      "size": 9933931,
+      "permissions": [],
+      "features": {},
+      "stars": 3,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796073623,
+        "source": "https://github.com/lihenggui/bigbrother",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796073623,
+          "version": "v0.6.0",
+          "versionCode": 14,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.0/big_brother-v0.6.0.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.6.0.md",
+          "size": 9851995
+        },
+        {
+          "timestamp": 1796175940,
+          "version": "v0.6.1",
+          "versionCode": 15,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.1/big_brother-v0.6.1.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.6.1.md",
+          "size": 9933931
         }
       ]
     },
@@ -500,6 +684,44 @@
       ]
     },
     {
+      "id": "chargebypasscap",
+      "name": "ChargeBypassCap",
+      "version": "v1.15",
+      "versionCode": 19,
+      "author": "9M2PJU",
+      "description": "Adjustable charge cap for Sakata kernel via the bypass node.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/chargebypasscap/README.md",
+      "support": "https://github.com/9M2PJU/ChargeBypassCap/issues",
+      "license": "GPL-3.0-only",
+      "categories": [
+        "battery",
+        "charging"
+      ],
+      "added": 1793779085,
+      "timestamp": 1796132644.615,
+      "size": 31641,
+      "permissions": [],
+      "features": {},
+      "stars": 1,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1793779085,
+        "source": "https://github.com/9M2PJU/ChargeBypassCap",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1793779085,
+          "version": "v1.15",
+          "versionCode": 19,
+          "zipUrl": "https://github.com/9M2PJU/ChargeBypassCap/releases/download/v1.15/chargebypasscap-v1.15.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/chargebypasscap/changelogs/v1.15.md",
+          "size": 31641
+        }
+      ]
+    },
+    {
       "id": "chargebypasscap-pmi",
       "name": "ChargeBypassCap PMI",
       "version": "v1.10",
@@ -538,6 +760,47 @@
       ]
     },
     {
+      "id": "classic_galaxy_sounds",
+      "name": "Classic Galaxy Sounds",
+      "version": "v1.0.3",
+      "versionCode": 103,
+      "author": "Kutjaneiro",
+      "description": "The original sounds of classic Galaxy phones (Galaxy S3 and friends) on One UI 8/9. Extracted on the phone from the old Galaxy's official firmware; no Samsung audio is bundled.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/classic_galaxy_sounds/README.md",
+      "support": "https://github.com/Kutjaneiro/classic-galaxy-sounds/issues",
+      "license": "MIT",
+      "categories": [
+        "sounds",
+        "samsung",
+        "one-ui",
+        "ringtones",
+        "customization"
+      ],
+      "added": 1795053358,
+      "timestamp": 1796132644.615,
+      "size": 1976875,
+      "permissions": [],
+      "features": {},
+      "stars": 1,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795053358,
+        "source": "https://github.com/Kutjaneiro/Classic-galaxy-sounds",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795053358,
+          "version": "v1.0.3",
+          "versionCode": 103,
+          "zipUrl": "https://github.com/Kutjaneiro/Classic-galaxy-sounds/releases/download/v1.0.3/ClassicGalaxySounds-v1.0.3-Android-root-module.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/classic_galaxy_sounds/changelogs/v1.0.3.md",
+          "size": 1976875
+        }
+      ]
+    },
+    {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
       "version": "4.4.4",
@@ -559,7 +822,7 @@
       "size": 3533394,
       "permissions": [],
       "features": {},
-      "stars": 20,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -677,7 +940,7 @@
       "size": 141595,
       "permissions": [],
       "features": {},
-      "stars": 17,
+      "stars": 19,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794480507,
@@ -811,6 +1074,52 @@
       ]
     },
     {
+      "id": "COPG-VD",
+      "name": "COPG-VD",
+      "version": "v6.20-vd",
+      "versionCode": 602000,
+      "author": "VD171",
+      "description": "Globally spoof your device fingerprint and build properties so that even system apps and the whole device see the forged values.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/README.md",
+      "support": "https://xdaforums.com/t/4807698",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "spoofing",
+        "fingerprint",
+        "zygisk",
+        "props",
+        "webui"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
+      "added": 1796168420,
+      "timestamp": 1796173071.39,
+      "size": 898504,
+      "permissions": [],
+      "features": {},
+      "stars": 181,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796168420,
+        "source": "https://github.com/VD171/COPG-VD",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796168420,
+          "version": "v6.20-vd",
+          "versionCode": 602000,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.20-vd.md",
+          "size": 898504
+        }
+      ]
+    },
+    {
       "id": "CRecordEvolution",
       "name": "CRecord Evolution",
       "version": "1.4.0",
@@ -893,6 +1202,50 @@
       ]
     },
     {
+      "id": "deadhand",
+      "name": "deadhand",
+      "version": "v0.3.1",
+      "versionCode": 4,
+      "author": "VD171",
+      "description": "Panic wipe module that crypto-shreds the FBE keys and factory-resets the device on a configurable key-hold gesture, shipping disarmed and in dry-run by default.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/README.md",
+      "support": "https://github.com/VD171/deadhand/issues",
+      "license": "MIT",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "security",
+        "panic",
+        "wipe",
+        "anti-forensics"
+      ],
+      "added": 1795823737,
+      "timestamp": 1796132644.615,
+      "size": 15161,
+      "permissions": [],
+      "features": {},
+      "stars": 9,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795823737,
+        "source": "https://github.com/VD171/deadhand",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795823737,
+          "version": "v0.3.1",
+          "versionCode": 4,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/changelogs/v0.3.1.md",
+          "size": 15161
+        }
+      ]
+    },
+    {
       "id": "device_faker",
       "name": "Device Faker",
       "version": "v1.7.0 (172-9ce1894-release)",
@@ -914,7 +1267,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 937,
+      "stars": 940,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -961,7 +1314,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 511,
+      "stars": 515,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -1194,7 +1547,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 325,
+      "stars": 328,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -1421,7 +1774,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1893,
+      "stars": 1897,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -1483,8 +1836,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.3",
-      "versionCode": 253,
+      "version": "v2.5.4",
+      "versionCode": 254,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -1497,28 +1850,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1794898766,
-      "timestamp": 1796109871,
-      "size": 789576,
+      "added": 1794926926,
+      "timestamp": 1796168962.277,
+      "size": 791735,
       "permissions": [],
       "features": {},
-      "stars": 45,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794898766,
+        "added": 1794926926,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794898766,
-          "version": "v2.3.5",
-          "versionCode": 235,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.5/HyperCool_v2.3.5.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.3.5.md",
-          "size": 358890
-        },
         {
           "timestamp": 1794926926,
           "version": "v2.3.6",
@@ -1590,6 +1935,134 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.3.md",
           "size": 789576
+        },
+        {
+          "timestamp": 1796132262,
+          "version": "v2.5.4",
+          "versionCode": 254,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.4.md",
+          "size": 791735
+        }
+      ]
+    },
+    {
+      "id": "hyperos-accessibility-fix",
+      "name": "HyperOS Accessibility Fix",
+      "version": "1.0.6",
+      "versionCode": 106,
+      "author": "chkndrp",
+      "description": "Stop HyperOS from randomly disabling accessibillity services",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hyperos-accessibility-fix/README.md",
+      "support": "https://github.com/chkndrp/hyperos-accessibility-fix/issues",
+      "license": "GPL-2.0-only",
+      "categories": [
+        "system",
+        "a11y",
+        "accessibility",
+        "hyperos",
+        "fix"
+      ],
+      "added": 1795257435,
+      "timestamp": 1796132644.615,
+      "size": 23726,
+      "permissions": [],
+      "features": {},
+      "stars": 23,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795257435,
+        "source": "https://github.com/chkndrp/hyperos-accessibility-fix",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795257435,
+          "version": "1.0.6",
+          "versionCode": 106,
+          "zipUrl": "https://github.com/chkndrp/hyperos-accessibility-fix/releases/download/1.0.6/hyperos-accessibility-fix-1.0.6.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hyperos-accessibility-fix/changelogs/1.0.6.md",
+          "size": 23726
+        }
+      ]
+    },
+    {
+      "id": "irqbalance",
+      "name": "IRQ Kernel Sync",
+      "version": "v5",
+      "versionCode": 5,
+      "author": "Lean",
+      "description": "Syncs kernel IRQ IDs into msm_irqbalance.conf (necessary when changing kernel) and lets you edit from a WebUI.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/irqbalance/README.md",
+      "support": "https://t.me/modulostk",
+      "license": "MIT",
+      "categories": [
+        "irq",
+        "sync",
+        "kernel",
+        "webui"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/6478bc88764d6dbe.jpg",
+      "added": 1795145877,
+      "timestamp": 1796132932.32,
+      "size": 1139511,
+      "permissions": [],
+      "features": {},
+      "stars": 17,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795145877,
+        "source": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795145877,
+          "version": "v5",
+          "versionCode": 5,
+          "zipUrl": "https://github.com/LeanxModulostk/IRQ-Balancer-Configuration/releases/download/v5/IRQ_Kernel_Sync_v5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/irqbalance/changelogs/v5.md",
+          "size": 1139511
+        }
+      ]
+    },
+    {
+      "id": "k60_sms_guard",
+      "name": "K60-SMS-Guard",
+      "version": "v1.0.0",
+      "versionCode": 100,
+      "author": "liyan173",
+      "description": "限制 Redmi K60 Pro 上已识别的后台激活短信，保留默认短信应用的收发权限。",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/k60_sms_guard/README.md",
+      "support": "https://github.com/liyan173/K60-SMS-Guard/issues",
+      "categories": [
+        "xiaomi",
+        "sms",
+        "privacy"
+      ],
+      "added": 1795669599,
+      "timestamp": 1796132644.615,
+      "size": 4638,
+      "permissions": [],
+      "features": {},
+      "stars": 0,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795669599,
+        "source": "https://github.com/liyan173/K60-SMS-Guard",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795669599,
+          "version": "v1.0.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/liyan173/K60-SMS-Guard/releases/download/v1.0.0/K60-SMS-Guard-v1.0.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/k60_sms_guard/changelogs/v1.0.0.md",
+          "size": 4638
         }
       ]
     },
@@ -1832,6 +2305,53 @@
       ]
     },
     {
+      "id": "leanspoof",
+      "name": "Spoof Root Temporary",
+      "version": "v1",
+      "versionCode": 1,
+      "author": "Lean",
+      "description": "Unlocks the max FPS (165/144/120) for your games such as CODM, Free Fire, PUBG and more... Game list in the WebUI.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/leanspoof/README.md",
+      "support": "https://t.me/modulostk",
+      "license": "MIT",
+      "categories": [
+        "spoof",
+        "camuflaje",
+        "fps",
+        "game",
+        "gamer",
+        "games",
+        "hz",
+        "unlock",
+        "codm",
+        "webui"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/89a6ed3cabb619bd.jpg",
+      "added": 1795540514,
+      "timestamp": 1796132644.615,
+      "size": 80961,
+      "permissions": [],
+      "features": {},
+      "stars": 2,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795540514,
+        "source": "https://github.com/LeanxModulostk/LeanSpoof",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795540514,
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/LeanxModulostk/LeanSpoof/releases/download/v1/Spoof-Root-Temporary_v1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/leanspoof/changelogs/v1.md",
+          "size": 80961
+        }
+      ]
+    },
+    {
       "id": "lkm4ctr",
       "name": "lkm4ctr Kernel Module",
       "version": "4.0.5",
@@ -1896,7 +2416,7 @@
       "size": 642548,
       "permissions": [],
       "features": {},
-      "stars": 26,
+      "stars": 27,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -1936,7 +2456,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 648,
+      "stars": 649,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -1994,7 +2514,7 @@
       "size": 3447,
       "permissions": [],
       "features": {},
-      "stars": 78,
+      "stars": 79,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2071,7 +2591,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
       "added": 1793677927,
-      "timestamp": 1796026463.335,
+      "timestamp": 1796203301.031,
       "size": 61446052,
       "permissions": [],
       "features": {},
@@ -2316,7 +2836,7 @@
       "size": 2748799,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -2469,7 +2989,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1501,
+      "stars": 1509,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -2584,7 +3104,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 775,
+      "stars": 778,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -2634,7 +3154,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 799,
+      "stars": 803,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -2760,7 +3280,7 @@
       "size": 692511,
       "permissions": [],
       "features": {},
-      "stars": 4272,
+      "stars": 4274,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -2833,8 +3353,8 @@
     {
       "id": "QSC_Battery",
       "name": "充电控制",
-      "version": "2026.11.26",
-      "versionCode": 2026112601,
+      "version": "2026.12.02",
+      "versionCode": 2026120201,
       "author": "top大佬, 许小墨",
       "description": "电量/温度停充与可选电流控制，附 WebUI、伴侣 APP 与可选守护进程。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/README.md",
@@ -2846,11 +3366,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4f63d92c815e1177.png",
       "added": 1791776363,
-      "timestamp": 1795664308,
-      "size": 4686532,
+      "timestamp": 1796196864,
+      "size": 4723257,
       "permissions": [],
       "features": {},
-      "stars": 83,
+      "stars": 85,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -2882,6 +3402,14 @@
           "zipUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.11.26/QSC-Battery_v2026.11.26-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/changelogs/2026.11.26.md",
           "size": 4686532
+        },
+        {
+          "timestamp": 1796196864,
+          "version": "2026.12.02",
+          "versionCode": 2026120201,
+          "zipUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.02/QSC-Battery_v2026.12.02-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/changelogs/2026.12.02.md",
+          "size": 4723257
         }
       ]
     },
@@ -2908,7 +3436,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 182,
+      "stars": 183,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -2924,6 +3452,94 @@
           "zipUrl": "https://github.com/ahmed-alnassif/ReSuSFS/releases/download/v26.10.23/ReSuSFS.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ReSuSFS/changelogs/v26.10.23.md",
           "size": 267182
+        }
+      ]
+    },
+    {
+      "id": "rkp_mfr_auto",
+      "name": "RKP Manufacturer Auto-Match",
+      "version": "v0.4.2-hotfix.2",
+      "versionCode": 1799936494,
+      "author": "Najip",
+      "description": "Auto-detect RKP keybox map[3] manufacturer and match props at boot with Zygisk per-app restore.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/README.md",
+      "support": "https://github.com/Najip/RKP-Mfr-Auto-Match/issues",
+      "license": "GPL-3.0-only",
+      "categories": [
+        "rkp",
+        "keybox",
+        "zygisk",
+        "props"
+      ],
+      "added": 1795838017,
+      "timestamp": 1796199855.156,
+      "size": 71875,
+      "permissions": [],
+      "features": {},
+      "stars": 57,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795838017,
+        "source": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795838017,
+          "version": "v0.4.0",
+          "versionCode": 1799930633,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.0.md",
+          "size": 49853
+        },
+        {
+          "timestamp": 1796178248,
+          "version": "v0.4.1-pre.2",
+          "versionCode": 1799936304,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.2/rkp-mfr-auto-v0.4.1-pre.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.1-pre.2.md",
+          "size": 57757
+        },
+        {
+          "timestamp": 1796178857,
+          "version": "v0.4.1-pre.3",
+          "versionCode": 1799936314,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1-pre.3/rkp-mfr-auto-v0.4.1-pre.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.1-pre.3.md",
+          "size": 58828
+        },
+        {
+          "timestamp": 1796179365,
+          "version": "v0.4.1",
+          "versionCode": 1799936322,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.1/rkp-mfr-auto-v0.4.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.1.md",
+          "size": 58824
+        },
+        {
+          "timestamp": 1796187640,
+          "version": "v0.4.2-hotfix",
+          "versionCode": 1799936460,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix/rkp-mfr-auto-v0.4.2-hotfix.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-hotfix.md",
+          "size": 71768
+        },
+        {
+          "timestamp": 1796189649,
+          "version": "v0.4.2-hotfix.2",
+          "versionCode": 1799936494,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-hotfix.2/rkp-mfr-auto-v0.4.2-hotfix.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-hotfix.2.md",
+          "size": 71875
+        },
+        {
+          "timestamp": 1796203894,
+          "version": "v0.4.2-canary-20994c2",
+          "versionCode": 1799936731,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-20994c2/rkp-mfr-auto-canary-v0.4.2-20994c2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-canary-20994c2.md",
+          "size": 87452
         }
       ]
     },
@@ -2947,7 +3563,7 @@
       "size": 13457214,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 45,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793622993,
@@ -3041,8 +3657,8 @@
     {
       "id": "sidewire",
       "name": "sidewire",
-      "version": "1.2.0",
-      "versionCode": 37,
+      "version": "1.2.1",
+      "versionCode": 38,
       "author": "mzggr0914",
       "description": "native bridge for controlling rooted Android devices from Windows, macOS, or Linux. It does not rely on ADB.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/README.md",
@@ -3052,8 +3668,8 @@
         "tools"
       ],
       "added": 1792763658,
-      "timestamp": 1795881176,
-      "size": 1212305,
+      "timestamp": 1796113781,
+      "size": 1212709,
       "permissions": [],
       "features": {},
       "stars": 48,
@@ -3120,6 +3736,14 @@
           "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.2.0.md",
           "size": 1212305
+        },
+        {
+          "timestamp": 1796113781,
+          "version": "1.2.1",
+          "versionCode": 38,
+          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.1/SideWire-KernelSU-v1.2.1-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.2.1.md",
+          "size": 1212709
         }
       ]
     },
@@ -3162,6 +3786,86 @@
           "zipUrl": "https://github.com/LeanxModulostk/SmallBattery/releases/download/v2/Small-Battery-v2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/smallbattery/changelogs/v2.md",
           "size": 984132
+        }
+      ]
+    },
+    {
+      "id": "smart_bypass_charging",
+      "name": "Smart Bypass Charging",
+      "version": "v1.1.2",
+      "versionCode": 112,
+      "author": "mhmithu",
+      "description": "Advanced Smart Charging & Gaming Bypass Charging controller with Material 3 WebUI.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/smart_bypass_charging/README.md",
+      "support": "https://github.com/mhmithu/Smart-Bypass-Charging",
+      "license": "GPL-3.0-only",
+      "added": 1795266813,
+      "timestamp": 1796132540.876,
+      "size": 11109,
+      "permissions": [],
+      "features": {},
+      "stars": 0,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795266813,
+        "source": "https://github.com/mhmithu/Smart-Bypass-Charging",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795266813,
+          "version": "v1.1.2",
+          "versionCode": 112,
+          "zipUrl": "https://github.com/mhmithu/Smart-Bypass-Charging/releases/download/v1.1.2/Smart-Bypass-Charging-v1.1.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/smart_bypass_charging/changelogs/v1.1.2.md",
+          "size": 11109
+        }
+      ]
+    },
+    {
+      "id": "ssmcp",
+      "name": "SSMCP",
+      "version": "v0.10.64",
+      "versionCode": 1064,
+      "author": "LIghtJUNction",
+      "description": "在 Android 上运行 SSMCP 客户端，从 KernelSU WebUI 操作终端、切换会话并调整字号。首次连接中继前需要在设备上确认 root 授权。",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
+      "support": "https://github.com/LIghtJUNction/ssmcp/issues",
+      "license": "MIT",
+      "categories": [
+        "terminal",
+        "tools"
+      ],
+      "added": 1795890341,
+      "timestamp": 1796200542,
+      "size": 10103002,
+      "permissions": [],
+      "features": {},
+      "stars": 7,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795890341,
+        "source": "https://github.com/LIghtJUNction/ssmcp",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795890341,
+          "version": "v0.10.60",
+          "versionCode": 1060,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.60/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.10.60.md",
+          "size": 10099938
+        },
+        {
+          "timestamp": 1796200542,
+          "version": "v0.10.64",
+          "versionCode": 1064,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.10.64.md",
+          "size": 10103002
         }
       ]
     },
@@ -3241,7 +3945,7 @@
       "size": 155681,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -3348,6 +4052,48 @@
       ]
     },
     {
+      "id": "unityfix",
+      "name": "UnityFix",
+      "version": "10",
+      "versionCode": 10,
+      "author": "Lean",
+      "description": "Improves the performance of Call of Duty Mobile, Genshin Impact and other Unity engine games (You can add the library for a game or app via the web UI.)",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/unityfix/README.md",
+      "support": "https://t.me/modulostk",
+      "license": "MIT",
+      "categories": [
+        "improves",
+        "game",
+        "unity",
+        "codm",
+        "webui"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/534732bfdd665a9a.jpg",
+      "added": 1795313251,
+      "timestamp": 1796132932.32,
+      "size": 856934,
+      "permissions": [],
+      "features": {},
+      "stars": 44,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795313251,
+        "source": "https://github.com/LeanxModulostk/UnityFix",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795313251,
+          "version": "10",
+          "versionCode": 10,
+          "zipUrl": "https://github.com/LeanxModulostk/UnityFix/releases/download/v10/UnityFix_v10.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/unityfix/changelogs/10.md",
+          "size": 856934
+        }
+      ]
+    },
+    {
       "id": "VanadiumWebviewManager",
       "name": "Vanadium WebView Manager",
       "version": "3.1",
@@ -3369,7 +4115,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 20,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -3389,6 +4135,233 @@
       ]
     },
     {
+      "id": "vdbackup",
+      "name": "VD Backup",
+      "version": "v1.21",
+      "versionCode": 102100,
+      "author": "VD171",
+      "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
+      "support": "https://xdaforums.com/t/4807267",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "backup",
+        "restore",
+        "encryption",
+        "webui"
+      ],
+      "added": 1796148584,
+      "timestamp": 1796162807.458,
+      "size": 65468631,
+      "permissions": [],
+      "features": {},
+      "stars": 106,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796148584,
+        "source": "https://github.com/VD171/VD-Backup",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796148584,
+          "version": "v1.21",
+          "versionCode": 102100,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.21.md",
+          "size": 65468631
+        }
+      ]
+    },
+    {
+      "id": "vddropbear",
+      "name": "VD Dropbear",
+      "version": "v1.15.2",
+      "versionCode": 101502,
+      "author": "VD171",
+      "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk, with port, keys, passwords and start behaviour all set from its WebUI.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/README.md",
+      "support": "https://xdaforums.com/t/4808524",
+      "license": "Apache-2.0",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "ssh",
+        "dropbear",
+        "sftp",
+        "webui"
+      ],
+      "added": 1796144731,
+      "timestamp": 1796162807.458,
+      "size": 2651901,
+      "permissions": [],
+      "features": {},
+      "stars": 27,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796144731,
+        "source": "https://github.com/VD171/VD-dropbear",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796144731,
+          "version": "v1.15.2",
+          "versionCode": 101502,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.15.2/VD-dropbear-v1.15.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.15.2.md",
+          "size": 2651901
+        }
+      ]
+    },
+    {
+      "id": "vdgoogle",
+      "name": "VD Google",
+      "version": "v1.16.1",
+      "versionCode": 20,
+      "author": "VD171",
+      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device through root, with no internet access.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
+      "support": "https://xdaforums.com/t/4803837",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "google",
+        "play-integrity",
+        "rcs",
+        "attestation",
+        "webui"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
+      "added": 1795971578,
+      "timestamp": 1796132644.615,
+      "size": 4812447,
+      "permissions": [],
+      "features": {},
+      "stars": 152,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1795971578,
+        "source": "https://github.com/VD171/VD-Google",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1795971578,
+          "version": "v1.16.1",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.16.1.md",
+          "size": 4812447
+        }
+      ]
+    },
+    {
+      "id": "vdinstaller",
+      "name": "VD Installer",
+      "version": "v1.05.1",
+      "versionCode": 100501,
+      "author": "VD171",
+      "description": "Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, driven from a KernelSU/APatch/Magisk WebUI.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/README.md",
+      "support": "https://xdaforums.com/t/4809504",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "kernelsu",
+        "apatch",
+        "magisk",
+        "root",
+        "installer",
+        "sideload",
+        "apk",
+        "webui"
+      ],
+      "added": 1796105853,
+      "timestamp": 1796147387,
+      "size": 4062645,
+      "permissions": [],
+      "features": {},
+      "stars": 30,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796105853,
+        "source": "https://github.com/VD171/VD-Installer",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796105853,
+          "version": "v1.05",
+          "versionCode": 100500,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.05.md",
+          "size": 4062557
+        },
+        {
+          "timestamp": 1796147387,
+          "version": "v1.05.1",
+          "versionCode": 100501,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.05.1.md",
+          "size": 4062645
+        }
+      ]
+    },
+    {
+      "id": "vivo-xfold-frame-interpolation",
+      "name": "vivo X Fold 插帧解锁",
+      "version": "v1.8.0",
+      "versionCode": 12,
+      "author": "ZiRCON",
+      "description": "为 vivo X Fold 2 解锁游戏插帧（60→120 / 30→60），需 KernelSU",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vivo-xfold-frame-interpolation/README.md",
+      "support": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/issues",
+      "license": "AGPL-3.0-or-later",
+      "categories": [
+        "display",
+        "performance",
+        "game",
+        "vivo"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/0a743ed3ed289f9f.png",
+      "added": 1796123930,
+      "timestamp": 1796132644.615,
+      "size": 22287,
+      "permissions": [],
+      "features": {},
+      "stars": 1,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796123930,
+        "source": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796123930,
+          "version": "v1.8.0",
+          "versionCode": 12,
+          "zipUrl": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/download/v1.8.0/vivo-xfold-frame-interpolation-12-v1.8.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vivo-xfold-frame-interpolation/changelogs/v1.8.0.md",
+          "size": 22287
+        }
+      ]
+    },
+    {
       "id": "wipe_cache",
       "name": "ClearBox",
       "version": "V5.2.2",
@@ -3404,7 +4377,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 66,
+      "stars": 67,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -3426,8 +4399,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.0-10166",
-      "versionCode": 10166,
+      "version": "v0.5.0-10168",
+      "versionCode": 10168,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -3438,36 +4411,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1794163824,
-      "timestamp": 1796088298,
-      "size": 3688941,
+      "added": 1794281259,
+      "timestamp": 1796152534,
+      "size": 3702567,
       "permissions": [],
       "features": {},
-      "stars": 172,
+      "stars": 173,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794163824,
+        "added": 1794281259,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794163824,
-          "version": "v0.4.0-10147",
-          "versionCode": 10147,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42511647457/YukiZygisk-v0.4.0-10147-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10147.md",
-          "size": 3410924
-        },
-        {
-          "timestamp": 1794218844,
-          "version": "v0.4.0-10148",
-          "versionCode": 10148,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42598061682/YukiZygisk-v0.4.0-10148-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10148.md",
-          "size": 3411565
-        },
         {
           "timestamp": 1794281259,
           "version": "v0.4.0-10150",
@@ -3531,6 +4488,22 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10166.md",
           "size": 3688941
+        },
+        {
+          "timestamp": 1796148142,
+          "version": "v0.5.0-10167",
+          "versionCode": 10167,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46708742559/YukiZygisk-v0.5.0-10167-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10167.md",
+          "size": 3701488
+        },
+        {
+          "timestamp": 1796152534,
+          "version": "v0.5.0-10168",
+          "versionCode": 10168,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46723411359/YukiZygisk-v0.5.0-10168-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10168.md",
+          "size": 3702567
         }
       ]
     },
@@ -3556,7 +4529,7 @@
       "size": 7969306,
       "permissions": [],
       "features": {},
-      "stars": 40,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796008327,
