@@ -1,11 +1,11 @@
 **English** |
-  [Français](https://github.com/Infiniti151/acc-with-webui/blob/eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07/install/translations/fr/README.md) |
-  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07/install/translations/ru/README.md) |
-  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07/install/translations/tr/README.md)
+  [Français](https://github.com/Infiniti151/acc-with-webui/blob/2ed84656a7ea0c4f5fe9606d60d5ffef97298221/install/translations/fr/README.md) |
+  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/2ed84656a7ea0c4f5fe9606d60d5ffef97298221/install/translations/ru/README.md) |
+  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/2ed84656a7ea0c4f5fe9606d60d5ffef97298221/install/translations/tr/README.md)
 
 # Advanced Charging Controller (ACC) with WebUI
 
-[![](/assets/370867252158af32.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/b7e1a850be6cf2b7.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/a91ba403f7848138.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/6539ffbee6645db7.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/ff4cffc32c9163e9.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/d9d8dbed4acb5760.svg)](https://crowdin.com/project/acc-with-webui)
+[![](/assets/370867252158af32.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/b7e1a850be6cf2b7.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/3420cfd869a6654b.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/6539ffbee6645db7.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/4b2ec6e8aba45ffc.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/d9d8dbed4acb5760.svg)](https://crowdin.com/project/acc-with-webui)
 
 Important
 
@@ -13,7 +13,7 @@ Important
 
 Warning
 
-**Compatibility:** This WebUI was developed and tested on [crDroid](https://crdroid.net/) v12.13 with [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) v3.4.0. [WebUI X: Portable](https://github.com/MMRLApp/WebUI-X-Portable) v608 was tested using the KernelSU Next platform. While it is expected to work with official KernelSU, APatch, and most KernelSU-based derivatives, compatibility with these platforms has not been formally verified. Compatibility with Magisk through *WebUI X: Portable* has also not been tested.
+**Compatibility:** This WebUI was developed and tested on [crDroid](https://crdroid.net/) v12.14 with [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) v3.4.0. [WebUI X: Portable](https://github.com/MMRLApp/WebUI-X-Portable) v660 was tested using the KernelSU Next platform. While it is expected to work with official KernelSU, APatch, and most KernelSU-based derivatives, compatibility with these platforms has not been formally verified. Compatibility with Magisk through *WebUI X: Portable* has also not been tested.
 
 Note
 
@@ -117,9 +117,9 @@ Translations are synchronized continuously to Crowdin. A language is included in
 
 - [Google Pixel Devices](#user-content-google-pixel-devices)
 
-- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07/override_battery_mah_capacity)
+- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/2ed84656a7ea0c4f5fe9606d60d5ffef97298221/override_battery_mah_capacity)
 
-- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/eb6d2296cdc13e9e44cc19b8b19f46cb9edb6d07/override_broken_temperature_sensor)
+- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/2ed84656a7ea0c4f5fe9606d60d5ffef97298221/override_broken_temperature_sensor)
 
 - [FREQUENTLY ASKED QUESTIONS (FAQ)](#user-content-frequently-asked-questions-faq)
 
@@ -1262,18 +1262,18 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
     
       
         [
-          ![](/assets/e77c6dfd89371abd.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/1.png)
+          ![](/assets/ad50d3b8cff1289a.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/stats.png)
       
       
         [
-          ![](/assets/9a23e77da9f63032.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/2.png)
+          ![](/assets/c346d9f5eaae8e92.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/thresholds.png)
       
       
         [
-          ![](/assets/15c963ff9cf09d96.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/8.png)
+          ![](/assets/911fa06eddd350da.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/reset-stats.png)
       
     
     
@@ -1281,38 +1281,50 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
         *Battery Stats & Daemon Control*
       
       
-        *Charging Thresholds & Reset Battery Stats*
+        *Capacity & Temperature Thresholds*
       
       
-        *Idle Mode*
+        *Reset Battery Stats*
       
     
     
       
         [
+          ![](/assets/15c963ff9cf09d96.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/idle-mode.png)
+      
+      
+        [
           ![](/assets/bf89c9f7c2bfee54.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/9.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/charging-switch.png)
       
       
         [
           ![](/assets/a48f2d6c3746b18e.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/3.png)
-      
-      
-        [
-          ![](/assets/f9c2d74b2714b6fb.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/4.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/config.png)
       
     
     
+      
+        *Idle Mode*
+      
       
         *Charging Switch*
       
       
         *Config File Editor*
       
+    
+    
       
-        *Logs Viewer*
+        [
+          ![](/assets/49a211d78898afe6.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/logs.png)
+      
+    
+    
+      
+        *Logs Viewer and Backup & Restore*
       
     
   
@@ -1327,7 +1339,7 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
       
         [
           ![](/assets/06397ed628cbdd6a.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/5.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/actions.png)
       
     
     
@@ -1339,12 +1351,12 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
       
         [
           ![](/assets/2c250699402d8524.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/6.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/accd-started.png)
       
       
         [
           ![](/assets/4597a823a4954456.png)
-        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/7.png)
+        ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/accd-stopped.png)
       
     
     

@@ -2,8 +2,8 @@
 
   ![](/assets/ca24631f40f70972.jpg)
 
-  [![](/assets/366aea0a6357b026.svg)](https://github.com/yudharn/HyperCool/releases/latest)
-  [![](/assets/ff5f8a40f46587d8.svg)](https://github.com/yudharn/HyperCool/releases)
+  [![](/assets/0901005878babe77.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/fdfa2f2ed68e8187.svg)](https://github.com/yudharn/HyperCool/releases)
   ![](/assets/f00e750980c4236b.svg)
   [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/9bbb41223565e52576bc905165eeea85b1b0eacd/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/89c3ccfa745fa810fc27b3a99e703bef138fb880/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/9bbb41223565e52576bc905165eeea85b1b0eacd/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/89c3ccfa745fa810fc27b3a99e703bef138fb880/CHANGELOG.md).
 
 ## Features
 
@@ -94,6 +94,8 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 - Recent activity, keeper status, search
 
 - Battery check, battery history, idle drain, top battery use, wake sources, CPU use now, battery calibration
+
+- WebUI in English, Indonesian, Simplified Chinese, Russian, French, Spanish, Polish, Turkish, Vietnamese and Arabic
 
 - Bug report in one tap
 
@@ -196,6 +198,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/9bbb41223565e52576bc905165eeea85b1b0eacd/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/89c3ccfa745fa810fc27b3a99e703bef138fb880/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).

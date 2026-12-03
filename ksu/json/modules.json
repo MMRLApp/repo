@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796204283.653
+    "timestamp": 1796306394.295
   },
   "modules": [
     {
@@ -19,9 +19,9 @@
       "description": "拟步 · 智能步数与步数管理",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/README.md",
       "support": "https://github.com/xiaoji0308/Steps",
-      "icon": "https://modules.kernelsu.org/assets/d9b91231a002a670.png",
+      "icon": "https://modules.kernelsu.org/assets/dddd96b10cbeec75.webp",
       "added": 1794280035,
-      "timestamp": 1796201162,
+      "timestamp": 1796219567.54,
       "size": 120811,
       "permissions": [],
       "features": {},
@@ -63,8 +63,8 @@
     {
       "id": "acc",
       "name": "Advanced Charging Controller (ACC) with WebUI",
-      "version": "v1.6.0 (ACC: dev-2025-06-06)",
-      "versionCode": 10600,
+      "version": "v1.7.0 (ACC: dev-2025-06-06)",
+      "versionCode": 10700,
       "author": "Infiniti151, VR25",
       "description": "Extend your battery's service life by controlling charging current, temperature, and voltage.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/acc/README.md",
@@ -77,8 +77,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/26ef13138d9c44b8.png",
       "added": 1793897102,
-      "timestamp": 1796203379.285,
-      "size": 548317,
+      "timestamp": 1796300634.53,
+      "size": 391550,
       "permissions": [],
       "features": {},
       "stars": 16,
@@ -97,6 +97,14 @@
           "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.6.0/acc-with-webui_v1.6.0_10600.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/acc/changelogs/v1.6.0__ACC__dev-2025-06-06_.md",
           "size": 548317
+        },
+        {
+          "timestamp": 1796300601,
+          "version": "v1.7.0 (ACC: dev-2025-06-06)",
+          "versionCode": 10700,
+          "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/acc/changelogs/v1.7.0__ACC__dev-2025-06-06_.md",
+          "size": 391550
         }
       ]
     },
@@ -259,7 +267,7 @@
       "size": 22147957,
       "permissions": [],
       "features": {},
-      "stars": 14,
+      "stars": 16,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -304,7 +312,7 @@
       "size": 1407652,
       "permissions": [],
       "features": {},
-      "stars": 112,
+      "stars": 113,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -354,7 +362,7 @@
       "size": 1209324,
       "permissions": [],
       "features": {},
-      "stars": 4,
+      "stars": 5,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795696784,
@@ -528,7 +536,7 @@
       "size": 9933931,
       "permissions": [],
       "features": {},
-      "stars": 3,
+      "stars": 4,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -638,8 +646,8 @@
     {
       "id": "CertBridge",
       "name": "证书桥",
-      "version": "v5.2.0",
-      "versionCode": 50200,
+      "version": "v5.2.1",
+      "versionCode": 50210,
       "author": "许小墨",
       "description": "把 Reqable / ProxyPin / 自定义 PEM 注入系统信任库，兼容 Magisk、KernelSU、APatch。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CertBridge/README.md",
@@ -652,8 +660,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/2ed88922ec2dff12.png",
       "added": 1791735507,
-      "timestamp": 1795673998,
-      "size": 5622549,
+      "timestamp": 1796285633,
+      "size": 5623227,
       "permissions": [],
       "features": {},
       "stars": 76,
@@ -680,6 +688,14 @@
           "zipUrl": "https://github.com/Eikeitsu/CertBridge/releases/download/v5.2.0/CertBridge_v5.2.0_arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CertBridge/changelogs/v5.2.0.md",
           "size": 5622549
+        },
+        {
+          "timestamp": 1796285633,
+          "version": "v5.2.1",
+          "versionCode": 50210,
+          "zipUrl": "https://github.com/Eikeitsu/CertBridge/releases/download/v5.2.1/CertBridge_v5.2.1_arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CertBridge/changelogs/v5.2.1.md",
+          "size": 5623227
         }
       ]
     },
@@ -803,23 +819,24 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "4.4.4",
-      "versionCode": 444,
+      "version": "v4.5.2",
+      "versionCode": 452,
       "author": "liancan",
-      "description": "面向 Android Root 设备的智能清理、文件整理与自动维护模块，提供 WebUI 可视化管理、规则控制和定时任务。",
+      "description": "面向 Android Root 设备的智能清理模块：自动发现应用、扫描缓存与残留、分析空间占用，六道校验后安全清理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
       "support": "https://github.com/yunyu614/AutoPurge-Pro/issues",
+      "license": "GPL-3.0",
       "categories": [
         "android",
         "root",
         "cleaner",
-        "file-management",
+        "storage",
         "automation",
         "webui"
       ],
       "added": 1795296234,
-      "timestamp": 1795332560.095,
-      "size": 3533394,
+      "timestamp": 1796297209,
+      "size": 3796544,
       "permissions": [],
       "features": {},
       "stars": 21,
@@ -838,6 +855,22 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.4.4/Clear_Rubbish-444-4.4.4.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/4.4.4.md",
           "size": 3533394
+        },
+        {
+          "timestamp": 1796295989,
+          "version": "v4.5.1",
+          "versionCode": 451,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.1/Clear_Rubbish-451-4.5.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v4.5.1.md",
+          "size": 3796458
+        },
+        {
+          "timestamp": 1796297209,
+          "version": "v4.5.2",
+          "versionCode": 452,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.2/Clear_Rubbish-452-4.5.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v4.5.2.md",
+          "size": 3796544
         }
       ]
     },
@@ -1014,7 +1047,7 @@
       "size": 11548251,
       "permissions": [],
       "features": {},
-      "stars": 446,
+      "stars": 447,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1100,7 +1133,7 @@
       "size": 898504,
       "permissions": [],
       "features": {},
-      "stars": 181,
+      "stars": 184,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1122,8 +1155,8 @@
     {
       "id": "CRecordEvolution",
       "name": "CRecord Evolution",
-      "version": "1.4.0",
-      "versionCode": 40,
+      "version": "1.4.3",
+      "versionCode": 43,
       "author": "f1owkang, hcnk3HrzQe",
       "description": "在 root 管理器的模块描述里实时显示电池健康度，内置 WebUI 估算曲线，刷入即用、零配置。 | Real-time battery health in your root manager's module description, with a built-in WebUI — flash and go, zero configuration.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/README.md",
@@ -1138,8 +1171,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/ef5a7662da7b1a2d.png",
       "added": 1792338984,
-      "timestamp": 1795768783.857,
-      "size": 3174952,
+      "timestamp": 1796299393.699,
+      "size": 3273621,
       "permissions": [],
       "features": {},
       "stars": 37,
@@ -1198,6 +1231,14 @@
           "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.0/CRecordEvolution-40-1.4.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/changelogs/1.4.0.md",
           "size": 3174952
+        },
+        {
+          "timestamp": 1796299370,
+          "version": "1.4.3",
+          "versionCode": 43,
+          "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.3/CRecordEvolution-43-1.4.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/changelogs/1.4.3.md",
+          "size": 3273621
         }
       ]
     },
@@ -1221,8 +1262,9 @@
         "wipe",
         "anti-forensics"
       ],
+      "icon": "https://modules.kernelsu.org/assets/46c774f6a23ecf28.png",
       "added": 1795823737,
-      "timestamp": 1796132644.615,
+      "timestamp": 1796233558.927,
       "size": 15161,
       "permissions": [],
       "features": {},
@@ -1267,7 +1309,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 940,
+      "stars": 942,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1314,7 +1356,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 515,
+      "stars": 517,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -1547,7 +1589,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 328,
+      "stars": 329,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -1774,7 +1816,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1897,
+      "stars": 1904,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -1836,8 +1878,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.4",
-      "versionCode": 254,
+      "version": "v2.5.5",
+      "versionCode": 255,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -1850,28 +1892,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1794926926,
-      "timestamp": 1796168962.277,
-      "size": 791735,
+      "added": 1795154422,
+      "timestamp": 1796271039.021,
+      "size": 843473,
       "permissions": [],
       "features": {},
-      "stars": 46,
+      "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794926926,
+        "added": 1795154422,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794926926,
-          "version": "v2.3.6",
-          "versionCode": 236,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.3.6/HyperCool_v2.3.6.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.3.6.md",
-          "size": 361956
-        },
         {
           "timestamp": 1795154422,
           "version": "v2.3.7",
@@ -1943,6 +1977,14 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.4.md",
           "size": 791735
+        },
+        {
+          "timestamp": 1796217337,
+          "version": "v2.5.5",
+          "versionCode": 255,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.5/HyperCool_v2.5.5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.5.md",
+          "size": 843473
         }
       ]
     },
@@ -2086,7 +2128,7 @@
       "size": 73059236,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 20,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792659288,
@@ -2456,7 +2498,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 649,
+      "stars": 651,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2514,7 +2556,7 @@
       "size": 3447,
       "permissions": [],
       "features": {},
-      "stars": 79,
+      "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2576,8 +2618,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.4",
-      "versionCode": 10622,
+      "version": "v1.9.5",
+      "versionCode": 10623,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -2590,28 +2632,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1793677927,
-      "timestamp": 1796203301.031,
-      "size": 61446052,
+      "added": 1794038641,
+      "timestamp": 1796292099.223,
+      "size": 61599725,
       "permissions": [],
       "features": {},
-      "stars": 238,
+      "stars": 239,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1793677927,
+        "added": 1794038641,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1793677927,
-          "version": "v1.8.4",
-          "versionCode": 10612,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.8.4/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.8.4.md",
-          "size": 65461674
-        },
         {
           "timestamp": 1794038641,
           "version": "v1.8.5",
@@ -2683,6 +2717,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.4/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.4.md",
           "size": 61446052
+        },
+        {
+          "timestamp": 1796206324,
+          "version": "v1.9.5",
+          "versionCode": 10623,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.5/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.5.md",
+          "size": 61599725
         }
       ]
     },
@@ -2989,7 +3031,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1509,
+      "stars": 1513,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -3104,7 +3146,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 778,
+      "stars": 786,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3154,7 +3196,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 803,
+      "stars": 804,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3200,8 +3242,8 @@
     {
       "id": "oplus-cloud-block",
       "name": "ColorOS 温控与云控",
-      "version": "01.7.76",
-      "versionCode": 187,
+      "version": "01.7.77",
+      "versionCode": 188,
       "author": "谋事在人成事在天",
       "description": "解除 ColorOS/一加出厂 CPU 频率上限（大核 58%→100%），拦截 OTA 与云控，带温度保护与内存面板。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/oplus-cloud-block/README.md",
@@ -3214,11 +3256,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/560d9b835338b4aa.png",
       "added": 1794161870,
-      "timestamp": 1795583898,
-      "size": 168486,
+      "timestamp": 1796208660,
+      "size": 171816,
       "permissions": [],
       "features": {},
-      "stars": 8,
+      "stars": 9,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -3258,6 +3300,14 @@
           "zipUrl": "https://github.com/706412584/ColorOS-thermal/releases/download/v01.7.76/oplus-cloud-block-v01.7.76.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/oplus-cloud-block/changelogs/01.7.76.md",
           "size": 168486
+        },
+        {
+          "timestamp": 1796208660,
+          "version": "01.7.77",
+          "versionCode": 188,
+          "zipUrl": "https://github.com/706412584/ColorOS-thermal/releases/download/v01.7.77/oplus-cloud-block-v01.7.77.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/oplus-cloud-block/changelogs/01.7.77.md",
+          "size": 171816
         }
       ]
     },
@@ -3280,7 +3330,7 @@
       "size": 692511,
       "permissions": [],
       "features": {},
-      "stars": 4274,
+      "stars": 4277,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3436,7 +3486,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 183,
+      "stars": 186,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3472,11 +3522,11 @@
         "props"
       ],
       "added": 1795838017,
-      "timestamp": 1796199855.156,
+      "timestamp": 1796279474.647,
       "size": 71875,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 65,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795838017,
@@ -3534,12 +3584,20 @@
           "size": 71875
         },
         {
-          "timestamp": 1796203894,
-          "version": "v0.4.2-canary-20994c2",
-          "versionCode": 1799936731,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-20994c2/rkp-mfr-auto-canary-v0.4.2-20994c2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-canary-20994c2.md",
-          "size": 87452
+          "timestamp": 1796286696,
+          "version": "v0.4.2-canary-a90d4a4",
+          "versionCode": 1799938111,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-a90d4a4/rkp-mfr-auto-canary-v0.4.2-a90d4a4.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-canary-a90d4a4.md",
+          "size": 95799
+        },
+        {
+          "timestamp": 1796292071,
+          "version": "v0.4.3",
+          "versionCode": 1799938201,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.3.md",
+          "size": 95789
         }
       ]
     },
@@ -3563,7 +3621,7 @@
       "size": 13457214,
       "permissions": [],
       "features": {},
-      "stars": 45,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793622993,
@@ -3672,7 +3730,7 @@
       "size": 1212709,
       "permissions": [],
       "features": {},
-      "stars": 48,
+      "stars": 49,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658,
@@ -4159,7 +4217,7 @@
       "size": 65468631,
       "permissions": [],
       "features": {},
-      "stars": 106,
+      "stars": 108,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4198,12 +4256,13 @@
         "sftp",
         "webui"
       ],
+      "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1796162807.458,
+      "timestamp": 1796233558.927,
       "size": 2651901,
       "permissions": [],
       "features": {},
-      "stars": 27,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -4249,7 +4308,7 @@
       "size": 4812447,
       "permissions": [],
       "features": {},
-      "stars": 152,
+      "stars": 153,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4271,8 +4330,8 @@
     {
       "id": "vdinstaller",
       "name": "VD Installer",
-      "version": "v1.05.1",
-      "versionCode": 100501,
+      "version": "v1.06",
+      "versionCode": 100600,
       "author": "VD171",
       "description": "Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, driven from a KernelSU/APatch/Magisk WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/README.md",
@@ -4288,12 +4347,13 @@
         "apk",
         "webui"
       ],
+      "icon": "https://modules.kernelsu.org/assets/0575cd154727829d.png",
       "added": 1796105853,
-      "timestamp": 1796147387,
-      "size": 4062645,
+      "timestamp": 1796297270,
+      "size": 4095082,
       "permissions": [],
       "features": {},
-      "stars": 30,
+      "stars": 32,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -4317,6 +4377,14 @@
           "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.05.1.md",
           "size": 4062645
+        },
+        {
+          "timestamp": 1796297270,
+          "version": "v1.06",
+          "versionCode": 100600,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.06.md",
+          "size": 4095082
         }
       ]
     },
@@ -4399,8 +4467,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.0-10168",
-      "versionCode": 10168,
+      "version": "v0.5.0-10169",
+      "versionCode": 10169,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -4411,28 +4479,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1794281259,
-      "timestamp": 1796152534,
-      "size": 3702567,
+      "added": 1794742610,
+      "timestamp": 1796296478,
+      "size": 3703117,
       "permissions": [],
       "features": {},
-      "stars": 173,
+      "stars": 178,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794281259,
+        "added": 1794742610,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794281259,
-          "version": "v0.4.0-10150",
-          "versionCode": 10150,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-42749029599/YukiZygisk-v0.4.0-10150-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10150.md",
-          "size": 3411996
-        },
         {
           "timestamp": 1794742610,
           "version": "v0.4.0-10151",
@@ -4504,14 +4564,22 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46723411359/YukiZygisk-v0.5.0-10168-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10168.md",
           "size": 3702567
+        },
+        {
+          "timestamp": 1796296478,
+          "version": "v0.5.0-10169",
+          "versionCode": 10169,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47093159516/YukiZygisk-v0.5.0-10169-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10169.md",
+          "size": 3703117
         }
       ]
     },
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.235 (235-ebdaeb1-release)",
-      "versionCode": 235,
+      "version": "1.237 (237-98610d4-release)",
+      "versionCode": 237,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -4524,36 +4592,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796008327,
-      "timestamp": 1796056847,
-      "size": 7969306,
+      "added": 1796014636,
+      "timestamp": 1796235112,
+      "size": 7432730,
       "permissions": [],
       "features": {},
       "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796008327,
+        "added": 1796014636,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796008327,
-          "version": "1.224 (224-f5141f6-release)",
-          "versionCode": 224,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v224-f5141f6/FuseHide-1.224_224-f5141f6-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.224__224-f5141f6-release_.md",
-          "size": 7952922
-        },
-        {
-          "timestamp": 1796013587,
-          "version": "1.225 (225-d458642-release)",
-          "versionCode": 225,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v225-d458642/FuseHide-1.225_225-d458642-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.225__225-d458642-release_.md",
-          "size": 7952922
-        },
         {
           "timestamp": 1796014636,
           "version": "1.226 (226-751bdeb-release)",
@@ -4617,6 +4669,22 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v235-ebdaeb1/FuseHide-1.235_235-ebdaeb1-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.235__235-ebdaeb1-release_.md",
           "size": 7969306
+        },
+        {
+          "timestamp": 1796231966,
+          "version": "1.236 (236-cfdb52a-release)",
+          "versionCode": 236,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v236-cfdb52a/FuseHide-1.236_236-cfdb52a-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.236__236-cfdb52a-release_.md",
+          "size": 7948826
+        },
+        {
+          "timestamp": 1796235112,
+          "version": "1.237 (237-98610d4-release)",
+          "versionCode": 237,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v237-98610d4/FuseHide-1.237_237-98610d4-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.237__237-98610d4-release_.md",
+          "size": 7432730
         }
       ]
     },
@@ -4752,7 +4820,7 @@
       "size": 6564555,
       "permissions": [],
       "features": {},
-      "stars": 126,
+      "stars": 127,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794932172,

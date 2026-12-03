@@ -1,6 +1,6 @@
 # RKP Manufacturer Auto-Match
 
-[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/README.zh-CN.md)
+[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/README.zh-CN.md)
 
 Simple KSU / APatch / Magisk module to auto-match manufacturer props with your active RKP keybox.
 
@@ -21,25 +21,25 @@ Found a problem? In the WebUI open **Settings > Report Issue**. If a keystore en
 Page
 What is in it
 
-[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/keystore.md)
+[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/keystore.md)
 Supported modules, keybox locations, how the active keybox is chosen
 
-[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/how-it-works.md)
+[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/how-it-works.md)
 Props, Zygisk per-app restore, whitelist / blacklist mode, detector apps, Oh My Keymint attestation IDs
 
-[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/install.md)
+[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/install.md)
 Install, hot-install, update, uninstall, dry-run
 
-[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/webui.md)
+[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/webui.md)
 Home, Apps and Settings tabs
 
-[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/notes.md)
+[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/notes.md)
 Pixel Camera, strict banking / UPI apps
 
-[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/troubleshooting.md)
+[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/troubleshooting.md)
 Every error code in the WebUI, what it means and what to do
 
-[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/roadmap.md)
+[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/roadmap.md)
 What is planned and why
 
 ## Recommended pair
@@ -48,11 +48,23 @@ What is planned and why
 
 Installing both the original Oh My Keymint and this addon next to RKP Manufacturer Auto-Match is **optional but recommended**; the three are made to work together, and each one points to the others (the OhMyKeymint-webui-addon README recommends this module too). The installer of this module only prints a short note about them (🟢 installed / 🟡 optional, with the link); it never asks, installs or changes anything for them.
 
-The Home tab here has a **Recommended modules** card for it: 🟢 green when it is installed, 🟡 yellow with an **Install** button when it is not. The button downloads the latest release from GitHub (that repository only, checked to be the addon) and installs it with your module manager, no browser needed. If it fails, nothing is changed.
+The Home tab here has a **Recommended modules** card for it: 🔗 **Connected** when it is installed, 🟡 yellow with an **Install** button when it is not. The button downloads the latest release from GitHub (that repository only, checked to be the addon) and installs it with your module manager, no browser needed. If it fails, nothing is changed.
+
+### Better together (optional)
+
+Each module works on its own. Installed together, they also:
+
+- **Apply a new keybox right away.** A keybox you apply, restore or remove in the addon's Keybox tab is applied in RKP-Mfr-Auto-Match at once (its Hot Apply), so the manufacturer props follow the keybox without a reboot.
+
+- **Check each other.** The addon's **Health** tab has a row for RKP-Mfr-Auto-Match: whether its manufacturer props match your keybox, whether it needs Zygisk, and an **Apply keybox in RKP** button if it has not caught up.
+
+- **Share updates.** With the update check on, each WebUI shows the other module's update at the top of its first page, with a button that opens the other WebUI in the same manager (KernelSU and its forks, APatch, MMRL, WebUI X, KsuWebUI).
+
+- **Show the link.** The recommended-module card says 🔗 **Connected** when the other one is installed, 🟡 with an **Install** button when it is not.
 
 ## Roadmap
 
-Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/docs/roadmap.md).
+Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/docs/roadmap.md).
 
 -  Auto-read `map[3]` manufacturer from the keybox
 
@@ -84,7 +96,7 @@ Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Aut
 
 ## Credits
 
-- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ba1165a60646067a9affc8c7154328a1c70a44ba/archive/fix-rkp.sh)). This module grew from it.
+- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/a7321e2981edfc013891eb4f8a283320f4222a9d/archive/fix-rkp.sh)). This module grew from it.
 
 - [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint): the original Oh My Keymint, the preferred keystore module.
 
