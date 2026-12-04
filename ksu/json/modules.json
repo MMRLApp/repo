@@ -7,22 +7,22 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796376061.355
+    "timestamp": 1796414355.407
   },
   "modules": [
     {
       "id": "A-STEPS",
       "name": "拟步[HyperOS]",
-      "version": "1202",
-      "versionCode": 20261202,
+      "version": "1204",
+      "versionCode": 20261204,
       "author": "xiaoji0308",
       "description": "拟步 · 智能步数与步数管理",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/README.md",
       "support": "https://github.com/xiaoji0308/Steps",
       "icon": "https://modules.kernelsu.org/assets/dddd96b10cbeec75.webp",
       "added": 1794280035,
-      "timestamp": 1796219567.54,
-      "size": 120811,
+      "timestamp": 1796378717,
+      "size": 121650,
       "permissions": [],
       "features": {},
       "stars": 19,
@@ -57,6 +57,14 @@
           "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1203/26.1202.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1202.md",
           "size": 120811
+        },
+        {
+          "timestamp": 1796378717,
+          "version": "1204",
+          "versionCode": 20261204,
+          "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1204/26.1204.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1204.md",
+          "size": 121650
         }
       ]
     },
@@ -267,7 +275,7 @@
       "size": 22147957,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -544,7 +552,7 @@
       "size": 9933931,
       "permissions": [],
       "features": {},
-      "stars": 7,
+      "stars": 8,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -847,7 +855,7 @@
       "size": 3798068,
       "permissions": [],
       "features": {},
-      "stars": 22,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1071,7 +1079,7 @@
       "size": 11548251,
       "permissions": [],
       "features": {},
-      "stars": 447,
+      "stars": 448,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1195,11 +1203,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/ef5a7662da7b1a2d.png",
       "added": 1792338984,
-      "timestamp": 1796306338.837,
+      "timestamp": 1796405443.243,
       "size": 3273621,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1380,7 +1388,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 519,
+      "stars": 520,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -1840,7 +1848,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1908,
+      "stars": 1915,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -1917,11 +1925,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1795268921,
-      "timestamp": 1796361881.468,
+      "timestamp": 1796393639.693,
       "size": 861001,
       "permissions": [],
       "features": {},
-      "stars": 52,
+      "stars": 53,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795268921,
@@ -2195,7 +2203,7 @@
       "size": 107758,
       "permissions": [],
       "features": {},
-      "stars": 29,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794032147,
@@ -2351,7 +2359,7 @@
       "size": 84755,
       "permissions": [],
       "features": {},
-      "stars": 16,
+      "stars": 17,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793364449,
@@ -3055,7 +3063,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1514,
+      "stars": 1515,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -3220,7 +3228,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 811,
+      "stars": 816,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3284,7 +3292,7 @@
       "size": 171816,
       "permissions": [],
       "features": {},
-      "stars": 9,
+      "stars": 10,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -3354,7 +3362,7 @@
       "size": 692511,
       "permissions": [],
       "features": {},
-      "stars": 4279,
+      "stars": 4285,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3532,8 +3540,8 @@
     {
       "id": "rkp_mfr_auto",
       "name": "RKP Manufacturer Auto-Match",
-      "version": "v0.4.2-hotfix.2",
-      "versionCode": 1799936494,
+      "version": "v0.4.4",
+      "versionCode": 1799940181,
       "author": "Najip",
       "description": "Auto-detect RKP keybox map[3] manufacturer and match props at boot with Zygisk per-app restore.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/README.md",
@@ -3545,28 +3553,20 @@
         "zygisk",
         "props"
       ],
-      "added": 1795838017,
-      "timestamp": 1796279474.647,
-      "size": 71875,
+      "added": 1796178248,
+      "timestamp": 1796410911,
+      "size": 95892,
       "permissions": [],
       "features": {},
-      "stars": 65,
+      "stars": 69,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795838017,
+        "added": 1796178248,
         "source": "https://github.com/Najip/RKP-Mfr-Auto-Match",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795838017,
-          "version": "v0.4.0",
-          "versionCode": 1799930633,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.0/rkp-mfr-auto-v0.4.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.0.md",
-          "size": 49853
-        },
         {
           "timestamp": 1796178248,
           "version": "v0.4.1-pre.2",
@@ -3630,6 +3630,22 @@
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.2-canary-1427412-b119/rkp-mfr-auto-canary-v0.4.2-1427412.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.2-canary-1427412.md",
           "size": 95902
+        },
+        {
+          "timestamp": 1796361859,
+          "version": "v0.4.4-pre.1",
+          "versionCode": 1799939363,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4-pre.1/rkp-mfr-auto-v0.4.4-pre.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.4-pre.1.md",
+          "size": 95895
+        },
+        {
+          "timestamp": 1796410911,
+          "version": "v0.4.4",
+          "versionCode": 1799940181,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.4.md",
+          "size": 95892
         }
       ]
     },
@@ -3653,7 +3669,7 @@
       "size": 13457214,
       "permissions": [],
       "features": {},
-      "stars": 46,
+      "stars": 48,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793622993,
@@ -3894,7 +3910,7 @@
       "size": 11109,
       "permissions": [],
       "features": {},
-      "stars": 0,
+      "stars": 1,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795266813,
@@ -3916,8 +3932,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.12.11",
-      "versionCode": 1211,
+      "version": "v0.12.15",
+      "versionCode": 1215,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -3927,52 +3943,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1796200542,
-      "timestamp": 1796356344,
-      "size": 1898763,
+      "added": 1796334390,
+      "timestamp": 1796391627,
+      "size": 1911045,
       "permissions": [],
       "features": {},
-      "stars": 7,
+      "stars": 8,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796200542,
+        "added": 1796334390,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796200542,
-          "version": "v0.10.64",
-          "versionCode": 1064,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.10.64/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.10.64.md",
-          "size": 10103002
-        },
-        {
-          "timestamp": 1796317447,
-          "version": "v0.12.0",
-          "versionCode": 1200,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.0.md",
-          "size": 1846330
-        },
-        {
-          "timestamp": 1796322459,
-          "version": "v0.12.1",
-          "versionCode": 1201,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.1/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.1_7.md",
-          "size": 1378699
-        },
-        {
-          "timestamp": 1796329695,
-          "version": "v0.12.1",
-          "versionCode": 1201,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.3/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.1.md",
-          "size": 1378699
-        },
         {
           "timestamp": 1796334390,
           "version": "v0.12.4",
@@ -4020,6 +4004,38 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.11.md",
           "size": 1898763
+        },
+        {
+          "timestamp": 1796381036,
+          "version": "v0.12.12",
+          "versionCode": 1212,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.12.md",
+          "size": 1905508
+        },
+        {
+          "timestamp": 1796382193,
+          "version": "v0.12.13",
+          "versionCode": 1213,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.13.md",
+          "size": 1905599
+        },
+        {
+          "timestamp": 1796386417,
+          "version": "v0.12.14",
+          "versionCode": 1214,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.14.md",
+          "size": 1910435
+        },
+        {
+          "timestamp": 1796391627,
+          "version": "v0.12.15",
+          "versionCode": 1215,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.15/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.15.md",
+          "size": 1911045
         }
       ]
     },
@@ -4413,7 +4429,7 @@
       "size": 4812447,
       "permissions": [],
       "features": {},
-      "stars": 155,
+      "stars": 157,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4458,7 +4474,7 @@
       "size": 4095082,
       "permissions": [],
       "features": {},
-      "stars": 32,
+      "stars": 33,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -4910,8 +4926,8 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "version": "v2.22.2.2 (500-68d8953-release)",
-      "versionCode": 500,
+      "version": "v2.22.4 (513-f426ade-release)",
+      "versionCode": 513,
       "author": "baaad",
       "description": "A from-scratch, standalone implementation of the Zygisk Next API",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/README.md",
@@ -4920,36 +4936,20 @@
       "categories": [
         "system"
       ],
-      "added": 1794932172,
-      "timestamp": 1795872611.692,
-      "size": 6564555,
+      "added": 1795522331,
+      "timestamp": 1796405601,
+      "size": 13296599,
       "permissions": [],
       "features": {},
-      "stars": 129,
+      "stars": 128,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794932172,
+        "added": 1795522331,
         "source": "https://github.com/VeryBaaad/ZNNext",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794932172,
-          "version": "v2.18.0.2 (424-770efca-release)",
-          "versionCode": 424,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.2/ZNNext-v2.18.0.2-424-770efca-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v2.18.0.2__424-770efca-release_.md",
-          "size": 6146217
-        },
-        {
-          "timestamp": 1795345100,
-          "version": "v2.18.0.3 (432-ffcf6b8-release)",
-          "versionCode": 432,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.18.0.3/ZNNext-v2.18.0.3-432-ffcf6b8-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v2.18.0.3__432-ffcf6b8-release_.md",
-          "size": 6144330
-        },
         {
           "timestamp": 1795522331,
           "version": "v2.19.0 (440-3d5c8e9-release)",
@@ -5013,6 +5013,22 @@
           "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.2.2/ZNNext-v2.22.2.2-500-68d8953-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v2.22.2.2__500-68d8953-release_.md",
           "size": 6564555
+        },
+        {
+          "timestamp": 1796393613,
+          "version": "v2.22.3.33 (511-d386f5e-release)",
+          "versionCode": 511,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.3.33/ZNNext-v2.22.3.33-511-d386f5e-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v2.22.3.33__511-d386f5e-release_.md",
+          "size": 13232138
+        },
+        {
+          "timestamp": 1796405601,
+          "version": "v2.22.4 (513-f426ade-release)",
+          "versionCode": 513,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v2.22.4__513-f426ade-release_.md",
+          "size": 13296599
         }
       ]
     }

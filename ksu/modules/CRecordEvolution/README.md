@@ -3,12 +3,12 @@
 **Battery health written right into your root manager's module description — flash and go, zero configuration**
 
 [![](/assets/4889a832e105730f.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
-[![](/assets/e4c823ff38c464fe.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
+[![](/assets/54c4766caabfc97d.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
 [![](/assets/434c512d59364215.svg)](https://go.dev/)
 [![](/assets/83dc0fd4758526e3.svg)](#user-content-installation)
-[![](/assets/242cc50003eddf0f.svg)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/LICENSE)
+[![](/assets/242cc50003eddf0f.svg)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/LICENSE)
 
-English | [简体中文（中文说明）](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/README_ZH.md)
+English | [简体中文（中文说明）](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/README_ZH.md)
 
 [Features](#user-content-features) | [Screenshots](#user-content-screenshots) | [Installation](#user-content-installation) | [How it works](#user-content-how-it-works) | [FAQ](#user-content-faq) | [Build from source](#user-content-build-from-source) | [Acknowledgements](#user-content-acknowledgements)
 
@@ -22,23 +22,23 @@ History · Records
 History · Trends
 Settings
 
-[![](/assets/ad7345434357ce83.png)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/images/overview-en.png)
-[![](/assets/8b04c06066ade3ef.png)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/images/health-en.png)
-[![](/assets/14f5d91449070ece.png)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/images/history-en.png)
-[![](/assets/763534584e053262.png)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/images/trends-en.png)
-[![](/assets/97756fd655c9db32.png)](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/images/settings-en.png)
+[![](/assets/ad7345434357ce83.png)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/images/overview-en.png)
+[![](/assets/8b04c06066ade3ef.png)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/images/health-en.png)
+[![](/assets/14f5d91449070ece.png)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/images/history-en.png)
+[![](/assets/763534584e053262.png)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/images/trends-en.png)
+[![](/assets/97756fd655c9db32.png)](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/images/settings-en.png)
 
 ## Features
 
 - **Module description** shows kernel and measured health, capacity, cycles and temperature, with shorter labels on narrow screens.
 
-- **Overview** shows live charge, progress and time to full. The health card gives status, accepted samples and update age.
+- **Overview** shows live charge, progress and time to full, plus the device model and any battery technology or model reported by the device. The health card gives status, accepted samples and update age.
 
-- **Health** combines four capacity checks, a permanent daily archive and observations such as ICA and CCCT. Significant trends show weekly loss and time to 80%.
+- **Health** shows a recent capacity trend, a permanent daily archive, four capacity checks, the evidence behind the latest estimate, and observations such as ICA and CCCT.
 
-- **History** filters charge and discharge by 7/30/90 days, reveals rejected estimates on demand and opens five synchronized session curves with screen state.
+- **History** filters charge and discharge by 7/30/90 days, reveals rejected estimates on demand, and previews or opens five synchronized session curves. Full curves include screen state when available.
 
-- **Interface** offers Miuix and Material 3 navigation, swipe paging, a collapsing header, light/dark/AMOLED themes, host colors and English/Chinese.
+- **Interface** offers Miuix and Material 3 navigation, swipe paging, a collapsing header, light/dark/AMOLED themes, host colors, preset and custom accents, a system font option, and English/Chinese.
 
 - **Fully offline**, with zero telemetry and on-device records and learning data.
 
@@ -91,33 +91,33 @@ CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags "-s -w" -o bin
 
 ```
 
-See [AGENTS.md](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/AGENTS.md) for development, command and release details.
+See [AGENTS.md](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/AGENTS.md) for development, command and release details.
 
 ## Research
 
-Papers consulted during design (PDF library in [`docs/`](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/)):
+Papers consulted during design (PDF library in [`docs/`](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/)):
 
-- Severson et al., *Nature Energy* (2019), predicting cycle life from early-cycle data. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/01-severson2019-nature-energy-a.pdf) · [Publication](https://doi.org/10.1038/s41560-019-0356-8)
+- Severson et al., *Nature Energy* (2019), predicting cycle life from early-cycle data. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/01-severson2019-nature-energy-a.pdf) · [Publication](https://doi.org/10.1038/s41560-019-0356-8)
 
-- He & Shin, ACM e-Energy (2023), voltage-relaxation fingerprinting. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/02-vhealth-eenergy23-acm-a.pdf) · [Publication](https://doi.org/10.1145/3575813.3576875)
+- He & Shin, ACM e-Energy (2023), voltage-relaxation fingerprinting. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/02-vhealth-eenergy23-acm-a.pdf) · [Publication](https://doi.org/10.1145/3575813.3576875)
 
-- Lin et al., *Energy* (2022), constant-current charging time (CCCT). [SSRN preprint PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/03-lin2022-ccct-energy-ssrn-preprint-a.pdf) · [Published article](https://doi.org/10.1016/j.energy.2022.123556) · [SSRN 4018988](https://doi.org/10.2139/ssrn.4018988)
+- Lin et al., *Energy* (2022), constant-current charging time (CCCT). [SSRN preprint PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/03-lin2022-ccct-energy-ssrn-preprint-a.pdf) · [Published article](https://doi.org/10.1016/j.energy.2022.123556) · [SSRN 4018988](https://doi.org/10.2139/ssrn.4018988)
 
-- Fly & Chen, *Journal of Energy Storage* (2020), the effect of charge and discharge rates on ICA. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/04-flychen2020-ica-rate-jes-b.pdf) · [Publication](https://doi.org/10.1016/j.est.2020.101329)
+- Fly & Chen, *Journal of Energy Storage* (2020), the effect of charge and discharge rates on ICA. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/04-flychen2020-ica-rate-jes-b.pdf) · [Publication](https://doi.org/10.1016/j.est.2020.101329)
 
-- Beatty, Strickland & Ferreira, *Energies* (2024), review of ICA/DVA curve generation methods. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/05-mdpi2024-ica-dqdv-review-b.pdf) · [Publication](https://doi.org/10.3390/en17174309)
+- Beatty, Strickland & Ferreira, *Energies* (2024), review of ICA/DVA curve generation methods. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/05-mdpi2024-ica-dqdv-review-b.pdf) · [Publication](https://doi.org/10.3390/en17174309)
 
-- Kenney et al. (2024), capacity fade prediction and uncertainty in probabilistic models. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/06-arxiv2410.06422-bayesian-fade-c.pdf) · [arXiv v1](https://arxiv.org/abs/2410.06422v1)
+- Kenney et al. (2024), capacity fade prediction and uncertainty in probabilistic models. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/06-arxiv2410.06422-bayesian-fade-c.pdf) · [arXiv v1](https://arxiv.org/abs/2410.06422v1)
 
-- Zhang, Fu & Pei, *ICCK Transactions on Electric and Hybrid Vehicles* (2025), background on errors in coulomb-counting SOC estimation. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/07-icck2025-coulomb-counting-d.pdf) · [Publication](https://www.icck.org/article/abs/tehv.2025.326438)
+- Zhang, Fu & Pei, *ICCK Transactions on Electric and Hybrid Vehicles* (2025), background on errors in coulomb-counting SOC estimation. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/07-icck2025-coulomb-counting-d.pdf) · [Publication](https://www.icck.org/article/abs/tehv.2025.326438)
 
-- He & Shin (2017), an early preprint of the same V-Health research. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/docs/08-arxiv1711.03651-vhealth-preprint-c.pdf) · [arXiv v1](https://arxiv.org/abs/1711.03651v1)
+- He & Shin (2017), an early preprint of the same V-Health research. [PDF](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/docs/08-arxiv1711.03651-vhealth-preprint-c.pdf) · [arXiv v1](https://arxiv.org/abs/1711.03651v1)
 
 The ± shown by the ML build is an RLS relative-uncertainty indicator, not a strict statistical confidence interval.
 
 ## Contributing
 
-Issues and pull requests are welcome. Read [`CONTRIBUTING.md`](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/CONTRIBUTING.md) for the local build/test commands and commit style, report vulnerabilities privately as described in [`SECURITY.md`](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/SECURITY.md), and follow the [`CODE_OF_CONDUCT.md`](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/.github/CODE_OF_CONDUCT.md).
+Issues and pull requests are welcome. Read [`CONTRIBUTING.md`](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/CONTRIBUTING.md) for the local build/test commands and commit style, report vulnerabilities privately as described in [`SECURITY.md`](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/SECURITY.md), and follow the [`CODE_OF_CONDUCT.md`](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/.github/CODE_OF_CONDUCT.md).
 
 When reporting a battery or estimate issue, attach the redacted `batteryd diag` output (Settings → Copy diagnostics) instead of screenshots only.
 
@@ -138,6 +138,6 @@ Health, capacity and cycle figures are estimates. Check your manager’s backup 
 
 ## License
 
-This project is licensed under [GPL-2.0](https://github.com/f1owkang/CRecordEvolution/blob/b2792303de10971558dd02f689796cdcf723a65b/LICENSE).
+This project is licensed under [GPL-2.0](https://github.com/f1owkang/CRecordEvolution/blob/bb87dd5e92b0f262177e639c344f5e50b1a0c26a/LICENSE).
 
 **Made with ❤ by [f1owkang](https://github.com/f1owkang)**

@@ -4,7 +4,7 @@
 
   [![](/assets/659d80476017aa3f.svg)](https://github.com/VD171/VD-Google/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/6d639b2b12a5c4b3a8ff4da4e4fef6c6d09bdfc9/LICENSE)
-  [![](/assets/9e9576de765bb18c.svg)](https://github.com/VD171/VD-Google/releases)
+  [![](/assets/a0c2df8c85dda73c.svg)](https://github.com/VD171/VD-Google/releases)
   [![](/assets/067417a9c5c8d180.svg)](https://github.com/VD171/VD-Google/stargazers)
 
   **Your Google services, read on your device. No internet, ever.**
@@ -131,7 +131,7 @@ Always release, never debug. The Android app builds from `VDGoogle/` with `./gra
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#bdcbd993cdcfd4cb85fdcdd093d0d8)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#0b7d6f257b79627d334b7b6625666e)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

@@ -5,7 +5,7 @@
 
 # Advanced Charging Controller (ACC) with WebUI
 
-[![](/assets/370867252158af32.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/cbe0db54da154e69.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/3420cfd869a6654b.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/6539ffbee6645db7.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/cceea15fcbf4b73b.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/d9d8dbed4acb5760.svg)](https://crowdin.com/project/acc-with-webui)
+[![](/assets/370867252158af32.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/cbe0db54da154e69.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/3420cfd869a6654b.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/6539ffbee6645db7.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/ef9a65068eac157e.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/d9d8dbed4acb5760.svg)](https://crowdin.com/project/acc-with-webui)
 
 Important
 
@@ -1295,7 +1295,7 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
       
       
         [
-          ![](/assets/bf89c9f7c2bfee54.png)
+          ![](/assets/097b4843c324cd9f.png)
         ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/charging-switch.png)
       
       
@@ -1338,7 +1338,7 @@ Refer back to [terminal commands](#user-content-terminal-commands) for details.
     
       
         [
-          ![](/assets/06397ed628cbdd6a.png)
+          ![](/assets/5c76da2835c8f978.png)
         ](https://raw.githubusercontent.com/Infiniti151/acc-with-webui/dev/images/actions.png)
       
     
@@ -1377,7 +1377,7 @@ These translations are not for backend ACC CLI.
 
 [![](/assets/e560c9b734261390.svg)](https://crowdin.com/project/acc-with-webui)
 
-![](/assets/472dfd62b8c44520.svg)
+![](/assets/a9d1670e56550a4c.svg)
 
 [Help translate ACC on Crowdin](https://crowdin.com/project/acc-with-webui)
 

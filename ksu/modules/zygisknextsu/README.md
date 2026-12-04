@@ -3,8 +3,8 @@
 **A from-scratch, standalone implementation of the Zygisk Next API.**
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
-[![](/assets/fe97d436f78b9085.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
-[![](/assets/d1d7c5402deaf1db.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
+[![](/assets/a81bd2bbf8e9c027.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
+[![](/assets/1da06e5f10e768a1.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
 [![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE)
 [![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE-DCLPL)
 
