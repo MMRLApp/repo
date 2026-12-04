@@ -2,8 +2,8 @@
 
   ![](/assets/ca24631f40f70972.jpg)
 
-  [![](/assets/0901005878babe77.svg)](https://github.com/yudharn/HyperCool/releases/latest)
-  [![](/assets/fdfa2f2ed68e8187.svg)](https://github.com/yudharn/HyperCool/releases)
+  [![](/assets/4ca3863cdedbf65b.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/fa804774e447601c.svg)](https://github.com/yudharn/HyperCool/releases)
   ![](/assets/f00e750980c4236b.svg)
   [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/89c3ccfa745fa810fc27b3a99e703bef138fb880/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/38925e97e2075f3451cf2494db8a03b58fdbccce/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/89c3ccfa745fa810fc27b3a99e703bef138fb880/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/38925e97e2075f3451cf2494db8a03b58fdbccce/CHANGELOG.md).
 
 ## Features
 
@@ -50,6 +50,8 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 - Adaptive screen-off profile, deep CPU sleep, UFS power saving
 
 - Keep Wi-Fi on; Location / Bluetooth, mobile data / NFC and 5G off after a few minutes (back at screen-on)
+
+- Sensors paused for apps during screen-off
 
 - Hibernate background apps a few minutes after screen-off (protected, default and in-use apps skipped)
 
@@ -84,6 +86,8 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 - RAM optimizer, multitasking profile, ZRAM size and compression
 
 - Faster network connections (TCP / BBR, for speed rather than battery)
+
+- Flexible jobs wait for charging (Android 14+)
 
 - Auto app cache clean, fewer background jobs, compact background apps when RAM is low
 
@@ -198,6 +202,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/89c3ccfa745fa810fc27b3a99e703bef138fb880/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/38925e97e2075f3451cf2494db8a03b58fdbccce/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).

@@ -1,41 +1,27 @@
-# SSMCP for KernelSU / Magisk
+# SSMCP for KernelSU and Magisk
 
-适用于 Android 8 及以上版本的 arm64-v8a 设备。用模块管理器刷入 [ssmcp-magisk-arm64.zip](https://github.com/LIghtJUNction/ssmcp/releases/latest/download/ssmcp-magisk-arm64.zip)，按管理器提示重启。
+Install `ssmcp-magisk-arm64.zip` on an arm64 Android 8+ device. The module keeps the first-run guide at `/data/adb/ssmcp/FIRST-RUN.txt`.
 
-在 KernelSU 或 Magisk 中打开 SSMCP 模块的 WebUI，填入用户名和中继地址，确认账号归属及控制权限后点击「连接」。首次连接还需在浏览器核对设备验证码并授权。没有中继用户名时，填一个可用名称即可在授权页面注册。每次新建会话都有独立的中继 ID，关闭会话只结束该会话的连接。点击模块的「操作」可在系统浏览器打开工作台。
+## Configure the publisher
 
-## 高级设备会话
+- Open **Action → Edit configuration**. Set `target` under `[background]` to `[[email&#160;protected]](/cdn-cgi/l/email-protection)` and save. Pick an available connection name.
 
-需要远程操作 Android 设备时，在手机的 root 终端运行 `sh /data/adb/modules/ssmcp/onboarding/open.sh`，打开设备会话设置。选择已登记的中继账号，分别确认你允许该账号控制此设备，以及它可以运行 Android root 命令、读取设备数据和修改系统。没有账号时，可用页面的注册链接打开所选中继的账号页。使用官方中继时还需确认用户协议和隐私政策。官方中继每月赠送 1 GB（1,000,000,000 字节），额外流量可在中继网站购买。模块会在下次开机时恢复已配置的设备连接。停用时，在模块管理器中禁用模块并重启设备。
+- Select **Sign in with GitHub** and approve the request in your browser. The receiver registers an available name to your GitHub account.
 
-模块会话从 `/data/adb/ssmcp/workspace` 启动。可把已安装的 Android 可执行文件放在 `/data/adb/ssmcp/home/.local/bin`，新启动的模块会话会在这里查找工具。终端内的 `/update --check` 会检查已发布的 Magisk ZIP。
+- Select **Start service** and check the status and recent logs. The publisher also starts at boot unless paused from the menu.
 
-配置位于 `/data/adb/ssmcp/ssmcp.rc`。也可以直接写入一行 `ssmcp username@server`，模块重启后按这条命令连接。刷入更新时会保留目录里的配置和本地状态。更新时，从项目 Releases 下载新版 `ssmcp-magisk-arm64.zip`，在模块管理器中刷入。Termux 用户可用 `ssmcp update --check` 检查版本，或用 `ssmcp update` 更新安装在 `$PREFIX/bin` 的 Android 原生 CLI。
+The bundled config mounts `/mcp/bin/!sh` using Android's `/system/bin/sh`. This shell runs with the module user's root privileges. An upgrade refreshes stock configs and removes obsolete manual-login fields from customized configs while preserving their mounts, environment, and startup commands.
 
-本地工作台和引导使用回环地址。模块从私有目录读取当前进程的配对凭据，通过启动地址的片段交给浏览器。请勿分享启动 URL。移除模块并重启后，数据仍保留在 `/data/adb/ssmcp`。
+## Action menu
 
-## 构建
+Action opens a local browser menu with the GitHub guide, service controls, and **重新初始化** (Reinitialize). Run `action.sh` in an interactive root terminal for the same choices without a browser. The module description shows the connected receiver when its tunnel is online, the connecting state while it retries, and a red ❌ when stopped.
 
-安装 Kam、Android NDK、`cargo-ndk` 和 Rust arm64 Android target。在本目录执行：
+The action menu supports English and Simplified Chinese. The browser follows its preferred language and has a language selector. The terminal menu and setup guide follow Android's language. Set `SSMCP_LANG=en` or `SSMCP_LANG=zh-CN` to override the language when running `action.sh` from a terminal.
 
-```
-rustup target add aarch64-linux-android
-kam export
-kam check
-kam build
-unzip -t dist/ssmcp-magisk-arm64.zip
+Reinitializing stops the publisher and clears the contents of `/data/adb/ssmcp`, including custom configuration, saved OAuth sign-in, and logs. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module. The service stays stopped until you configure it, sign in again, and select **启动服务**.
 
-```
+The service log is `/data/adb/ssmcp/service.log`. The current file and two rotated copies are each capped at 256 KiB. Use `service.log.1` for the most recent previous portion. The local Action menu shows recent logs and refreshes them while the menu is open.
 
-## WebUI 交互回归
+## Build
 
-在仓库根目录执行（需要已有 Playwright 和 Chromium）：
-
-```
-PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs CHROMIUM_PATH=/path/to/chromium \
-  node scripts/test_magisk_console_browser.mjs
-python3 scripts/test_magisk_installer_state.py
-
-```
-
-浏览器回归加载实际模块入口，在 320 和 390 像素视口检查无 JavaScript 的自动跳转、备用链接和本机设置页。安装器测试使用隔离的 Android 目录和启动器，检查首次安装、更新和重启后的工作台入口，以及单独的设备设置入口。
+Set `ANDROID_NDK_HOME` to the installed NDK, then run `kam build packaging/magisk`. The build produces `packaging/magisk/dist/ssmcp-magisk-arm64.zip`.

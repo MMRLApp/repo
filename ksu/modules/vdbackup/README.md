@@ -2,9 +2,9 @@
 
   ![](/assets/76fb192988a24bc5.png)
 
-  [![](/assets/071fd4cdfc1edc87.svg)](https://github.com/VD171/VD-Backup/releases/latest)
-  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/LICENSE)
-  [![](/assets/78f88acfa435337f.svg)](https://github.com/VD171/VD-Backup/releases)
+  [![](/assets/8a20cf9b0eed2690.svg)](https://github.com/VD171/VD-Backup/releases/latest)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/LICENSE)
+  [![](/assets/6aa24feb4864324c.svg)](https://github.com/VD171/VD-Backup/releases)
   [![](/assets/067417a9c5c8d180.svg)](https://github.com/VD171/VD-Backup/stargazers)
 
   **Full app and data backup and restore as root, driven entirely from a WebUI.**
@@ -17,26 +17,26 @@
   [AI agents](https://github.com/VD171/VD-Backup/wiki/AI-AGENTS) ·
   [Architecture](https://github.com/VD171/VD-Backup/wiki/ARCHITECTURE) ·
   [Bundled binaries](https://github.com/VD171/VD-Backup/wiki/BINARIES) ·
-  [Changelog](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/CHANGELOG.md) ·
+  [Changelog](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/CHANGELOG.md) ·
   [XDA thread](https://xdaforums.com/t/VD-Backup.4807267/)
 
-**Languages:** English · [العربية](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.ar.md) · [Čeština](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.de.md) · [Español](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.es.md) · [فارسی](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.fa.md) · [Français](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.id.md) · [Italiano](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.it.md) · [日本語](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.ja.md) · [한국어](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.nl.md) · [Polski](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.pl.md) · [Português](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.pt.md) · [Русский](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.ru.md) · [Svenska](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.sv.md) · [ไทย](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.th.md) · [Türkçe](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.tr.md) · [Українська](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.vi.md) · [中文](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.ar.md) · [Čeština](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.de.md) · [Español](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.es.md) · [فارسی](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.fa.md) · [Français](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.id.md) · [Italiano](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.it.md) · [日本語](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.ja.md) · [한국어](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.nl.md) · [Polski](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.pl.md) · [Português](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.pt.md) · [Русский](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.ru.md) · [Svenska](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.sv.md) · [ไทย](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.th.md) · [Türkçe](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.tr.md) · [Українська](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.vi.md) · [中文](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/README.zh.md)
 
 Home
 Apps
 Schedule
 
-![](/assets/13e884649510a08a.png)
-![](/assets/fab578659c55a836.png)
-![](/assets/4ebc7b369c8236d5.png)
+![](/assets/1f2cb8ab7b21a60a.png)
+![](/assets/9da86de9cfb19ebf.png)
+![](/assets/fc7964f086fca1f5.png)
 
 **Destinations**
 **Settings**
 **Activity log**
 
-![](/assets/590381a3441f93e9.png)
-![](/assets/036070be54ba8d1f.png)
-![](/assets/33ddbec69ad74582.png)
+![](/assets/773e63f0a81b9c78.png)
+![](/assets/febb45de9ff522a5.png)
+![](/assets/f515b7ad7a11ea10.png)
 
 ## Why
 
@@ -94,8 +94,9 @@ pruning, plus opt-in auto-backup on install/update and an excluded-apps list.
 - **Install source:** restored apps report the Play Store as their install source by
 default (toggleable), an advanced opt-in also forges the initiating package and source.
 
-- **System-app mounting:** mount an installed app as a system app without touching the
-real `/system` partition (systemless overlay sub-module, NoMount-aware).
+- **System-app mounting:** mount an installed app, or restore a backed-up one, as a system
+app without touching the real `/system` partition (systemless overlay sub-module,
+NoMount-aware), with a suggestion and check to hide it with HMA-OSS and SUSFS.
 
 - **Background:** backup/restore run detached and survive closing the WebUI, with
 start/finish notifications.
@@ -110,8 +111,8 @@ The engine speaks JSON (every `helper.sh` verb returns a single JSON object), th
 code, docs and file structure are laid out for machine reading, and AI-assisted
 contributions are reviewed and accepted like any other. An agent can administer
 **every** action of the module headlessly through the same API the WebUI uses -
-see **[docs/AI-AGENTS.md](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/docs/AI-AGENTS.md)** for the full control surface, and
-[CONTRIBUTING.md](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/CONTRIBUTING.md#ai-contributors-welcome) to contribute.
+see **[docs/AI-AGENTS.md](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/docs/AI-AGENTS.md)** for the full control surface, and
+[CONTRIBUTING.md](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/CONTRIBUTING.md#ai-contributors-welcome) to contribute.
 
 ## Install
 
@@ -135,7 +136,7 @@ binary embedded, smaller than `universal-full`. Know your arch -> pick
 snapshots -> `universal-lite`, want everything embedded with zero downloads
 (offline / recovery) -> a full edition. See [Releases](https://github.com/VD171/VD-Backup/releases).
 
-New here? The [User guide](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/docs/USER-GUIDE.md) walks you from install to restore.
+New here? The [User guide](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/docs/USER-GUIDE.md) walks you from install to restore.
 
 ## Security
 
@@ -144,13 +145,13 @@ and encryption passphrases, a backup can hold sensitive data, so protect it with
 passphrase and keep it somewhere you trust. Credentials are stored encrypted at rest,
 never in clear text, and encryption is never tied to device hardware, so the
 passphrase is what guards an encrypted backup. Report a vulnerability per
-[SECURITY.md](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/SECURITY.md).
+[SECURITY.md](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/SECURITY.md).
 
 ## Build
 
 The module is shell + WebUI plus per-ABI static binaries (`tar`, `zstd`, `lz4`,
 `rclone`, `rsync`, ssh, `restic`) built for `armeabi-v7a`, `arm64-v8a`, `x86`,
-`x86_64`. See [CONTRIBUTING.md](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/CONTRIBUTING.md) and the CI workflows.
+`x86_64`. See [CONTRIBUTING.md](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/CONTRIBUTING.md) and the CI workflows.
 
 ## Portability
 
@@ -207,7 +208,7 @@ no feed is reachable.
 
 - **[VD-Modules](https://github.com/VD171/VD-Modules)**: our MMRL/WebUI-X module repository (install all of these from your root manager).
 
-- **[build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel build.prop fingerprints (fork of @T3SL4).
+- **[build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel build.prop fingerprints (fork of [@T3SL4](https://github.com/0x11DFE)).
 
 - **[mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)**: use Telegram as an object store from a tiny Go CLI.
 
@@ -223,7 +224,7 @@ no feed is reachable.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#bccad892ccced5ca84fcccd192d1d9)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#5422307a24263d226c1424397a3931)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
@@ -233,7 +234,7 @@ no feed is reachable.
 
 ## License
 
-[GNU AGPL-3.0-or-later](https://github.com/VD171/VD-Backup/blob/5793ed689878caa1ff3e8e3ef7f185a78cf68cc6/LICENSE). Network copyleft: if you run a modified version,
+[GNU AGPL-3.0-or-later](https://github.com/VD171/VD-Backup/blob/cf00d3a40a8c423e7574be191690ad1e51f7122b/LICENSE). Network copyleft: if you run a modified version,
 even as a service, you must offer its source.
 
 ## Trademarks
