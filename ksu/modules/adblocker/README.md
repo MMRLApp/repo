@@ -1,8 +1,8 @@
 # ADBlocker
 
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/README.zh-CN.md)
 
 ADBlocker blocks ads and trackers in Android apps using standard browser filter
 lists such as EasyList, uBlock Origin, and AdGuard. One Rust filtering engine
@@ -86,7 +86,7 @@ immediately without rebooting and restarts automatically after each boot.
 permission. Domain and DNS filtering work right away; installing the local
 CA for HTTPS URL filtering is optional.
 
-To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/CONTRIBUTING.md#building).
+To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/CONTRIBUTING.md#building).
 
 **MIUI / HyperOS note:** Some ROMs hide installed apps until ADBlocker is
 granted permission to read the app list. Onboarding and **Apps** prompt for
@@ -139,12 +139,14 @@ store separately.
 - **Overview**: Check filtering status and blocked counts, pause or resume
 filtering, and download any enabled list that has not been fetched yet.
 
-- **Apps**: Choose **Chosen apps** (default) or **All apps** under **Filtering
-scope**, check how each app is filtered, and open any filtered app to turn
-HTTPS URL filtering or page element hiding on or off for that app alone. In
-**All apps**, newly installed personal apps are filtered automatically; use
-**Exclude** or **Include** for exceptions. ADBlocker itself and system UIDs
-are never filtered, and work apps always use individual selections.
+- **Apps**: Choose **Chosen apps** (default), **User apps**, or **All apps**
+under **Filtering scope**, check how each app is filtered, and open any
+filtered app to turn HTTPS URL filtering or page element hiding on or off for
+that app alone. In **User apps** (user-installed personal apps only) and
+**All apps**, newly installed matching personal apps are filtered
+automatically; use **Exclude** or **Include** for exceptions. ADBlocker
+itself and system UIDs are never filtered, and work apps always use
+individual selections.
 
 - **Filters**: Manage subscribed lists (remote URLs or imported local files),
 edit custom rules (**My rules**), test how active rules treat a URL in a
@@ -258,7 +260,7 @@ scripts run in page context on decrypted HTML documents with support for
 cross-origin `GM_*` bridge). They follow `$extension`, `$document`, and
 `Cache-Control: no-transform`.
 
-See [docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/docs/how-it-works.md#filtering) for exact syntax,
+See [docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/docs/how-it-works.md#filtering) for exact syntax,
 matching behavior, and trusted-list rules.
 
 ### Filter lists, local rules, and backups
@@ -298,7 +300,7 @@ persist while a work profile is paused and are cleared if the profile is
 deleted. Domain filtering works out of the box; for HTTPS URL filtering,
 export the public certificate from the work app's HTTPS setup and have the
 profile administrator install it (the app must also trust user certificates
-for the target host). See [work profile trust](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/SECURITY.md#work-profiles).
+for the target host). See [work profile trust](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/SECURITY.md#work-profiles).
 
 ## Security and privacy
 
@@ -313,8 +315,8 @@ longer apply. Connections to sensitive sites on the exclusion lists (such as
 banks and payment services), sites using Extended Validation (EV) certificates,
 and hosts pinned by an app stay encrypted and fall back to domain filtering.
 
-Read [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/SECURITY.md#what-using-it-changes) for the full threat
-model and details on [page element hiding](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/SECURITY.md#hiding-page-elements).
+Read [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/SECURITY.md#what-using-it-changes) for the full threat
+model and details on [page element hiding](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/SECURITY.md#hiding-page-elements).
 Turn off **URL filtering** in **Settings** at any time to keep all HTTPS
 traffic encrypted.
 
@@ -410,7 +412,7 @@ URL afterwards. LSPosed/Vector is only needed for pinned apps, and the app must
 remain enabled in **Apps**. Hosts refused less than a minute earlier are not
 retried immediately, and an opened connection that the app never uses counts as
 a refusal, so a host may need one more restart a minute later. See
-[limits of HTTPS inspection](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/SECURITY.md#limits-of-https-inspection).
+[limits of HTTPS inspection](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/SECURITY.md#limits-of-https-inspection).
 
 ### Can I use another VPN or a proxy module alongside ADBlocker?
 
@@ -456,7 +458,7 @@ Description
 `abd status`
 Show daemon status and current filtering configuration.
 
-`abd scope chosen|all`
+`abd scope chosen|user|all`
 Set the personal filtering scope.
 
 `abd app add <package>`
@@ -466,7 +468,7 @@ Explicitly select an app.
 Remove an explicit selection.
 
 `abd app exclude <package>`
-Exclude a personal app from All apps. Use `abd app include <package>` to restore it.
+Exclude a personal app from User apps or All apps. Use `abd app include <package>` to restore it.
 
 `abd app list`
 List apps in scope. Use `--json` for effective filtering levels and availability.
@@ -597,7 +599,7 @@ In root mode, ADBlocker resolves the sending app's UID before passing a
 connection to the filter and connects upstream using that same app's network
 identity. In VPN mode, the same Rust filtering engine runs inside the app over
 a userspace TCP/IP stack with optional outbound proxy chaining. See
-[docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/docs/how-it-works.md) for the full path from kernel
+[docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/docs/how-it-works.md) for the full path from kernel
 routing and HTTPS verification to the
 [adblock-rust](https://github.com/brave/adblock-rust) rule engine.
 
@@ -608,14 +610,14 @@ French, German, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian,
 Spanish, Turkish, and Vietnamese. It follows the system language, and on
 Android 13 or later you can pick a separate language under Android's "App
 languages" settings. Translation fixes from native speakers are welcome; see
-[docs/translations.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/docs/translations.md) for terminology and verification
+[docs/translations.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/docs/translations.md) for terminology and verification
 checks.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Please read
-[CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/CONTRIBUTING.md) for build steps, tests, and conventions, and
-follow our [Code of Conduct](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/CODE_OF_CONDUCT.md).
+[CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/CONTRIBUTING.md) for build steps, tests, and conventions, and
+follow our [Code of Conduct](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -623,12 +625,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/LICENSE).
 
 Filter lists and
 [AdGuard HTTPS exclusions](https://github.com/AdguardTeam/HttpsExclusions) are
 downloaded from their respective maintainers. AdGuard declares the exclusions
 project under MIT in its
 [`package.json`](https://github.com/AdguardTeam/HttpsExclusions/blob/master/package.json).
-See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/7f1df97094eb8292966d119a59d56cfcc5224db6/THIRD_PARTY_NOTICES.md) for upstream attributions
+See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/fbe20bad3ba9e90d7336463ce8121c17aba5aab5/THIRD_PARTY_NOTICES.md) for upstream attributions
 and license materials distributed with releases.

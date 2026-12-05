@@ -5,10 +5,10 @@
 [![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
 [![](/assets/a81bd2bbf8e9c027.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
 [![](/assets/1da06e5f10e768a1.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
-[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE)
-[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE-DCLPL)
+[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE)
+[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE-DCLPL)
 
-[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/README_ru.md)
+[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_ru.md)
 
 Important
 
@@ -106,8 +106,6 @@ This project is made possible by the following open-source contributions:
 
 - [ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext): original API reference
 
-- [KernelPatch](https://github.com/bmax121/KernelPatch): for kernel patch module
-
 - [libcxx](https://github.com/LSPosed/prefab-libcxx): libc++ statically linker
 
 used for inline hooking
@@ -170,8 +168,8 @@ decompressors
 
 ZNNext is licensed under the:
 
-- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE).
+- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE).
 
-- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/68d895370255e5d67a9b4baced3a42aec949fdae/LICENSE-DCLPL).
+- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE-DCLPL).
 
 Third-party license texts are bundled verbatim under `licenses/` in the module zip.

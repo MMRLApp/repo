@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796414355.407
+    "timestamp": 1796446581.947
   },
   "modules": [
     {
@@ -182,17 +182,17 @@
     {
       "id": "adbdisabler",
       "name": "ADB Disabler",
-      "version": "1.1.0",
-      "versionCode": 10100,
+      "version": "1.1.2",
+      "versionCode": 10102,
       "author": "Shuos118",
       "description": "Blocks adb,dev options,OEM unlock at boot",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adbdisabler/README.md",
-      "support": "https://github.com/Shuoh118/ADB-Disabler/issues",
+      "support": "https://github.com/Shuos118/ADB-Disabler/issues",
       "license": "GPL-3.0-or-later",
       "icon": "https://modules.kernelsu.org/assets/e7734a970891d0f7.png",
       "added": 1794060061,
-      "timestamp": 1795703282,
-      "size": 171514,
+      "timestamp": 1796445448.94,
+      "size": 187302,
       "permissions": [],
       "features": {},
       "stars": 3,
@@ -251,14 +251,30 @@
           "zipUrl": "https://github.com/Shuoh118/ADB-Disabler/releases/download/1.1.0/ADB-Disabler-1.1.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adbdisabler/changelogs/1.1.0.md",
           "size": 171514
+        },
+        {
+          "timestamp": 1796444719,
+          "version": "1.1.1",
+          "versionCode": 10101,
+          "zipUrl": "https://github.com/Shuos118/ADB-Disabler/releases/download/v1.1.1/ADB-Disabler-1.1.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adbdisabler/changelogs/1.1.1.md",
+          "size": 187300
+        },
+        {
+          "timestamp": 1796445434,
+          "version": "1.1.2",
+          "versionCode": 10102,
+          "zipUrl": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.2/ADB-Disabler-1.1.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adbdisabler/changelogs/1.1.2.md",
+          "size": 187302
         }
       ]
     },
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.17",
-      "versionCode": 18,
+      "version": "v0.1.18",
+      "versionCode": 19,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -271,8 +287,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1796194817,
-      "size": 22147957,
+      "timestamp": 1796429759.636,
+      "size": 22276521,
       "permissions": [],
       "features": {},
       "stars": 23,
@@ -299,6 +315,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.17/adblocker-v0.1.17.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.17.md",
           "size": 22147957
+        },
+        {
+          "timestamp": 1796429740,
+          "version": "v0.1.18",
+          "versionCode": 19,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.18.md",
+          "size": 22276521
         }
       ]
     },
@@ -1341,7 +1365,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 943,
+      "stars": 945,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -2447,7 +2471,7 @@
       "size": 27300879,
       "permissions": [],
       "features": {},
-      "stars": 50,
+      "stars": 49,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792255814,
@@ -2530,7 +2554,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 653,
+      "stars": 655,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2669,7 +2693,7 @@
       "size": 61600528,
       "permissions": [],
       "features": {},
-      "stars": 240,
+      "stars": 241,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794312184,
@@ -2780,7 +2804,7 @@
       "size": 49144002,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792770944,
@@ -2910,7 +2934,7 @@
       "size": 2748799,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -3178,7 +3202,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 789,
+      "stars": 792,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -4330,7 +4354,7 @@
       "size": 65582704,
       "permissions": [],
       "features": {},
-      "stars": 109,
+      "stars": 111,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4605,7 +4629,7 @@
       "size": 3763767,
       "permissions": [],
       "features": {},
-      "stars": 180,
+      "stars": 179,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795505068,
@@ -4937,7 +4961,7 @@
         "system"
       ],
       "added": 1795522331,
-      "timestamp": 1796405601,
+      "timestamp": 1796436052.562,
       "size": 13296599,
       "permissions": [],
       "features": {},

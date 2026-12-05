@@ -1,6 +1,6 @@
 ## ADB Disabler
 
-[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/d0381ca234b3b018f10ad57f9839faaa4b99c3c9/README_zh.md)
+[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/4c78293e57b3c5b80efc16eac36071a7a1ff59e7/README_zh.md)
 
 - Compatible with Magisk / KernelSU / APatch
 
@@ -8,7 +8,7 @@
 
 ## Install
 
-Download `ADB-Disabler-1.1.0.zip`, flash it in your manager, and reboot.
+Download `ADB-Disabler-1.1.1.zip`, flash it in your manager, and reboot.
 
 Manager
 Version
@@ -38,6 +38,10 @@ Install [MMRL](https://github.com/MMRLApp/MMRL), then allow **Advanced KernelSU 
 
 The interface is built with [miuix-vue](https://github.com/YuKongA/miuix-vue)
 and follows the Miuix / HyperOS design language.
+
+A built-in language panel follows the system language by default and also lets
+you pick one manually: 简体中文, 繁體中文, English, 日本語, 한국어, Русский,
+Español, Deutsch, Français, Português.
 
 ## Build
 
