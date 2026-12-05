@@ -2,13 +2,13 @@
 
 **A from-scratch, standalone implementation of the Zygisk Next API.**
 
-[![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
-[![](/assets/a81bd2bbf8e9c027.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
-[![](/assets/1da06e5f10e768a1.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
-[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE)
-[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE-DCLPL)
+[![](/assets/ee245273888b189d.svg)](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
+[![](/assets/5da8d33e8f8f59c8.svg)](https://github.com/Rouyashiki/ZNNext/releases/latest)
+[![](/assets/1da06e5f10e768a1.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
+[![](/assets/6935a7f3db58a90a.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE)
+[![](/assets/24e9c4288888d264.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL)
 
-[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/README_ru.md)
+[中文（简体）](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_zh-CN.md) [文言（華夏）](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_lzh.md) [Русский](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_ru.md)
 
 Important
 
@@ -65,10 +65,10 @@ Channel
 Source
 
 Stable
-[GitHub Releases](https://github.com/VeryBaaad/ZNNext/releases)
+[GitHub Releases](https://github.com/Rouyashiki/ZNNext/releases)
 
 CI
-[GitHub Actions](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster)
+[GitHub Actions](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster)
 
 NOTE: The debug version is provided only in GitHub Actions.
 
@@ -78,11 +78,11 @@ NOTE: The debug version is provided only in GitHub Actions.
 
 **Please ensure that you are a NATIVE SPEAKER** of the language in question for translation.
 
-- GitHub issues: [Issues](https://github.com/VeryBaaad/ZNNext/issues/)
+- GitHub issues: [Issues](https://github.com/Rouyashiki/ZNNext/issues/)
 
-- Pull Requests: [Pull Requests](https://github.com/VeryBaaad/ZNNext/pulls/)
+- Pull Requests: [Pull Requests](https://github.com/Rouyashiki/ZNNext/pulls/)
 
-- GitHub discussions: [Discussions](https://github.com/VeryBaaad/ZNNext/discussions)
+- GitHub discussions: [Discussions](https://github.com/Rouyashiki/ZNNext/discussions)
 
 ### Version Naming
 
@@ -168,8 +168,8 @@ decompressors
 
 ZNNext is licensed under the:
 
-- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE).
+- [**GNU General Public License v3 (GPL-3)**](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE).
 
-- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/038b8f3c8130b233ec80ce7d8ff3fb822a5da90c/LICENSE-DCLPL).
+- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL).
 
 Third-party license texts are bundled verbatim under `licenses/` in the module zip.

@@ -4,7 +4,7 @@
 
 模块显示名：**充电控制** · 模块 id：`QSC_Battery` · 仓库：[Eikeitsu/QSC-Battery](https://github.com/Eikeitsu/QSC-Battery)
 
-[![](/assets/220bfa235c2633cd.svg)](https://github.com/Eikeitsu/QSC-Battery/releases)
+[![](/assets/b1956ab2110a765c.svg)](https://github.com/Eikeitsu/QSC-Battery/releases)
 [![](/assets/75d42b84bdf0c1ff.svg)](https://eikeitsu.github.io/QSC-Battery/)
 [![](/assets/f62f07277012061d.svg)](https://eikeitsu.github.io/QSC-Battery/)
 [![](/assets/0ebf541534d7b669.svg)](https://eikeitsu.github.io/QSC-Battery/)

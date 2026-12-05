@@ -1,6 +1,6 @@
 ## ADB Disabler
 
-[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/4c78293e57b3c5b80efc16eac36071a7a1ff59e7/README_zh.md)
+[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/d6937f4ca89b0683ceec890b5aad9da84c307cd6/README_zh.md)
 
 - Compatible with Magisk / KernelSU / APatch
 
@@ -8,7 +8,7 @@
 
 ## Install
 
-Download `ADB-Disabler-1.1.1.zip`, flash it in your manager, and reboot.
+Download `ADB-Disabler-1.1.2.zip`, flash it in your manager, and reboot.
 
 Manager
 Version

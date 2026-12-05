@@ -1,15 +1,15 @@
 ## Auto USB
 
-[简体中文](https://github.com/Shuos118/Auto-USB/blob/e72397614515a0ad015ffbd92051ecf7a53f204d/README_zh.md)
+[简体中文](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/README_zh.md)
 
 Works on Magisk / KernelSU / APatch
 Plug in a data cable and adb turns on automatically, unplug and it turns off
 
-License: GPL-3.0-or-later. See [`LICENSE`](https://github.com/Shuos118/Auto-USB/blob/e72397614515a0ad015ffbd92051ecf7a53f204d/LICENSE) for the full text.
+License: GPL-3.0-or-later. See [`LICENSE`](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/LICENSE) for the full text.
 
 ## Install
 
-Download from [Releases](https://github.com/Shuos118/Auto-USB/blob/e72397614515a0ad015ffbd92051ecf7a53f204d/releases), flash it in your manager, reboot
+Download from [Releases](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/releases), flash it in your manager, reboot
 
 Open the module in a WebUI and pick a mode: MTP / PTP / USB Ethernet / MIDI / Charge only
 
