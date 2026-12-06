@@ -3,8 +3,8 @@
 **A from-scratch, standalone implementation of the Zygisk Next API.**
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
-[![](/assets/5da8d33e8f8f59c8.svg)](https://github.com/Rouyashiki/ZNNext/releases/latest)
-[![](/assets/1da06e5f10e768a1.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
+[![](/assets/c66edfa3cc670363.svg)](https://github.com/Rouyashiki/ZNNext/releases/latest)
+[![](/assets/a09eca2cb75b8f7f.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
 [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE)
 [![](/assets/24e9c4288888d264.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL)
 

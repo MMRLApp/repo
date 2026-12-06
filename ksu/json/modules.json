@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796531741.766
+    "timestamp": 1796568492.741
   },
   "modules": [
     {
@@ -329,8 +329,8 @@
     {
       "id": "altdb",
       "name": "altdb",
-      "version": "v0.3.0",
-      "versionCode": 28,
+      "version": "v0.4.0",
+      "versionCode": 35,
       "author": "Nullptr",
       "description": "Alternative adb server over TCP or guest-to-host vsock",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdb/README.md",
@@ -340,11 +340,11 @@
         "tools"
       ],
       "added": 1792068909,
-      "timestamp": 1796531538.824,
-      "size": 1407652,
+      "timestamp": 1796531683,
+      "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 114,
+      "stars": 115,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -368,6 +368,14 @@
           "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.3.0/altdb-v0.3.0-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdb/changelogs/v0.3.0.md",
           "size": 1407652
+        },
+        {
+          "timestamp": 1796531683,
+          "version": "v0.4.0",
+          "versionCode": 35,
+          "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdb/changelogs/v0.4.0.md",
+          "size": 1465923
         }
       ]
     },
@@ -584,7 +592,7 @@
       "size": 9933931,
       "permissions": [],
       "features": {},
-      "stars": 9,
+      "stars": 10,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -1957,11 +1965,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1795379110,
-      "timestamp": 1796477644.081,
+      "timestamp": 1796568350.634,
       "size": 873841,
       "permissions": [],
       "features": {},
-      "stars": 55,
+      "stars": 57,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795379110,
@@ -3111,7 +3119,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1516,
+      "stars": 1521,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -3500,7 +3508,7 @@
       "size": 4749953,
       "permissions": [],
       "features": {},
-      "stars": 85,
+      "stars": 88,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -3574,7 +3582,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 192,
+      "stars": 194,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3966,7 +3974,7 @@
       "size": 11109,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795266813,
@@ -3988,8 +3996,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.12.17",
-      "versionCode": 1217,
+      "version": "v0.12.18",
+      "versionCode": 1218,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -3999,28 +4007,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1796349772,
-      "timestamp": 1796497610,
-      "size": 1920364,
+      "added": 1796351359,
+      "timestamp": 1796560577,
+      "size": 1933512,
       "permissions": [],
       "features": {},
       "stars": 8,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796349772,
+        "added": 1796351359,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796349772,
-          "version": "v0.12.7",
-          "versionCode": 1207,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.7/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.7.md",
-          "size": 1849390
-        },
         {
           "timestamp": 1796351359,
           "version": "v0.12.8",
@@ -4092,6 +4092,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.17/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.17.md",
           "size": 1920364
+        },
+        {
+          "timestamp": 1796560577,
+          "version": "v0.12.18",
+          "versionCode": 1218,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.18/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.18.md",
+          "size": 1933512
         }
       ]
     },
@@ -4644,8 +4652,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.0-10171",
-      "versionCode": 10171,
+      "version": "v0.5.1-10174",
+      "versionCode": 10174,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -4656,36 +4664,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1795505068,
-      "timestamp": 1796347737,
-      "size": 3763767,
+      "added": 1795826123,
+      "timestamp": 1796568333,
+      "size": 3680543,
       "permissions": [],
       "features": {},
-      "stars": 180,
+      "stars": 181,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795505068,
+        "added": 1795826123,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795505068,
-          "version": "v0.5.0-10159",
-          "versionCode": 10159,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45347236241/YukiZygisk-v0.5.0-10159-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10159.md",
-          "size": 3549917
-        },
-        {
-          "timestamp": 1795770392,
-          "version": "v0.5.0-10162",
-          "versionCode": 10162,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45970261862/YukiZygisk-v0.5.0-10162-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10162.md",
-          "size": 3587797
-        },
         {
           "timestamp": 1795826123,
           "version": "v0.5.0-10163",
@@ -4749,6 +4741,22 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10171.md",
           "size": 3763767
+        },
+        {
+          "timestamp": 1796554604,
+          "version": "v0.5.0-10172",
+          "versionCode": 10172,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47640771072/YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10172.md",
+          "size": 3802394
+        },
+        {
+          "timestamp": 1796568333,
+          "version": "v0.5.1-10174",
+          "versionCode": 10174,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47660763453/YukiZygisk-v0.5.1-10174-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10174.md",
+          "size": 3680543
         }
       ]
     },
@@ -4888,7 +4896,7 @@
       "size": 1608662,
       "permissions": [],
       "features": {},
-      "stars": 26,
+      "stars": 27,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795069227,
@@ -4998,7 +5006,7 @@
       "size": 13393684,
       "permissions": [],
       "features": {},
-      "stars": 128,
+      "stars": 130,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796464645,
