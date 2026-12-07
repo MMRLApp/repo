@@ -348,7 +348,7 @@ Address
 
 ## 📈 Activity
 
-![](/assets/03ff0ca60e579373.svg)
+![](/assets/a3a312ac02886948.svg)
 
 **If COPG leveled up your games or apps, drop a ⭐ — it really helps!**
 

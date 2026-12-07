@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796619288.805
+    "timestamp": 1796665452.157
   },
   "modules": [
     {
@@ -291,7 +291,7 @@
       "size": 22276521,
       "permissions": [],
       "features": {},
-      "stars": 28,
+      "stars": 29,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -344,7 +344,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 115,
+      "stars": 117,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -592,7 +592,7 @@
       "size": 9933931,
       "permissions": [],
       "features": {},
-      "stars": 10,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -967,7 +967,7 @@
       "size": 1504829,
       "permissions": [],
       "features": {},
-      "stars": 10,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791910273,
@@ -1119,7 +1119,7 @@
       "size": 11548251,
       "permissions": [],
       "features": {},
-      "stars": 448,
+      "stars": 449,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1822,7 +1822,7 @@
       "size": 24672,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793501212,
@@ -1950,8 +1950,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.7",
-      "versionCode": 257,
+      "version": "v2.5.8",
+      "versionCode": 258,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -1964,28 +1964,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1795379110,
-      "timestamp": 1796568350.634,
-      "size": 873841,
+      "added": 1795750170,
+      "timestamp": 1796664232.6,
+      "size": 890559,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795379110,
+        "added": 1795750170,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795379110,
-          "version": "v2.4.0",
-          "versionCode": 240,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.4.0/HyperCool_v2.4.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.4.0.md",
-          "size": 413096
-        },
         {
           "timestamp": 1795750170,
           "version": "v2.4.1",
@@ -2057,6 +2049,14 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.7/HyperCool_v2.5.7.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.7.md",
           "size": 873841
+        },
+        {
+          "timestamp": 1796660662,
+          "version": "v2.5.8",
+          "versionCode": 258,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.8/HyperCool_v2.5.8.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.8.md",
+          "size": 890559
         }
       ]
     },
@@ -2717,7 +2717,7 @@
       "size": 61600528,
       "permissions": [],
       "features": {},
-      "stars": 242,
+      "stars": 243,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794312184,
@@ -2917,7 +2917,7 @@
       "size": 975589,
       "permissions": [],
       "features": {},
-      "stars": 82,
+      "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791779976,
@@ -3119,7 +3119,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1521,
+      "stars": 1524,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -3491,8 +3491,8 @@
     {
       "id": "QSC_Battery",
       "name": "充电控制",
-      "version": "2026.12.05",
-      "versionCode": 2026120501,
+      "version": "2026.12.07",
+      "versionCode": 2026120701,
       "author": "top大佬, 许小墨",
       "description": "电量/温度停充与可选电流控制，附 WebUI、伴侣 APP 与可选守护进程。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/README.md",
@@ -3504,11 +3504,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4f63d92c815e1177.png",
       "added": 1791776363,
-      "timestamp": 1796453920,
-      "size": 4749953,
+      "timestamp": 1796640328,
+      "size": 4763016,
       "permissions": [],
       "features": {},
-      "stars": 88,
+      "stars": 89,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -3556,6 +3556,14 @@
           "zipUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.05/QSC-Battery_v2026.12.05-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/changelogs/2026.12.05.md",
           "size": 4749953
+        },
+        {
+          "timestamp": 1796640328,
+          "version": "2026.12.07",
+          "versionCode": 2026120701,
+          "zipUrl": "https://github.com/Eikeitsu/QSC-Battery/releases/download/v2026.12.07/QSC-Battery_v2026.12.07-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/QSC_Battery/changelogs/2026.12.07.md",
+          "size": 4763016
         }
       ]
     },
@@ -3582,7 +3590,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 194,
+      "stars": 195,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3716,8 +3724,8 @@
     {
       "id": "shellscaled",
       "name": "Shellscaled",
-      "version": "1.104.7",
-      "versionCode": 110400700,
+      "version": "1.106.4",
+      "versionCode": 110600400,
       "author": "KyuubiRan",
       "description": "Run Tailscale natively on rooted Android, with a KernelSU WebUI and offline installation.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/README.md",
@@ -3728,34 +3736,26 @@
         "tailscale",
         "vpn"
       ],
-      "added": 1793622993,
-      "timestamp": 1795269860,
-      "size": 13457214,
+      "added": 1793627484,
+      "timestamp": 1796653474,
+      "size": 13610975,
       "permissions": [],
       "features": {},
       "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1793622993,
+        "added": 1793627484,
         "source": "https://github.com/KyuubiRan/Shellscaled",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
         {
-          "timestamp": 1793622993,
-          "version": "1.104.4",
-          "versionCode": 110400412,
-          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r12/Shellscaled-1.104.4-r12-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.4_9.md",
-          "size": 13453130
-        },
-        {
           "timestamp": 1793627484,
           "version": "1.104.4",
           "versionCode": 110400413,
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.4-r13/Shellscaled-1.104.4-r13-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.4_8.md",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.4_9.md",
           "size": 13454017
         },
         {
@@ -3771,7 +3771,7 @@
           "version": "1.104.5",
           "versionCode": 110400500,
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r0/Shellscaled-1.104.5-r0-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.5_6.md",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.5_7.md",
           "size": 13452081
         },
         {
@@ -3779,7 +3779,7 @@
           "version": "1.104.5",
           "versionCode": 110400501,
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.5-r1/Shellscaled-1.104.5-r1-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.5_5.md",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.5_6.md",
           "size": 13452077
         },
         {
@@ -3795,7 +3795,7 @@
           "version": "1.104.6",
           "versionCode": 110400600,
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.6-r0/Shellscaled-1.104.6-r0-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.6_3.md",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.6_4.md",
           "size": 13456164
         },
         {
@@ -3811,7 +3811,7 @@
           "version": "1.104.7",
           "versionCode": 110400700,
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.7-r0/Shellscaled-1.104.7-r0-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.7_1.md",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.7_2.md",
           "size": 13457214
         },
         {
@@ -3821,6 +3821,14 @@
           "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.104.7-r1/Shellscaled-1.104.7-r1-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.104.7.md",
           "size": 13457252
+        },
+        {
+          "timestamp": 1796653474,
+          "version": "1.106.4",
+          "versionCode": 110600400,
+          "zipUrl": "https://github.com/KyuubiRan/Shellscaled/releases/download/v1.106.4-r0/Shellscaled-1.106.4-r0-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/shellscaled/changelogs/1.106.4.md",
+          "size": 13610975
         }
       ]
     },
@@ -3996,8 +4004,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.12.19",
-      "versionCode": 1219,
+      "version": "v0.13.3",
+      "versionCode": 1303,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4007,52 +4015,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1796351935,
-      "timestamp": 1796573551,
-      "size": 1964614,
+      "added": 1796386417,
+      "timestamp": 1796664444,
+      "size": 2017335,
       "permissions": [],
       "features": {},
-      "stars": 9,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796351935,
+        "added": 1796386417,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796351935,
-          "version": "v0.12.9",
-          "versionCode": 1209,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.9/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.9.md",
-          "size": 1861984
-        },
-        {
-          "timestamp": 1796356344,
-          "version": "v0.12.11",
-          "versionCode": 1211,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.11/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.11.md",
-          "size": 1898763
-        },
-        {
-          "timestamp": 1796381036,
-          "version": "v0.12.12",
-          "versionCode": 1212,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.12/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.12.md",
-          "size": 1905508
-        },
-        {
-          "timestamp": 1796382193,
-          "version": "v0.12.13",
-          "versionCode": 1213,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.13/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.13.md",
-          "size": 1905599
-        },
         {
           "timestamp": 1796386417,
           "version": "v0.12.14",
@@ -4100,6 +4076,38 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.19/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.19.md",
           "size": 1964614
+        },
+        {
+          "timestamp": 1796642357,
+          "version": "v0.12.20",
+          "versionCode": 1220,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.20/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.20.md",
+          "size": 1971113
+        },
+        {
+          "timestamp": 1796651790,
+          "version": "v0.13.0",
+          "versionCode": 1300,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.0/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.13.0.md",
+          "size": 2017203
+        },
+        {
+          "timestamp": 1796655331,
+          "version": "v0.13.1",
+          "versionCode": 1301,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.1/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.13.1.md",
+          "size": 2017358
+        },
+        {
+          "timestamp": 1796664444,
+          "version": "v0.13.3",
+          "versionCode": 1303,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.3/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.13.3.md",
+          "size": 2017335
         }
       ]
     },
@@ -4371,8 +4379,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.22",
-      "versionCode": 102200,
+      "version": "v1.22.1",
+      "versionCode": 102201,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -4390,11 +4398,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
       "added": 1796148584,
-      "timestamp": 1796306338.837,
-      "size": 65582704,
+      "timestamp": 1796657281,
+      "size": 65589663,
       "permissions": [],
       "features": {},
-      "stars": 116,
+      "stars": 118,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4418,6 +4426,14 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.22.md",
           "size": 65582704
+        },
+        {
+          "timestamp": 1796657281,
+          "version": "v1.22.1",
+          "versionCode": 102201,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.22.1.md",
+          "size": 65589663
         }
       ]
     },
@@ -4447,7 +4463,7 @@
       "size": 2651901,
       "permissions": [],
       "features": {},
-      "stars": 29,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -4493,7 +4509,7 @@
       "size": 4812447,
       "permissions": [],
       "features": {},
-      "stars": 158,
+      "stars": 159,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4669,7 +4685,7 @@
       "size": 3680543,
       "permissions": [],
       "features": {},
-      "stars": 181,
+      "stars": 185,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795826123,
@@ -4763,8 +4779,8 @@
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.237 (237-98610d4-release)",
-      "versionCode": 237,
+      "version": "1.238 (238-349f5c6-release)",
+      "versionCode": 238,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -4777,28 +4793,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796014636,
-      "timestamp": 1796235112,
+      "added": 1796022955,
+      "timestamp": 1796644098,
       "size": 7432730,
       "permissions": [],
       "features": {},
       "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796014636,
+        "added": 1796022955,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796014636,
-          "version": "1.226 (226-751bdeb-release)",
-          "versionCode": 226,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v226-751bdeb/FuseHide-1.226_226-751bdeb-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.226__226-751bdeb-release_.md",
-          "size": 7957018
-        },
         {
           "timestamp": 1796022955,
           "version": "1.227 (227-c2067e2-release)",
@@ -4869,6 +4877,14 @@
           "versionCode": 237,
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v237-98610d4/FuseHide-1.237_237-98610d4-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.237__237-98610d4-release_.md",
+          "size": 7432730
+        },
+        {
+          "timestamp": 1796644098,
+          "version": "1.238 (238-349f5c6-release)",
+          "versionCode": 238,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v238-349f5c6/FuseHide-1.238_238-349f5c6-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.238__238-349f5c6-release_.md",
           "size": 7432730
         }
       ]
@@ -5006,7 +5022,7 @@
       "size": 13393684,
       "permissions": [],
       "features": {},
-      "stars": 130,
+      "stars": 129,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796464645,

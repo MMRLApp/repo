@@ -3,7 +3,7 @@
   ![](/assets/caa5cf73722d2798.jpg)
 
   [![](/assets/f804e94b4994ae2c.svg)](https://github.com/yudharn/HyperCool/releases/latest)
-  [![](/assets/b4fb63396f3fc980.svg)](https://github.com/yudharn/HyperCool/releases)
+  [![](/assets/b7ad2ae828226e2e.svg)](https://github.com/yudharn/HyperCool/releases)
   ![](/assets/f00e750980c4236b.svg)
   [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/cd2f80e9bbbd24afa1854f2ad47e282fd9a59b17/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/b6f470f62940092ffd1e8c87452d687530c04986/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/cd2f80e9bbbd24afa1854f2ad47e282fd9a59b17/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/b6f470f62940092ffd1e8c87452d687530c04986/CHANGELOG.md).
 
 ## Features
 
@@ -31,7 +31,9 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Heat guard: lower big-core limit and refresh rate while the battery is hot; can also hold the busiest background apps, stop app optimizing on the charger and turn on Battery Saver with the screen off
 
-- Bypass Charging when hot, at a level or while gaming (Qualcomm and MediaTek), cooler charging with a current limit
+- Bypass Charging when hot, at a level or while gaming (Qualcomm and MediaTek), with more charging switches including Google Pixel and wireless charging
+
+- Cooler charging with a current limit, also on older Snapdragon thermal levels and phones without charger levels
 
 - Battery temperature warning that names the busiest app
 
@@ -65,13 +67,19 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Block apps in the background (exact alarms too, if you want), disable apps, hibernate never-used apps
 
+- No mobile data in the background for chosen apps (Android's own Background data switch; open apps and Wi-Fi are not affected)
+
 **Standby drain**
 
 - Cached app freezer, aggressive Doze, fewer alarms in Doze, GMS Doze, App Standby, Android's drain monitor, clean the not-optimized list
 
 - Wi-Fi / Bluetooth scanning off, Fast Pair off, slower screen-off Bluetooth scans, limited background location
 
+- Stop app preloading on Xiaomi HyperOS / MIUI (prestart, preload, precache, smart cache, dex and startup-class preload)
+
 - Less stats, logging and telemetry; analytics, ad packages and Joyose off
+
+- More IMS, radio, Bluetooth snoop, logkit and display driver log switches off with the debug props
 
 **Battery Saver and screen**
 
@@ -202,6 +210,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/cd2f80e9bbbd24afa1854f2ad47e282fd9a59b17/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/b6f470f62940092ffd1e8c87452d687530c04986/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).
