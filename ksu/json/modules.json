@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796600523.404
+    "timestamp": 1796619288.805
   },
   "modules": [
     {
@@ -402,7 +402,7 @@
       "size": 1209324,
       "permissions": [],
       "features": {},
-      "stars": 7,
+      "stars": 8,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795696784,
@@ -895,7 +895,7 @@
       "size": 3798068,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1205,7 +1205,7 @@
       "size": 898504,
       "permissions": [],
       "features": {},
-      "stars": 187,
+      "stars": 189,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1247,7 +1247,7 @@
       "size": 3273621,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1381,7 +1381,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 947,
+      "stars": 949,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1661,7 +1661,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 331,
+      "stars": 329,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -2570,7 +2570,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 657,
+      "stars": 665,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2628,7 +2628,7 @@
       "size": 3453,
       "permissions": [],
       "features": {},
-      "stars": 81,
+      "stars": 84,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2958,7 +2958,7 @@
       "size": 3384620,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -3234,7 +3234,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 796,
+      "stars": 798,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3622,7 +3622,7 @@
       "size": 96827,
       "permissions": [],
       "features": {},
-      "stars": 74,
+      "stars": 77,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796179365,
@@ -4394,7 +4394,7 @@
       "size": 65582704,
       "permissions": [],
       "features": {},
-      "stars": 113,
+      "stars": 116,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
