@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796665452.157
+    "timestamp": 1796709077.857
   },
   "modules": [
     {
@@ -273,8 +273,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.18",
-      "versionCode": 19,
+      "version": "v0.1.19",
+      "versionCode": 20,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -287,8 +287,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1796429759.636,
-      "size": 22276521,
+      "timestamp": 1796702286,
+      "size": 23356722,
       "permissions": [],
       "features": {},
       "stars": 29,
@@ -323,6 +323,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.18/adblocker-v0.1.18.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.18.md",
           "size": 22276521
+        },
+        {
+          "timestamp": 1796702286,
+          "version": "v0.1.19",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.19/adblocker-v0.1.19.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.19.md",
+          "size": 23356722
         }
       ]
     },
@@ -558,7 +566,7 @@
       "size": 9981861,
       "permissions": [],
       "features": {},
-      "stars": 155,
+      "stars": 157,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -895,7 +903,7 @@
       "size": 3798068,
       "permissions": [],
       "features": {},
-      "stars": 28,
+      "stars": 29,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1006,7 +1014,7 @@
       "size": 1750,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792481368,
@@ -1201,11 +1209,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
       "added": 1796168420,
-      "timestamp": 1796173071.39,
+      "timestamp": 1796670538.485,
       "size": 898504,
       "permissions": [],
       "features": {},
-      "stars": 189,
+      "stars": 190,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1247,7 +1255,7 @@
       "size": 3273621,
       "permissions": [],
       "features": {},
-      "stars": 39,
+      "stars": 40,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1336,7 +1344,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/46c774f6a23ecf28.png",
       "added": 1795823737,
-      "timestamp": 1796233558.927,
+      "timestamp": 1796670538.485,
       "size": 15161,
       "permissions": [],
       "features": {},
@@ -1428,7 +1436,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 529,
+      "stars": 532,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -1661,7 +1669,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 329,
+      "stars": 331,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -1888,7 +1896,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1920,
+      "stars": 1924,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2628,7 +2636,7 @@
       "size": 3453,
       "permissions": [],
       "features": {},
-      "stars": 84,
+      "stars": 87,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2713,11 +2721,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
       "added": 1794312184,
-      "timestamp": 1796311778.189,
+      "timestamp": 1796689155.398,
       "size": 61600528,
       "permissions": [],
       "features": {},
-      "stars": 243,
+      "stars": 244,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794312184,
@@ -2958,7 +2966,7 @@
       "size": 3384620,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -3284,7 +3292,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 838,
+      "stars": 847,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3418,7 +3426,7 @@
       "size": 692511,
       "permissions": [],
       "features": {},
-      "stars": 4288,
+      "stars": 4291,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3630,7 +3638,7 @@
       "size": 96827,
       "permissions": [],
       "features": {},
-      "stars": 77,
+      "stars": 76,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796179365,
@@ -4004,8 +4012,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.13.3",
-      "versionCode": 1303,
+      "version": "v0.13.4",
+      "versionCode": 1304,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4015,28 +4023,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1796386417,
-      "timestamp": 1796664444,
-      "size": 2017335,
+      "added": 1796391627,
+      "timestamp": 1796670523,
+      "size": 2024299,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796386417,
+        "added": 1796391627,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796386417,
-          "version": "v0.12.14",
-          "versionCode": 1214,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.12.14/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.12.14.md",
-          "size": 1910435
-        },
         {
           "timestamp": 1796391627,
           "version": "v0.12.15",
@@ -4108,6 +4108,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.3/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.13.3.md",
           "size": 2017335
+        },
+        {
+          "timestamp": 1796670523,
+          "version": "v0.13.4",
+          "versionCode": 1304,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.13.4/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.13.4.md",
+          "size": 2024299
         }
       ]
     },
@@ -4379,8 +4387,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.22.1",
-      "versionCode": 102201,
+      "version": "v1.23",
+      "versionCode": 102300,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -4398,11 +4406,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
       "added": 1796148584,
-      "timestamp": 1796657281,
-      "size": 65589663,
+      "timestamp": 1796674702.523,
+      "size": 65612301,
       "permissions": [],
       "features": {},
-      "stars": 118,
+      "stars": 120,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4434,6 +4442,14 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.22.1.md",
           "size": 65589663
+        },
+        {
+          "timestamp": 1796674673,
+          "version": "v1.23",
+          "versionCode": 102300,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.23.md",
+          "size": 65612301
         }
       ]
     },
@@ -4459,7 +4475,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1796233558.927,
+      "timestamp": 1796670538.485,
       "size": 2651901,
       "permissions": [],
       "features": {},
@@ -4505,7 +4521,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1796132644.615,
+      "timestamp": 1796670538.485,
       "size": 4812447,
       "permissions": [],
       "features": {},
@@ -4531,8 +4547,8 @@
     {
       "id": "vdinstaller",
       "name": "VD Installer",
-      "version": "v1.06",
-      "versionCode": 100600,
+      "version": "v1.08",
+      "versionCode": 100800,
       "author": "VD171",
       "description": "Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, driven from a KernelSU/APatch/Magisk WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/README.md",
@@ -4550,11 +4566,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0575cd154727829d.png",
       "added": 1796105853,
-      "timestamp": 1796297270,
-      "size": 4095082,
+      "timestamp": 1796675251,
+      "size": 4101783,
       "permissions": [],
       "features": {},
-      "stars": 34,
+      "stars": 35,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -4586,6 +4602,22 @@
           "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.06.md",
           "size": 4095082
+        },
+        {
+          "timestamp": 1796672357,
+          "version": "v1.07",
+          "versionCode": 100700,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.07.md",
+          "size": 4101372
+        },
+        {
+          "timestamp": 1796675251,
+          "version": "v1.08",
+          "versionCode": 100800,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.08.md",
+          "size": 4101783
         }
       ]
     },

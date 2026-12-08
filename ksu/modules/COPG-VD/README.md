@@ -3,8 +3,8 @@
   ![](/assets/efdfbe8401288641.png)
 
   [![](/assets/52c97867fb441eef.svg)](https://github.com/VD171/COPG-VD/releases/latest)
-  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/LICENSE)
-  [![](/assets/d6771458d9e63d95.svg)](https://github.com/VD171/COPG-VD/releases)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/LICENSE)
+  [![](/assets/98b9641f7b5e151a.svg)](https://github.com/VD171/COPG-VD/releases)
   [![](/assets/067417a9c5c8d180.svg)](https://github.com/VD171/COPG-VD/stargazers)
 
   **A device spoofer: it rewrites the device fingerprint and build so apps see the device you choose instead of the real one.**
@@ -20,7 +20,7 @@
   [AI agents](https://github.com/VD171/COPG-VD/wiki/AI-AGENTS) ·
   [XDA thread](https://xdaforums.com/t/COPG-VD.4807698/)
 
-**Languages:** English · [العربية](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.ar.md) · [Čeština](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.cs.md) · [Deutsch](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.de.md) · [Español](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.es.md) · [فارسی](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.fa.md) · [Français](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.fr.md) · [हिन्दी](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.id.md) · [Italiano](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.it.md) · [日本語](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.ja.md) · [한국어](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.ko.md) · [Nederlands](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.nl.md) · [Polski](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.pl.md) · [Português](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.pt.md) · [Русский](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.ru.md) · [Svenska](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.sv.md) · [ไทย](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.th.md) · [Türkçe](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.tr.md) · [Українська](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.uk.md) · [Tiếng Việt](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.vi.md) · [中文](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.ar.md) · [Čeština](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.cs.md) · [Deutsch](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.de.md) · [Español](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.es.md) · [فارسی](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.fa.md) · [Français](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.fr.md) · [हिन्दी](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.id.md) · [Italiano](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.it.md) · [日本語](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.ja.md) · [한국어](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.ko.md) · [Nederlands](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.nl.md) · [Polski](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.pl.md) · [Português](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.pt.md) · [Русский](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.ru.md) · [Svenska](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.sv.md) · [ไทย](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.th.md) · [Türkçe](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.tr.md) · [Українська](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.uk.md) · [Tiếng Việt](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.vi.md) · [中文](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/README.zh.md)
 
   ![](/assets/716ae004ae8fff0a.png) ![](/assets/1d3918dca4ad5909.png) ![](/assets/159d6a366bc9c266.png) ![](/assets/30ac32ce4e2d56c0.png)
 
@@ -48,7 +48,7 @@ Apps increasingly refuse to run, or quietly downgrade, when the device they see 
 
 ## AI agents
 
-COPG-VD is scriptable headlessly: the whole module is driven by one JSON file (`/data/adb/COPG-VD/COPG-VD.json`) and a single shell entry point, `fingerprint-update.sh`, with stable verbs (`check`, `apply`, `analyze`, `fetch-index`, `fetch <path>` and more). An agent running as root can read and write the config and drive every action the WebUI can, without scraping the WebUI. See [docs/AI-AGENTS.md](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/docs/AI-AGENTS.md). Patches from AI are held to the same review bar as any other.
+COPG-VD is scriptable headlessly: the whole module is driven by one JSON file (`/data/adb/COPG-VD/COPG-VD.json`) and a single shell entry point, `fingerprint-update.sh`, with stable verbs (`check`, `apply`, `analyze`, `fetch-index`, `fetch <path>` and more). An agent running as root can read and write the config and drive every action the WebUI can, without scraping the WebUI. See [docs/AI-AGENTS.md](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/docs/AI-AGENTS.md). Patches from AI are held to the same review bar as any other.
 
 ## Install
 
@@ -56,11 +56,11 @@ Flash the zip in KernelSU, APatch or Magisk and reboot. The shipped Pixel profil
 
 ## Security
 
-The spoof is user-side only: COPG-VD never raises the SDK above your real framework, keeps the manufacturer coherent with the rest of the profile, and reads the real version from `/system/build.prop`, never from the properties it falsifies. The self-updater requires a valid ed25519 signature and refuses downgrades; beyond those opt-in update fetches, the WebUI makes no network request. Report issues per [SECURITY.md](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/SECURITY.md).
+The spoof is user-side only: COPG-VD never raises the SDK above your real framework, keeps the manufacturer coherent with the rest of the profile, and reads the real version from `/system/build.prop`, never from the properties it falsifies. The self-updater requires a valid ed25519 signature and refuses downgrades; beyond those opt-in update fetches, the WebUI makes no network request. Report issues per [SECURITY.md](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/SECURITY.md).
 
 ## Build
 
-Always release, never debug. The native library and the scope helper are built in CI for all four ABIs, the release workflow assembles the flashable zip, writes the per-file `.sha256` companions, regenerates the signed VDLU baseline and publishes as `github-actions[bot]`. See [CONTRIBUTING.md](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/CONTRIBUTING.md).
+Always release, never debug. The native library and the scope helper are built in CI for all four ABIs, the release workflow assembles the flashable zip, writes the per-file `.sha256` companions, regenerates the signed VDLU baseline and publishes as `github-actions[bot]`. See [CONTRIBUTING.md](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/CONTRIBUTING.md).
 
 ## How to use?
 
@@ -149,7 +149,7 @@ A `"global_fields": [ ... ]` list applies the named Build fields device-wide eve
 
 Be sure to use strings on double-quotes only.
 
-The block above and `module/COPG-VD.json.example` are refreshed daily by the [Update COPG-VD.json](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/.github/workflows/update-json.yml) workflow, straight from the newest Google factory image.
+The block above and `module/COPG-VD.json.example` are refreshed daily by the [Update COPG-VD.json](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/.github/workflows/update-json.yml) workflow, straight from the newest Google factory image.
 
 ### Keeping the fingerprint fresh
 
@@ -196,7 +196,7 @@ validate TLS certificates: every value is validated before use for the same reas
 
 The WebUI is optional (everything can be edited in the JSON config directly) but it is the easy way to drive the module. It has five tabs: **About**, **Device** (every field, set per state, grouped by category), **Spoofing** (scope and engines), **System** (the resetprop groups) and **Tools** (Analyze, Check Update, Update Now, Backup/Restore and the boot auto-update). Everything it needs ships inside the module; only its update features reach the internet when you use them.
 
-If you are a Magisk user, use KsuWebUI by KOW ([https://github.com/KOWX712/KsuWebUIStandalone/releases](https://github.com/KOWX712/KsuWebUIStandalone/releases)). You can also use WebUI-X Portable by MMRL ([https://github.com/MMRLApp/WebUI-X-Portable/releases](https://github.com/MMRLApp/WebUI-X-Portable/releases)) or KsuWebUI-SN ([https://github.com/dnascorpionofficial/KsuWebUI-SN/releases](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases)).
+If you are a Magisk user, use KsuWebUI by KOW ([https://github.com/KOWX712/KsuWebUIStandalone/releases](https://github.com/KOWX712/KsuWebUIStandalone/releases)). You can also use WebUI-X Portable by MMRL ([https://github.com/MMRLApp/WebUI-X-Portable/releases](https://github.com/MMRLApp/WebUI-X-Portable/releases)) or STingerLab-SN ([https://github.com/dnascorpionofficial/STingerLab-Store/releases](https://github.com/dnascorpionofficial/STingerLab-Store/releases)).
 
 ### Settings in the config
 
@@ -245,7 +245,7 @@ whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downg
 
 - **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
 
-- **[VD-Modules](https://github.com/VD171/VD-Modules)**: our MMRL/WebUI-X module repository (install all of these from your root manager).
+- **[VD-Modules](https://github.com/VD171/VD-Modules)**: the home and catalog of VD171's Android ecosystem.
 
 - **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of @T3SL4).
 
@@ -257,13 +257,15 @@ whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downg
 
 - [https://vd.priv8.ru](https://vd.priv8.ru/)
 
+- [https://vd171.github.io/VD-Modules/](https://vd171.github.io/VD-Modules/)
+
 - **Telegram:** @VD_Priv8 [https://t.me/VD_Priv8](https://t.me/VD_Priv8)
 
 - **Channel:** @Priv8_VD [https://t.me/Priv8_VD](https://t.me/Priv8_VD)
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#1e687a306e6c7768265e6e7330737b)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#592f3d77292b302f6119293477343c)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
@@ -273,7 +275,7 @@ whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downg
 
 ## License
 
-**AGPL-3.0-or-later**: see [LICENSE](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/LICENSE). COPG-VD is a fork by VD171 of the original COPG by AlirezaParsi (Apache-2.0), relicensed under the GNU AGPL-3.0-or-later. NETWORK COPYLEFT: run a modified version, even as a service, and you must offer its source. Third-party components are credited in [NOTICE](https://github.com/VD171/COPG-VD/blob/9dee6d77332ab7ece9341244b2c2d98d97bd96e2/NOTICE.md).
+**AGPL-3.0-or-later**: see [LICENSE](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/LICENSE). COPG-VD is a fork by VD171 of the original COPG by AlirezaParsi (Apache-2.0), relicensed under the GNU AGPL-3.0-or-later. NETWORK COPYLEFT: run a modified version, even as a service, and you must offer its source. Third-party components are credited in [NOTICE](https://github.com/VD171/COPG-VD/blob/4a04aca0faf76bcd0d4467aab38808682a6b3c5f/NOTICE.md).
 
 ## Trademarks
 

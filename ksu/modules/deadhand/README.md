@@ -1,4 +1,4 @@
-**Languages:** English · [العربية](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.ar.md) · [Čeština](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.cs.md) · [Deutsch](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.de.md) · [Español](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.es.md) · [فارسی](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.fa.md) · [Français](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.fr.md) · [हिन्दी](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.id.md) · [Italiano](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.it.md) · [日本語](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.ja.md) · [한국어](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.ko.md) · [Nederlands](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.nl.md) · [Polski](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.pl.md) · [Português](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.pt.md) · [Русский](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.ru.md) · [Svenska](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.sv.md) · [ไทย](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.th.md) · [Türkçe](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.tr.md) · [Українська](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.uk.md) · [Tiếng Việt](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.vi.md) · [中文](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.ar.md) · [Čeština](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.cs.md) · [Deutsch](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.de.md) · [Español](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.es.md) · [فارسی](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.fa.md) · [Français](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.fr.md) · [हिन्दी](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.id.md) · [Italiano](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.it.md) · [日本語](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.ja.md) · [한국어](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.ko.md) · [Nederlands](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.nl.md) · [Polski](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.pl.md) · [Português](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.pt.md) · [Русский](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.ru.md) · [Svenska](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.sv.md) · [ไทย](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.th.md) · [Türkçe](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.tr.md) · [Українська](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.uk.md) · [Tiếng Việt](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.vi.md) · [中文](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/README.zh.md)
 
   ![](/assets/e52078de7c66e57d.svg)
   ![](/assets/e8a83ebeb8386928.svg)
@@ -220,7 +220,7 @@ hold trigger, the crypto-shred, the factory reset and the safety rails belong to
 
 - **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
 
-- **[VD-Modules](https://github.com/VD171/VD-Modules)**: our MMRL/WebUI-X module repository (install all of these from your root manager).
+- **[VD-Modules](https://github.com/VD171/VD-Modules)**: the home and catalog of VD171's Android ecosystem.
 
 - **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of @T3SL4).
 
@@ -231,6 +231,8 @@ hold trigger, the crypto-shred, the factory reset and the safety rails belong to
 - [https://vd171.ru](https://vd171.ru/)
 
 - [https://vd.priv8.ru](https://vd.priv8.ru/)
+
+- [https://vd171.github.io/VD-Modules/](https://vd171.github.io/VD-Modules/)
 
 - **Telegram:** @VD_Priv8 [https://t.me/VD_Priv8](https://t.me/VD_Priv8)
 
@@ -246,7 +248,7 @@ hold trigger, the crypto-shred, the factory reset and the safety rails belong to
 
 ## License
 
-deadhand is licensed under the MIT license, inherited from upstream abootloop. See [LICENSE](https://github.com/VD171/deadhand/blob/2e6e52490cf6179bdfbc9afd714116b74696588a/LICENSE).
+deadhand is licensed under the MIT license, inherited from upstream abootloop. See [LICENSE](https://github.com/VD171/deadhand/blob/26d64a731490d07e25cd89b69097e5a68e003cb4/LICENSE).
 It is provided WITHOUT WARRANTY OF ANY KIND. Use is entirely at your own risk.
 
 ## Trademarks
