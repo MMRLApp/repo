@@ -4,7 +4,7 @@
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
 [![](/assets/c66edfa3cc670363.svg)](https://github.com/Rouyashiki/ZNNext/releases/latest)
-[![](/assets/a09eca2cb75b8f7f.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
+[![](/assets/4b870031765772e3.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
 [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE)
 [![](/assets/24e9c4288888d264.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL)
 

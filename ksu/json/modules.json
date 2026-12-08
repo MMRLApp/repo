@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796709077.857
+    "timestamp": 1796750412.608
   },
   "modules": [
     {
@@ -136,7 +136,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -600,7 +600,7 @@
       "size": 9933931,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -1127,7 +1127,7 @@
       "size": 11548251,
       "permissions": [],
       "features": {},
-      "stars": 449,
+      "stars": 450,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1389,7 +1389,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 949,
+      "stars": 956,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1973,11 +1973,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1795750170,
-      "timestamp": 1796664232.6,
+      "timestamp": 1796746747.298,
       "size": 890559,
       "permissions": [],
       "features": {},
-      "stars": 58,
+      "stars": 62,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795750170,
@@ -2230,8 +2230,8 @@
     {
       "id": "KernelSU-Tuner",
       "name": "KernelSU Tuner",
-      "version": "v3.6.0",
-      "versionCode": 30060,
+      "version": "v3.6.1",
+      "versionCode": 30061,
       "author": "ylh440104",
       "description": "Kernel-level tuning for rooted Android. Performance profiles that switch themselves based on temperature, screen state and charging, plus charge limiting, per-app policies and a WebUI console.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/KernelSU-Tuner/README.md",
@@ -2246,28 +2246,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/b5e57153d1e72350.png",
-      "added": 1794032147,
-      "timestamp": 1794271059,
-      "size": 107758,
+      "added": 1794038512,
+      "timestamp": 1796734529,
+      "size": 108142,
       "permissions": [],
       "features": {},
       "stars": 31,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794032147,
+        "added": 1794038512,
         "source": "https://github.com/ylh440104/KernelSU-Tuner",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794032147,
-          "version": "v3.5.1",
-          "versionCode": 30051,
-          "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.5.1/KernelSU-Tuner-30051-v3.5.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/KernelSU-Tuner/changelogs/v3.5.1.md",
-          "size": 103259
-        },
         {
           "timestamp": 1794038512,
           "version": "v3.5.2",
@@ -2339,6 +2331,14 @@
           "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.0/KernelSU-Tuner-30060-v3.6.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/KernelSU-Tuner/changelogs/v3.6.0.md",
           "size": 107758
+        },
+        {
+          "timestamp": 1796734529,
+          "version": "v3.6.1",
+          "versionCode": 30061,
+          "zipUrl": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/KernelSU-Tuner/changelogs/v3.6.1.md",
+          "size": 108142
         }
       ]
     },
@@ -2362,7 +2362,7 @@
       "size": 642554,
       "permissions": [],
       "features": {},
-      "stars": 67,
+      "stars": 68,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792829886,
@@ -2578,7 +2578,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 665,
+      "stars": 667,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2616,8 +2616,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v6.0.1",
-      "versionCode": 225,
+      "version": "v7.0",
+      "versionCode": 227,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -2632,11 +2632,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1796524177,
-      "size": 3453,
+      "timestamp": 1796741738,
+      "size": 3446,
       "permissions": [],
       "features": {},
-      "stars": 87,
+      "stars": 88,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2700,6 +2700,14 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v6.0.1/magic_v2ray-v6.0.1-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v6.0.1.md",
           "size": 3453
+        },
+        {
+          "timestamp": 1796741738,
+          "version": "v7.0",
+          "versionCode": 227,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.0/magic_v2ray-v7.0-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.0.md",
+          "size": 3446
         }
       ]
     },
@@ -3127,7 +3135,7 @@
       "size": 28085826,
       "permissions": [],
       "features": {},
-      "stars": 1524,
+      "stars": 1526,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791728886,
@@ -3242,7 +3250,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 798,
+      "stars": 805,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3598,7 +3606,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 195,
+      "stars": 196,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3749,7 +3757,7 @@
       "size": 13610975,
       "permissions": [],
       "features": {},
-      "stars": 51,
+      "stars": 52,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793627484,
@@ -4195,7 +4203,7 @@
       "size": 155681,
       "permissions": [],
       "features": {},
-      "stars": 41,
+      "stars": 42,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4475,7 +4483,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1796670538.485,
+      "timestamp": 1796734544.114,
       "size": 2651901,
       "permissions": [],
       "features": {},
@@ -4525,7 +4533,7 @@
       "size": 4812447,
       "permissions": [],
       "features": {},
-      "stars": 159,
+      "stars": 161,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4700,8 +4708,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.5.1-10174",
-      "versionCode": 10174,
+      "version": "v0.5.1-10178",
+      "versionCode": 10178,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -4712,44 +4720,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1795826123,
-      "timestamp": 1796568333,
-      "size": 3680543,
+      "added": 1796148142,
+      "timestamp": 1796741582,
+      "size": 4017913,
       "permissions": [],
       "features": {},
-      "stars": 185,
+      "stars": 187,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795826123,
+        "added": 1796148142,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795826123,
-          "version": "v0.5.0-10163",
-          "versionCode": 10163,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46088250765/YukiZygisk-v0.5.0-10163-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10163.md",
-          "size": 3597856
-        },
-        {
-          "timestamp": 1795878030,
-          "version": "v0.5.0-10165",
-          "versionCode": 10165,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10165.md",
-          "size": 3687074
-        },
-        {
-          "timestamp": 1796088298,
-          "version": "v0.5.0-10166",
-          "versionCode": 10166,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10166.md",
-          "size": 3688941
-        },
         {
           "timestamp": 1796148142,
           "version": "v0.5.0-10167",
@@ -4805,14 +4789,38 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47660763453/YukiZygisk-v0.5.1-10174-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10174.md",
           "size": 3680543
+        },
+        {
+          "timestamp": 1796709789,
+          "version": "v0.5.1-10175",
+          "versionCode": 10175,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10175.md",
+          "size": 4501498
+        },
+        {
+          "timestamp": 1796715593,
+          "version": "v0.5.1-10176",
+          "versionCode": 10176,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48011912533/YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10176.md",
+          "size": 4525345
+        },
+        {
+          "timestamp": 1796741582,
+          "version": "v0.5.1-10178",
+          "versionCode": 10178,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48085813614/YukiZygisk-v0.5.1-10178-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10178.md",
+          "size": 4017913
         }
       ]
     },
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.238 (238-349f5c6-release)",
-      "versionCode": 238,
+      "version": "1.239 (239-89c1e48-release)",
+      "versionCode": 239,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -4825,28 +4833,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796022955,
-      "timestamp": 1796644098,
+      "added": 1796025269,
+      "timestamp": 1796713556,
       "size": 7432730,
       "permissions": [],
       "features": {},
       "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796022955,
+        "added": 1796025269,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796022955,
-          "version": "1.227 (227-c2067e2-release)",
-          "versionCode": 227,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v227-c2067e2/FuseHide-1.227_227-c2067e2-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.227__227-c2067e2-release_.md",
-          "size": 7961114
-        },
         {
           "timestamp": 1796025269,
           "version": "1.229 (229-4a30f13-release)",
@@ -4917,6 +4917,14 @@
           "versionCode": 238,
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v238-349f5c6/FuseHide-1.238_238-349f5c6-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.238__238-349f5c6-release_.md",
+          "size": 7432730
+        },
+        {
+          "timestamp": 1796713556,
+          "version": "1.239 (239-89c1e48-release)",
+          "versionCode": 239,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v239-89c1e48/FuseHide-1.239_239-89c1e48-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.239__239-89c1e48-release_.md",
           "size": 7432730
         }
       ]
@@ -5054,7 +5062,7 @@
       "size": 13393684,
       "permissions": [],
       "features": {},
-      "stars": 129,
+      "stars": 130,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796464645,

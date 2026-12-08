@@ -3,7 +3,7 @@
   ![](/assets/d9b69f00f36c268e.svg)
   ![](/assets/9d047b7163230935.svg)
   ![](/assets/d5232c357001ad23.svg)
-  ![](/assets/78658bdc5317bbd2.svg)
+  ![](/assets/96c1624980a10d59.svg)
 
 ## Overview
 
