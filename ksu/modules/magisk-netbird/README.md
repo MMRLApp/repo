@@ -2,11 +2,11 @@
 
 # Magisk NetBird
 
-  ![](/assets/8674446fd59eb3f1.svg)
-  ![](/assets/0405b96b73774be8.svg)
+  ![](/assets/bf5aef1b1a7b4086.svg)
+  ![](/assets/9bd89ff48c19b2ad.svg)
   ![](/assets/10488fe506ff8cfa.svg)
-  ![](/assets/ae780e774072aafd.svg)
-  ![](/assets/7998cf3848fad7aa.svg)
+  ![](/assets/5ff0bf7bd2110a0c.svg)
+  ![](/assets/395bf05a1447717a.svg)
 
 **[English](https://github.com/ahsaboy/magisk-netbird/blob/257e5c7bcd84de44786c8553d7e52c7d36fd5275/README.md) · [中文](https://github.com/ahsaboy/magisk-netbird/blob/257e5c7bcd84de44786c8553d7e52c7d36fd5275/README.zh-CN.md)**
 

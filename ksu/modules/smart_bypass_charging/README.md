@@ -1,8 +1,8 @@
 # ⚡ Smart Bypass Charging
 
 ![](/assets/6055aa94060d46f3.svg)
-![](/assets/bb42c25516d90315.svg)
-![](/assets/8c2dc0897de2b590.svg)
+![](/assets/3dfd03b55929164c.svg)
+![](/assets/46148299aac7f4c2.svg)
 ![](/assets/bcc1ba374c51c743.svg)
 
 **Smart Bypass Charging** is an all-in-one battery health, wattage controller, and gaming bypass charging module for **KernelSU**, **APatch**, and **Magisk**. It protects your battery from heat and degradation by pausing charging at custom limits, regulating charging speed, and providing automatic **Bypass (Idle) Mode** during gaming.

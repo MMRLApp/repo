@@ -2,10 +2,10 @@
 
 English · [简体中文](https://github.com/PEMessage/tailscale-bindhosts/blob/4799494b910c78566bc8ef24457cb9967d3852fe/README.zh.md)
 
-  [![](/assets/8e48dfa931f65567.svg)](https://github.com/PEMessage/tailscale-bindhosts)
+  [![](/assets/d3d780a527f91b47.svg)](https://github.com/PEMessage/tailscale-bindhosts)
   [![](/assets/c1e65b6d98d03f5a.svg)](https://github.com/PEMessage/tailscale-bindhosts/commits/main)
   [![](/assets/04e7c771f092a603.svg)](https://github.com/PEMessage/tailscale-bindhosts/releases)
-  ![](/assets/1c8caad1aa27c474.svg)
+  ![](/assets/f9a41ff9760b05cb.svg)
   [![](/assets/9c382a5a73fdd558.svg)](https://github.com/bindhosts/bindhosts)
 
 ## Why use this module

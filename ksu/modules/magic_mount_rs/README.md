@@ -4,13 +4,13 @@
 
 ### 为 KernelSU / APatch 提供 Systemless 挂载
 
-[![](/assets/6c8c65ba352aa5e0.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_en.md)
-[![](/assets/dd57389070510ce5.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_ru.md)
-[![](/assets/9c7c5a86c04b72b1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
-[![](/assets/13c417cdb4ec173f.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
-[![](/assets/fa8ba26b735847cc.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
-[![](/assets/ae369faa43fec8aa.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
-[![](/assets/0673dc5dc3007a72.svg)](https://t.me/mmrs_ci)
+[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_en.md)
+[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_ru.md)
+[![](/assets/11cf93fe270b49a9.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
+[![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
+[![](/assets/4af7aa1679eaa3d6.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
+[![](/assets/dcd3a8114c9e7f2a.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
+[![](/assets/f12b379cf93f7c50.svg)](https://t.me/mmrs_ci)
 
 ## **简介**
 
@@ -401,6 +401,6 @@ logcat -d -s MagicMount
   
     
     
-    ![](/assets/8d18b792d1fa1c78.svg)
+    ![](/assets/948321e6566d96af.svg)
   
 ](https://star-history.dera.page/#Tools-cx-app/meta-magic_mount-rs)

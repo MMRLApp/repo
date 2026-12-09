@@ -2,12 +2,12 @@
 
 # ClearBox
 
-[![](/assets/e05f50066193640e.svg)](https://github.com/FLYCOM-E/ClearBox/blob/a8de1f7f6d70121d154a5a290261e53546bd2742/LICENSE)
-[![](/assets/2e0c85f92fb9eaef.svg)](https://github.com/FLYCOM-E/ClearBox/releases)
+[![](/assets/5aa7dbce7472bd10.svg)](https://github.com/FLYCOM-E/ClearBox/blob/a8de1f7f6d70121d154a5a290261e53546bd2742/LICENSE)
+[![](/assets/2fa8a24b96705335.svg)](https://github.com/FLYCOM-E/ClearBox/releases)
 
-[![](/assets/7946b9d9fbca350a.svg)](https://t.me/clearbox_update)
-[![](/assets/e126907470e0b5eb.svg)](https://qm.qq.com/q/GpE08mrl2G)
-[![](/assets/ee056d87fa4cf5c1.svg)](https://yhfx.jwznb.com/share?key=yigOTedUjh62&ts=1747355950)
+[![](/assets/eb89e755d943f9f9.svg)](https://t.me/clearbox_update)
+[![](/assets/d472076800bc2e81.svg)](https://qm.qq.com/q/GpE08mrl2G)
+[![](/assets/f0968a716e28a485.svg)](https://yhfx.jwznb.com/share?key=yigOTedUjh62&ts=1747355950)
 
 # 🌍 ？
 
@@ -239,4 +239,4 @@ The module **ClearBox App** is made using the [**Kr-Script**](https://github.com
 
 # Star History
 
-![](/assets/ca9c9440422b36ca.svg)
+![](/assets/7fda54844f145fdb.svg)

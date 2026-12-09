@@ -9,10 +9,10 @@
 
   
     [
-      ![](/assets/282c53ad3193484e.svg)
+      ![](/assets/a4e932c2cd5f2cc2.svg)
     ](https://developer.android.com/)
     [
-      ![](/assets/d390d8fdfc9764bf.svg)
+      ![](/assets/d0f34d66cf3e6c65.svg)
     ](https://www.gnu.org/software/bash/)
     [
       ![](/assets/6db2fa65122ef0d4.svg)
@@ -27,7 +27,7 @@
       ![](/assets/c47065f115cda15e.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/63eeccdad29d5a62.svg)
+      ![](/assets/d74985cf1904cc91.svg)
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 

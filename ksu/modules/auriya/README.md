@@ -1,10 +1,10 @@
 ![](/assets/ea2dc01924a53089.png)
 
-  ![](/assets/fb56ff3906426e3d.svg)
-  [![](/assets/4b62a2ff5299ebfb.svg)](https://auriya.pages.dev/)
-  [![](/assets/4a70a80ef3967d6b.svg)](https://github.com/pavelc4/auriya/releases)
-  [![](/assets/66d7de426345e345.svg)](https://crowdin.com/project/auriya)
-  [![](/assets/dbce25fb06bbbb81.svg)](https://github.com/pavelc4/auriya/blob/eefcf2b58725c20fc47f09af99463c172c269483/LICENSE)
+  ![](/assets/c1630170d2f9a231.svg)
+  [![](/assets/773ed082715ef429.svg)](https://auriya.pages.dev/)
+  [![](/assets/a4a11f88c416f86e.svg)](https://github.com/pavelc4/auriya/releases)
+  [![](/assets/95c146ad8dc62b34.svg)](https://crowdin.com/project/auriya)
+  [![](/assets/80156d6817645147.svg)](https://github.com/pavelc4/auriya/blob/eefcf2b58725c20fc47f09af99463c172c269483/LICENSE)
 
 ## About Auriya
 

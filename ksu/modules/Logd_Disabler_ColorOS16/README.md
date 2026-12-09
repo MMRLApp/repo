@@ -2,7 +2,7 @@
 
 一加 Ace5 亲测的 KernelSU 模块 —— 日志、广告、OTA、冗余服务，图形界面点点开关就能关。
 
-![](/assets/3208ac1667d1bb20.svg)
+![](/assets/291ca08f916bead7.svg)
 ![](/assets/0d19b9cd8c7ec8e9.svg)
 ![](/assets/e81d31bbbbbbc52f.svg)
 

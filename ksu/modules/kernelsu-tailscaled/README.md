@@ -1,4 +1,4 @@
-[![](/assets/e57d856a1738ccad.svg)](https://github.com/WayneShao/KernelSU-Tailscaled)
+[![](/assets/e25c4431c0e3ae19.svg)](https://github.com/WayneShao/KernelSU-Tailscaled)
 [![](/assets/0418fd9c50421843.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/actions/workflows/publish-source.yml)
 [![](/assets/e2a4da4ac96cae35.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases)
 [![](/assets/3f789e620dc42372.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest)

@@ -7,11 +7,11 @@
 [English](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/README.md) · [文档](https://eikeitsu.github.io/CertBridge/) · [Releases](https://github.com/Eikeitsu/CertBridge/releases)
 
 [![](/assets/716044658722c7ff.svg)](https://github.com/Eikeitsu/CertBridge/releases)
-[![](/assets/aa58ac1347e63573.svg)](https://eikeitsu.github.io/CertBridge/guide/install)
+[![](/assets/0ca5e747c9ce20c8.svg)](https://eikeitsu.github.io/CertBridge/guide/install)
 [![](/assets/c820843dfc367c03.svg)](https://eikeitsu.github.io/CertBridge/)
 [![](/assets/aaa729390ea15b3d.svg)](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/LICENSE)
 
-![](/assets/1b563cffb0b0ca45.svg)
+![](/assets/8dda85f69f729463.svg)
 
 ## 功能
 

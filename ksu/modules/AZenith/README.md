@@ -2,7 +2,7 @@
 
   ![](/assets/d9b69f00f36c268e.svg)
   ![](/assets/9d047b7163230935.svg)
-  ![](/assets/d5232c357001ad23.svg)
+  ![](/assets/5af850ead64b8467.svg)
   ![](/assets/96c1624980a10d59.svg)
 
 ## Overview
@@ -222,10 +222,10 @@ Game Preload
 ## Stay Updated
 
   [
-    ![](/assets/31fb752d9dcd5079.svg)
+    ![](/assets/573079f136cc81f5.svg)
   ](https://t.me/ZeshArch)
   [
-    ![](/assets/78a7be2438838a98.svg)
+    ![](/assets/9fc89a03d7b99a46.svg)
   ](https://t.me/Zexshia)
 
 ## License

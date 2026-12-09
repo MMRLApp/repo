@@ -4,7 +4,7 @@
 
 [![](/assets/4889a832e105730f.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
 [![](/assets/4d5682d913dcd6a9.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
-[![](/assets/434c512d59364215.svg)](https://go.dev/)
+[![](/assets/cede53b5340445cb.svg)](https://go.dev/)
 [![](/assets/83dc0fd4758526e3.svg)](#user-content-installation)
 [![](/assets/242cc50003eddf0f.svg)](https://github.com/f1owkang/CRecordEvolution/blob/ccbb6a51de2d93e55c5fb746b3ca16149031e3d9/LICENSE)
 

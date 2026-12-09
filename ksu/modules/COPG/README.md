@@ -6,8 +6,8 @@
 
 [![](/assets/8f3fe602259546f0.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
-[![](/assets/964bcdcda941337b.svg)](https://www.android.com/)
-[![](/assets/e1501b36040644bd.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
+[![](/assets/53dc899bd8005622.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/b0d19e65c59041d0edbcb011a8c958bd4a5ce070/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
@@ -15,7 +15,7 @@
 [![](/assets/1f56a437bacd5d32.svg)](#user-content--faq)
 [![](/assets/aec8f770b07c67ea.svg)](https://t.me/COPG_module)
 [![](/assets/bdabb7b4d047c2cb.svg)](https://vendors.copg.my/)
-[![](/assets/95a0f28b0df4ff82.svg)](#user-content--support-copg)
+[![](/assets/c86f2b73571d3c60.svg)](#user-content--support-copg)
 
 **🌐 Official website — download COPG free & buy COPG PRO: [vendors.copg.my](https://vendors.copg.my/)**
 
@@ -196,7 +196,7 @@ Root
 Min version
 Zygisk
 
-![](/assets/cf9af1c388c35168.svg)
+![](/assets/dc562a0698873cdf.svg)
 24
 [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)
 
@@ -215,8 +215,8 @@ implementations above.
 
 ### Get the module
 
-[![](/assets/f855e4e5fabace89.svg)](https://mmrl.dev/repository/zguectZGR/COPG)
-[![](/assets/179f6fa6030d82b9.svg)](https://github.com/Magisk-Modules-Alt-Repo/COPG)
+[![](/assets/c63b82dc251eafa7.svg)](https://mmrl.dev/repository/zguectZGR/COPG)
+[![](/assets/e4fadea83141915c.svg)](https://github.com/Magisk-Modules-Alt-Repo/COPG)
 [![](/assets/e47c46d45f1d55a2.svg)](https://github.com/KernelSU-Modules-Repo/COPG)
 
 Install from **[MMRL](https://mmrl.dev/repository/zguectZGR/COPG)** (auto‑updates), from the
@@ -317,9 +317,9 @@ the **KSU WebUI** app and open COPG from there.
 
 ## 💬 Community
 
-[![](/assets/88e7eec447a0b4ef.svg)](https://t.me/COPG_module)
-[![](/assets/6d5e62ba71a657f7.svg)](https://t.me/TheAOSP)
-[![](/assets/fccc47ab2d147469.svg)](mailto:support@copg.my)
+[![](/assets/79a445a0f3bd2540.svg)](https://t.me/COPG_module)
+[![](/assets/3b071d18b069d933.svg)](https://t.me/TheAOSP)
+[![](/assets/d552fff8b686dffb.svg)](mailto:support@copg.my)
 
 **📧 Support email: [support@copg.my](mailto:support@copg.my)**
 
@@ -335,20 +335,20 @@ development. And a ⭐ on GitHub helps a lot too!
 Network
 Address
 
-![](/assets/093f6cb586a78f65.svg)
+![](/assets/67735ec3bae1887b.svg)
 `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd`
 
-![](/assets/44003028622f5c55.svg)
+![](/assets/17645d307542b59e.svg)
 `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd`
 
-![](/assets/653a9d9fb79896b3.svg)
+![](/assets/57657d5f5c4d1c31.svg)
 `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N`
 
 ⚠️ Double‑check the **network** before sending — funds sent on the wrong chain can be lost.
 
 ## 📈 Activity
 
-![](/assets/b639f1aeffaa242c.svg)
+![](/assets/6defbb3d88f2e386.svg)
 
 **If COPG leveled up your games or apps, drop a ⭐ — it really helps!**
 

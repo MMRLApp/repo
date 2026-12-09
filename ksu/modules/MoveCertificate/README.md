@@ -75,7 +75,7 @@ mv cacert.der 02e06844.0
 
 ## Star History
 
-[![](/assets/3eda63e3ca9161ef.svg)](https://star-history.dera.page/#ys1231/MoveCertificate&Date)
+[![](/assets/73e2b8c9c9ba7810.svg)](https://star-history.dera.page/#ys1231/MoveCertificate&Date)
 
 # 参考链接:
 

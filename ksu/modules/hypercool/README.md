@@ -2,16 +2,16 @@
 
   ![](/assets/caa5cf73722d2798.jpg)
 
-  [![](/assets/81d6291e18dcf379.svg)](https://github.com/yudharn/HyperCool/releases/latest)
-  [![](/assets/b7ad2ae828226e2e.svg)](https://github.com/yudharn/HyperCool/releases)
-  ![](/assets/f00e750980c4236b.svg)
-  [![](/assets/2311ddf26bde6ebe.svg)](https://github.com/yudharn/HyperCool/stargazers)
+  [![](/assets/fb61196f6389487e.svg)](https://github.com/yudharn/HyperCool/releases/latest)
+  [![](/assets/852140354482c705.svg)](https://github.com/yudharn/HyperCool/releases)
+  ![](/assets/0acfadace01eb2a7.svg)
+  [![](/assets/f2d84266538a32b1.svg)](https://github.com/yudharn/HyperCool/stargazers)
 
   KernelSU / Magisk module for Qualcomm and MediaTek phones.
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/f3ae638d74eb33474c4b77a1c65ca204cf8c0224/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/e6f562934f31a8f8eb63f1fc603271c3373c7918/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/f3ae638d74eb33474c4b77a1c65ca204cf8c0224/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/e6f562934f31a8f8eb63f1fc603271c3373c7918/CHANGELOG.md).
 
 ## Features
 
@@ -200,7 +200,7 @@ If HyperCool is useful to you, Donations help keep updates coming:
 
 Other ways to support: [SociaBuzz](https://sociabuzz.com/yudharn) · [QRIS](https://t.me/ArchivesModules/1476)
 
-[![](/assets/0668b40be8aec3b1.svg)](https://t.me/ModuleArchives)
+[![](/assets/b382df118317fa37.svg)](https://t.me/ModuleArchives)
 
 ## Disclaimer
 
@@ -210,6 +210,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/f3ae638d74eb33474c4b77a1c65ca204cf8c0224/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/e6f562934f31a8f8eb63f1fc603271c3373c7918/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).

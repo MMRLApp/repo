@@ -4,8 +4,8 @@
 
   基于系统计步库，总步数 = 真实步数 + 模块写入；通过 KernelSU / Magisk 与 WebUI 管理运行状态与全部配置。
 
-  [![](/assets/9359f6568be2e7fa.svg)](https://github.com/xiaoji0308/Steps/releases)
-  [![](/assets/d6201afadb135a39.svg)](https://t.me/Stepsxxx)
+  [![](/assets/6f153da802cb64fb.svg)](https://github.com/xiaoji0308/Steps/releases)
+  [![](/assets/43f4a87bff12f8ee.svg)](https://t.me/Stepsxxx)
   [![](/assets/0b53dcf02b30809a.svg)](https://www.coolapk.com/u/1547334)
 
   [反馈问题](https://github.com/xiaoji0308/Steps/issues) ·
