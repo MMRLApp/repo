@@ -133,7 +133,7 @@ Always release, never debug. The Android app builds from `VDGoogle/` with `./gra
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#2254460c52504b541a62524f0c4f47)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#5b2d3f752b29322d631b2b3675363e)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

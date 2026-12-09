@@ -239,4 +239,4 @@ The module **ClearBox App** is made using the [**Kr-Script**](https://github.com
 
 # Star History
 
-![](/assets/c95d86b79cf99c49.svg)
+![](/assets/ca9c9440422b36ca.svg)
