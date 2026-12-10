@@ -6,7 +6,7 @@
 
 [![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_en.md)
 [![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/9bf3aca525939263355bf5f1cb9811c7cb21d173/docs/README_ru.md)
-[![](/assets/11cf93fe270b49a9.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
+[![](/assets/1375c92192b96458.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
 [![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
 [![](/assets/4af7aa1679eaa3d6.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
 [![](/assets/dcd3a8114c9e7f2a.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)

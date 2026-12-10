@@ -4,7 +4,7 @@ English · [简体中文](https://github.com/PEMessage/tailscale-bindhosts/blob/
 
   [![](/assets/d3d780a527f91b47.svg)](https://github.com/PEMessage/tailscale-bindhosts)
   [![](/assets/c1e65b6d98d03f5a.svg)](https://github.com/PEMessage/tailscale-bindhosts/commits/main)
-  [![](/assets/04e7c771f092a603.svg)](https://github.com/PEMessage/tailscale-bindhosts/releases)
+  [![](/assets/24d0c9b98335c26b.svg)](https://github.com/PEMessage/tailscale-bindhosts/releases)
   ![](/assets/f9a41ff9760b05cb.svg)
   [![](/assets/9c382a5a73fdd558.svg)](https://github.com/bindhosts/bindhosts)
 

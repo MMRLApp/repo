@@ -2,9 +2,9 @@
 
 [![](/assets/ee9032de84d3f639.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
 [![](/assets/23b42df0c461b9aa.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/README.zh-CN.md)
 
 Big Brother records when apps on a rooted Android device read your files,
 collect device identifiers, use sensors or permissions, or query system
@@ -47,7 +47,7 @@ Direct file opens, directory listings, existence checks, inotify watches, and de
 Adds files opened through MediaStore, the Storage Access Framework, and the download provider
 
 Device probes, services, sensors, and permissions
-`/proc`, `/sys`, `/dev` reads, system service binder calls, sensor sessions and rates, AppOps permission use, command probes, local connections, netlink, and process memory probes
+`/proc`, `/sys`, `/dev` reads, system service binder calls, sensor sessions and rates, screen captures, virtual displays and accessibility activity, AppOps permission use, command probes, local connections, netlink, and process memory probes
 Same
 
 Personal data queries
@@ -96,9 +96,10 @@ and reboot:
 providers record content provider access.
 
 - **System Framework** lets Jail manage `ANDROID_ID`, advertising IDs,
-installed app visibility, and persisted grants from the system file picker.
+installed app visibility, privileged permissions, and persisted grants from
+the system file picker.
 
-To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/CONTRIBUTING.md#building).
+To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CONTRIBUTING.md#building).
 
 ### Installing as a root module
 
@@ -214,11 +215,18 @@ hardware addresses, serial numbers, the ARP table, other processes, and root
 or emulator checks.
 
 - **System service requests**: Queries for installed apps, clipboard reads,
-writes, and change listeners, location, Wi-Fi networks, phone identifiers,
-accounts, running apps, usage statistics, and `ANDROID_ID`.
+writes, and change listeners, location, including cell tower updates,
+Wi-Fi networks, phone and SIM identifiers, accounts, running apps, usage
+statistics, network usage by app, and `ANDROID_ID`.
 
 - **Sensors**: Which sensors an app enabled, when and for how long, and the
 requested sampling rate, with rates of 200 Hz and above flagged as high.
+
+- **Screen**: MediaProjection captures and how long each ran,
+accessibility screenshot requests, `screencap` and
+`screenrecord`, virtual displays an app created and how long each existed,
+periods when an accessibility service received screen information or key
+presses, and whether an app can capture without Android asking the user.
 
 - **Permission use**: Uses and refusals of the camera, microphone, location,
 and other sensitive permissions from Android's app-ops records.
@@ -271,7 +279,10 @@ services lose access while isolated and get it back when isolation ends.
 virtual `ANDROID_ID` (kept across isolation cycles so the app still looks
 like the same device to its server), zeroes out Google Play services
 advertising ID, Android AdServices ID, and vendor OAIDs, and hides
-non-system installed apps.
+non-system installed apps. Preinstalled apps are also denied the privileged
+permissions that would read phone identifiers, every app's network usage
+or every account, or record the screen, other apps' sound or calls, past
+Jail.
 
 - **Auto-isolate newly installed apps**: Turn on **Isolate newly installed
 apps** in **Jail › Global settings** to place future installs into Jail
@@ -291,7 +302,7 @@ the system and reports **not in effect** or **unknown** if a part is missing
 or could not be verified. Each item on an app's Jail page also shows whether
 the app requested that data within the last hour.
 
-See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/docs/sandbox.md) for the full item list, mount and
+See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/sandbox.md) for the full item list, mount and
 app-ops mechanics, and recovery details.
 
 ## Security and privacy
@@ -306,7 +317,7 @@ Export logs** contain operational app and daemon logs plus device and version
 metadata, never recorded paths, package names, or search text; they leave the
 device only if you share them.
 
-Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/SECURITY.md) for what Big Brother changes on the device, its
+Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/SECURITY.md) for what Big Brother changes on the device, its
 boot and recovery safeguards, known boundaries, and vulnerability reporting.
 
 ## Limitations
@@ -328,6 +339,15 @@ before the device's Binder method numbers are resolved are not recorded.
 
 - Sensors read via `SensorDirectChannel` (used for very high rates) are not
 recorded.
+
+- An app that draws its own windows into an image inside its own process, as
+session-replay libraries do, makes no system call for it, and this is not
+recorded. A virtual display without a screen capture holds only what the
+app itself draws on it.
+
+- Android notes `android:access_accessibility` for events sent to a service,
+window reads, screenshots and key events. Big Brother samples the latest
+use with other permission uses. A period starts at the first use seen.
 
 - Permission use comes from Android's app-ops history, which keeps only the
 latest use and latest refusal per app and permission; multiple uses between
@@ -481,6 +501,9 @@ Hourly activity across apps.
 `bbd sensors --uid <uid> [--hours <n>]`
 Recorded sensor sessions and requested rates for one app.
 
+`bbd screen --uid <uid> [--hours <n>]`
+Screen captures, virtual displays, accessibility activity, and capture-without-asking periods for one app.
+
 `bbd sandbox status`
 Check whether each sandbox component works on this device.
 
@@ -543,8 +566,8 @@ permission state, an eBPF netfilter chain and DNS relay for network rules, and
 an optional LSPosed hook in content providers and System Framework. The Android
 app reads the daemon's JSON output as root.
 
-See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/docs/how-it-works.md) for the recording pipeline and
-[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/docs/sandbox.md) for Jail internals.
+See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/how-it-works.md) for the recording pipeline and
+[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/sandbox.md) for Jail internals.
 
 ## Languages
 
@@ -553,13 +576,13 @@ French, German, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian,
 Spanish, Turkish, and Vietnamese. It follows the system language, and on
 Android 13 or later you can choose a separate language under Android's "App
 languages" settings. Translation improvements from native speakers are welcome;
-see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/docs/translations.md) for terminology and checks.
+see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/translations.md) for terminology and checks.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Read
-[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/CONTRIBUTING.md) for building, testing, and project
-conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/CODE_OF_CONDUCT.md).
+[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CONTRIBUTING.md) for building, testing, and project
+conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -567,12 +590,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE).
 
 The eBPF programs (`bb-ebpf/`) and the types they share with the daemon
 (`bb-common/`) are loaded into the kernel and are licensed under the GNU
 General Public License version 2 or, at your option, any later version. See
-[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/264b39a40b437c44cc53a060904b220919c97ca3/LICENSE-GPL-2.0).
+[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE-GPL-2.0).
 
 The app's module structure follows
 [Now in Android](https://github.com/android/nowinandroid), as used by

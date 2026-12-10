@@ -8,7 +8,9 @@ Install `ssmcp-magisk-arm64.zip` on an arm64 Android 8+ device. The module keeps
 
 - Select **Start service**. For each new server, the menu shows its exact host, port, and TLS public-key fingerprint. Verify that fingerprint with the server operator, then select **Trust and continue** and confirm the displayed identity. If discovery names a separate relay, review its identity separately. Complete GitHub authorization when prompted. Already authorized receivers can connect while another receiver awaits authorization. Check the connection status and recent logs. The publisher also starts at boot unless paused from the menu.
 
-The bundled config mounts `/mcp/bin/!sh` using Android's `/system/bin/sh`. This shell runs with the module user's root privileges. An upgrade refreshes stock configs and removes obsolete manual-login fields from customized configs while preserving their mounts, environment, and startup commands.
+The bundled config mounts Android's `/system/bin/sh` at `/bin/sh` with mode `0755`. From the account's root shell, run `exec /_hosts/my-phone/bin/sh {"args":["-c","id"]}`, replacing `my-phone` with the device name. This program runs with the module user's root privileges.
+
+An upgrade converts the old path prefixes and empty-directory syntax in `config.toml` and its fragments, validates the combined configuration, and atomically replaces each changed file. Environment and startup commands are preserved. Legacy `read_only` settings and native resource declarations need explicit migration before installation; the upgrader leaves all configuration files unchanged when it detects one. A directory's mode controls that directory and does not make its existing child files read-only.
 
 ### Device name and multiple receivers
 
@@ -31,7 +33,7 @@ The module creates `/data/adb/ssmcp/config.d/` with mode `0700` and preserves it
 ```
 # /data/adb/ssmcp/config.d/20-files.toml
 [mounts]
-"/phone-files" = "dir:/sdcard/Documents"
+"/phone-files" = { source = "/sdcard/Documents", mode = "0755" }
 
 ```
 
@@ -46,7 +48,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/6493b0ef2af1a074a5883ac71b2fdfffd7b81c46/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/521affa91edc8972e38fc4081dff50505f989935/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -91,3 +93,7 @@ Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this Z
 Use [Kam](https://github.com/MemDeco-WG/Kam), set `ANDROID_NDK_HOME` to the installed NDK, and install Rust's `aarch64-linux-android` target. Run `kam build packaging/magisk` from the SSMCP repository. The hook uses the NDK's Android API 26 compiler and produces `packaging/magisk/dist/ssmcp-magisk-arm64.zip`; `CARGO_TARGET_DIR` can point to an existing shared Cargo cache. The module version and version code must match `Cargo.toml`.
 
 On a Linux development host, `make test-magisk` checks installation and upgrade preservation, the shipped menu handlers, authenticated approval routes, and real TLS connections to controlled discovery and relay endpoints. It requires Python 3.11+, Node.js, OpenSSL, and Cargo. These host checks do not replace installing the Android archive and testing Action, authorization, boot, and reconnect behavior on a rooted device.
+
+## 设备码登录
+
+新版 Meter 支持设备码授权。Action 菜单会尝试打开确认页，终端也可使用 --device-code，在已登录的其他设备确认短码。已有授权保留，后台服务继续复用凭据。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/521affa91edc8972e38fc4081dff50505f989935/docs/device-login.md)。

@@ -8,10 +8,10 @@
   ![](/assets/5ff0bf7bd2110a0c.svg)
   ![](/assets/395bf05a1447717a.svg)
 
-**[English](https://github.com/ahsaboy/magisk-netbird/blob/257e5c7bcd84de44786c8553d7e52c7d36fd5275/README.md) · [中文](https://github.com/ahsaboy/magisk-netbird/blob/257e5c7bcd84de44786c8553d7e52c7d36fd5275/README.zh-CN.md)**
+**[English](https://github.com/ahsaboy/magisk-netbird/blob/83e41ee3e0443ecbdcbc1f252c9835ab1ff439f6/README.md) · [中文](https://github.com/ahsaboy/magisk-netbird/blob/83e41ee3e0443ecbdcbc1f252c9835ab1ff439f6/README.zh-CN.md)**
 
 Minimal Magisk module wrapper for the NetBird CLI daemon. Official NetBird
-binaries (currently v0.83.1) are bundled for three architectures.
+binaries (currently v0.85.0) are bundled for three architectures.
 
 DNS interception is off by default. Enable it with the WebUI's **Use NetBird DNS** switch or `netbird.service dns on`.
 

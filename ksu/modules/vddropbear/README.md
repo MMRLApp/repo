@@ -2,10 +2,10 @@
 
 # VD Dropbear
 
-  [![](/assets/e37d58138c7ae545.svg)](https://github.com/VD171/VD-dropbear/releases/latest)
-  [![](/assets/2117d80ef9c1b439.svg)](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/LICENSE)
-  [![](/assets/0b5c0e163f6ab3d7.svg)](https://github.com/VD171/VD-dropbear/releases)
-  [![](/assets/65c9936bbdd393d9.svg)](https://github.com/VD171/VD-dropbear/stargazers)
+  [![](/assets/06f143a97aca7c9b.svg)](https://github.com/VD171/VD-dropbear/releases/latest)
+  [![](/assets/2117d80ef9c1b439.svg)](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/LICENSE)
+  [![](/assets/500e52e3f9129cb9.svg)](https://github.com/VD171/VD-dropbear/releases)
+  [![](/assets/fd5b7c469b11576b.svg)](https://github.com/VD171/VD-dropbear/stargazers)
 
   [Releases](https://github.com/VD171/VD-dropbear/releases) ·
   [Wiki](https://github.com/VD171/VD-dropbear/wiki) ·
@@ -13,10 +13,10 @@
   [Configuration](https://github.com/VD171/VD-dropbear/wiki/CONFIGURATION) ·
   [Architecture](https://github.com/VD171/VD-dropbear/wiki/ARCHITECTURE) ·
   [AI agents](https://github.com/VD171/VD-dropbear/wiki/AI-AGENTS) ·
-  [Changelog](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/CHANGELOG.md) ·
+  [Changelog](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/CHANGELOG.md) ·
   [XDA thread](https://xdaforums.com/t/VD-Dropbear.4808524/)
 
-**Languages:** English · [العربية](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.ar.md) · [Čeština](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.cs.md) · [Deutsch](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.de.md) · [Español](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.es.md) · [فارسی](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.fa.md) · [Français](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.id.md) · [Italiano](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.it.md) · [日本語](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.ja.md) · [한국어](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.ko.md) · [Nederlands](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.nl.md) · [Polski](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.pl.md) · [Português](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.pt.md) · [Русский](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.ru.md) · [Svenska](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.sv.md) · [ไทย](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.th.md) · [Türkçe](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.tr.md) · [Українська](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.vi.md) · [中文](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.ar.md) · [Čeština](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.cs.md) · [Deutsch](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.de.md) · [Español](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.es.md) · [فارسی](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.fa.md) · [Français](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.id.md) · [Italiano](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.it.md) · [日本語](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.ja.md) · [한국어](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.ko.md) · [Nederlands](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.nl.md) · [Polski](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.pl.md) · [Português](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.pt.md) · [Русский](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.ru.md) · [Svenska](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.sv.md) · [ไทย](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.th.md) · [Türkçe](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.tr.md) · [Українська](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.vi.md) · [中文](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/README.zh.md)
 
 A **standalone, fully configurable [Dropbear](https://matt.ucc.asn.au/dropbear/) SSH server**
 packaged as a KernelSU / APatch / Magisk module. It launches on its own and depends on no other module.
@@ -96,7 +96,7 @@ Linux-like shell and can:
 - drive a whole fleet of rooted devices from one place, each reachable by its own key.
 
 Because the project is built to be **AI-friendly**, with a documented configuration file, an explicit
-runtime [env contract](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/patches/README.md), predictable paths and plain-text status, an agent can
+runtime [env contract](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/patches/README.md), predictable paths and plain-text status, an agent can
 discover how to use it without guesswork.
 
 **Root by default, so treat it like root.** A default login lands as root, and you can also log in
@@ -141,10 +141,10 @@ set a password, the WebUI enforces a minimum strength and stores only a hash, ne
 ## Build
 
 The server binary is built by CI from **upstream [mkj/dropbear](https://github.com/mkj/dropbear)** with
-a small, auditable patch set (see [`patches/`](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/patches/)): a neutral/configurable identity string,
+a small, auditable patch set (see [`patches/`](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/patches/)): a neutral/configurable identity string,
 config-driven paths for `authorized_keys` and the password file, and the Android `openpty` fix for
 interactive PTYs. A scheduled workflow tracks upstream and rebuilds, so the module stays current. See
-[`.github/workflows/`](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/.github/workflows/) and [`CONTRIBUTING.md`](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/CONTRIBUTING.md).
+[`.github/workflows/`](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/.github/workflows/) and [`CONTRIBUTING.md`](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/CONTRIBUTING.md).
 
 ## Incremental updates (VDLU)
 
@@ -174,15 +174,15 @@ never stalling boot), a no-op when no feed is reachable.
 
 - **[Building](https://github.com/VD171/VD-dropbear/wiki/BUILDING)**: the build, and the Android crypt()/cross-compile story.
 
-- **[Contributing](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/CONTRIBUTING.md)** and **[Security](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/SECURITY.md)**.
+- **[Contributing](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/CONTRIBUTING.md)** and **[Security](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/SECURITY.md)**.
 
-- **[Changelog](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/CODE_OF_CONDUCT.md)**.
+- **[Changelog](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/CODE_OF_CONDUCT.md)**.
 
-Every wiki page is also translated into each language in the switcher above, the same sources live under [`docs/`](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/docs/).
+Every wiki page is also translated into each language in the switcher above, the same sources live under [`docs/`](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/docs/).
 
 ## See also
 
-- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint / Play Integrity spoofing, whole-device with per-app scope and a WebUI.
+- **[COPG-VD](https://github.com/VD171/COPG-VD)**: global device fingerprint and Play Integrity spoofing, whole-device with per-app scope and a WebUI.
 
 - **[VDBackup](https://github.com/VD171/VD-Backup)**: full app and data backup and restore as root, driven entirely from a WebUI.
 
@@ -192,11 +192,11 @@ Every wiki page is also translated into each language in the switcher above, the
 
 - **[VDInfos](https://github.com/VD171/VD-Infos)**: a device method debugger that reads each item through every method that can read it and compares them side by side.
 
-- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU/APatch/Magisk modules.
+- **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)**: a flashless, incremental self-update engine embedded into KernelSU, APatch and Magisk modules.
 
-- **[VD-Modules](https://github.com/VD171/VD-Modules)**: the home and catalog of VD171's Android ecosystem.
+- **[VDModules](https://github.com/VD171/VD-Modules)**: the home and catalog of VD171's Android ecosystem.
 
-- **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of @T3SL4).
+- **[@VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)**: a dataset of Pixel `build.prop` fingerprints (fork of [@T3SL4](https://github.com/0x11DFE)).
 
 - **[@VictorGabriel7Dev/mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)**: use Telegram as an object store from a tiny Go CLI.
 
@@ -224,10 +224,10 @@ Every wiki page is also translated into each language in the switcher above, the
 
 ## License
 
-VD Dropbear's own code is **Apache-2.0**, see [LICENSE](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/LICENSE). The module also bundles third-party
+VD Dropbear's own code is **Apache-2.0**, see [LICENSE](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/LICENSE). The module also bundles third-party
 binaries: [Dropbear](https://matt.ucc.asn.au/dropbear/) (MIT-style), OpenSSH's `sftp-server` and
 `scp` (BSD), and `rsync` (GPL-3.0), each under its own license, see
-[THIRD-PARTY-NOTICES.md](https://github.com/VD171/VD-dropbear/blob/d80105dc409274ef1a5508cdc56d4da7acf59b78/THIRD-PARTY-NOTICES.md), including how we comply with the GPL for rsync. Our
+[THIRD-PARTY-NOTICES.md](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/THIRD-PARTY-NOTICES.md), including how we comply with the GPL for rsync. Our
 Apache-2.0 code is unaffected (the GPL binary is merely aggregated, not linked).
 
 ## Trademarks

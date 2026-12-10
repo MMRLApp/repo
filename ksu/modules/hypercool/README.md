@@ -11,7 +11,7 @@
 
   Less heat while you game and charge, less drain while the screen is off.
 
-  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/e6f562934f31a8f8eb63f1fc603271c3373c7918/docs/hypercool-showcase.gif)
+  [HyperCool WebUI showcase](https://raw.githubusercontent.com/yudharn/HyperCool/7fcb2da21330c8160e1e26ae25d81bbd409fd5fc/docs/hypercool-showcase.gif)
 
 HyperCool is built for battery life, not peak performance. Everything is set in the WebUI, one switch per feature, and applied at the next boot. Turning a feature off, Revert or uninstalling puts the original values back. Features your phone does not support are skipped, and only a few small keepers run in the background, only for the features you turn on.
 
@@ -23,7 +23,7 @@ HyperCool is built for battery life, not peak performance. Everything is set in 
 
 - Open the WebUI (Magisk: through MMRL or KsuWebUI), pick a Quick preset or your own switches, Save and reboot.
 
-Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/e6f562934f31a8f8eb63f1fc603271c3373c7918/CHANGELOG.md).
+Updates show up in the root manager through `update.json`. Changes per version: [CHANGELOG.md](https://github.com/yudharn/HyperCool/blob/7fcb2da21330c8160e1e26ae25d81bbd409fd5fc/CHANGELOG.md).
 
 ## Features
 
@@ -33,7 +33,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Bypass Charging when hot, at a level or while gaming (Qualcomm and MediaTek), with more charging switches including Google Pixel and wireless charging
 
-- Cooler charging with a current limit, also on older Snapdragon thermal levels and phones without charger levels
+- Cooler charging with a current limit, also on older Snapdragon thermal levels and phones without charger levels, and only from a battery temperature you pick
 
 - Battery temperature warning that names the busiest app
 
@@ -49,7 +49,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 **Screen off**
 
-- Adaptive screen-off profile, deep CPU sleep, UFS power saving
+- Deep CPU sleep, UFS power saving
 
 - Keep Wi-Fi on; Location / Bluetooth, mobile data / NFC and 5G off after a few minutes (back at screen-on)
 
@@ -67,7 +67,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Block apps in the background (exact alarms too, if you want), disable apps, hibernate never-used apps
 
-- No mobile data in the background for chosen apps (Android's own Background data switch; open apps and Wi-Fi are not affected)
+- No mobile data in the background for chosen apps (Android's own Background data switch; open apps and Wi-Fi are not affected); the same button is offered in Top battery use and Recent activity
 
 **Standby drain**
 
@@ -95,7 +95,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Faster network connections (TCP / BBR, for speed rather than battery)
 
-- Flexible jobs wait for charging (Android 14+)
+- Flexible jobs prefer to run while charging and on a battery that is not low (Android 14+)
 
 - Auto app cache clean, fewer background jobs, compact background apps when RAM is low
 
@@ -105,7 +105,7 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 - Recent activity, keeper status, search
 
-- Battery check, battery history, idle drain, top battery use, wake sources, CPU use now, battery calibration
+- Battery check, battery history, idle drain, top battery use (with Block in background and No mobile data in background), reset battery usage counters, wake sources, CPU use now, battery calibration
 
 - WebUI in English, Indonesian, Simplified Chinese, Russian, French, Spanish, Polish, Turkish, Vietnamese and Arabic
 
@@ -178,11 +178,11 @@ Updates show up in the root manager through `update.json`. Changes per version: 
 
 ## Credits
 
-- Frosty by Drsexo
+- Frosty by Drsexo (GPL-3.0): GMS component list and log cleanup commands
 
 - Power Saver Pro by @ShastikXD & @TempMeow (some code by @kveld9)
 
-- Hyper Optimize by Tatsh
+- Hyper Optimize by Tatsh: kernel and Xiaomi quiet-down lists
 
 - Xtreme Battery Saver (DethByte64), Universal GMS Doze, sysconfig-patcher
 
@@ -210,6 +210,6 @@ misbehaves. Provided without any warranty (see the GPL).
 
 ## License
 
-GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/e6f562934f31a8f8eb63f1fc603271c3373c7918/LICENSE).
+GPL-3.0-or-later. Copyright (C) 2026 Yudharn. See [LICENSE](https://github.com/yudharn/HyperCool/blob/7fcb2da21330c8160e1e26ae25d81bbd409fd5fc/LICENSE).
 Modified versions must stay GPL-3.0, keep the source open and keep this copyright notice.
 Google Sans font: SIL Open Font License (`webroot/GoogleSans-OFL.txt`).
