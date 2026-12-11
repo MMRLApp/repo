@@ -4,10 +4,10 @@
 
 **A powerful platform for device & app spoofing, system-level control, and advanced ROM capabilities.**
 
-[![](/assets/8f3fe602259546f0.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/635d0663c1430feb.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
 [![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
-[![](/assets/53dc899bd8005622.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/f1ebd4882db8fb83.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/b0d19e65c59041d0edbcb011a8c958bd4a5ce070/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
@@ -348,7 +348,7 @@ Address
 
 ## 📈 Activity
 
-![](/assets/e79ca056abc0e9b3.svg)
+![](/assets/ab4ea52754f7d06f.svg)
 
 **If COPG leveled up your games or apps, drop a ⭐ — it really helps!**
 

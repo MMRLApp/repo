@@ -6,7 +6,7 @@
 **让米系设备享受公版PPS快充支持！**
 
 [![](/assets/ec4581b4f246c1fc.svg)](https://github.com/Seyud/FreePPS_release/releases/latest)
-[![](/assets/d390cfdb5c8b5f42.svg)](https://github.com/Seyud/FreePPS_release/releases)
+[![](/assets/3b2c2e90d74f25a1.svg)](https://github.com/Seyud/FreePPS_release/releases)
 [![](/assets/e55f3e32e54277f8.svg)](https://www.rust-lang.org/)
 [![](/assets/1ed565ec254e74af.svg)](https://qun.qq.com/universal-share/share?ac=1&authKey=yGST4VNx53EILHT9hGSsCp31dMjknUn2Sk7YQpor07eDDzT24a1DtLnOmLqqlwgU&busi_data=eyJncm91cENvZGUiOiIxMDQwNDQ4NDgxIiwidG9rZW4iOiJHWHkyQ2E2TVMyZWU0WnNRU01UN2c2YjhuS0Vhb3Q3VERFZ0VTekxFVlorR3c4eVBYM2hDTXNuTjBRSm83T0FlIiwidWluIjoiMTEwNTc4MzAzMyJ9&data=qlkmodlW6ZB2dDVXRmbCMk_0FAgwp5Dw-UBtThSD5KUx4erJDe0cNBnEJnYqaFnGRLQ_asSN9AQOuG5Z6TxX0A&svctype=4&tempid=h5_group_info)
 [![](/assets/63bfb348ef30ba3f.svg)](https://t.me/HyperChargePPS)

@@ -5,7 +5,7 @@
   ![](/assets/e93dfac6c85f978e.svg)
   [![](/assets/773ed082715ef429.svg)](https://auriya.pages.dev/)
   [![](/assets/f409c415a9a7600b.svg)](https://github.com/pavelc4/auriya/releases)
-  [![](/assets/48a1ad50315a6a69.svg)](https://github.com/pavelc4/auriya/releases)
+  [![](/assets/3b14475bfd4cab36.svg)](https://github.com/pavelc4/auriya/releases)
   [![](/assets/7533fac050a9b811.svg)](https://ko-fi.com/P6I12C1POZ)
   [![](/assets/80156d6817645147.svg)](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/LICENSE)
 

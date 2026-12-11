@@ -1,7 +1,7 @@
 # YukiZygisk
 
 ![](/assets/d94a3e2e2ff6a17f.svg)
-**English** | [简体中文](https://github.com/Rouyashiki/YukiZygisk/blob/2a767ad8f6de824895596619a16ff55eb2b0e58f/README.zh-CN.md)
+**English** | [简体中文](https://github.com/Rouyashiki/YukiZygisk/blob/435e59fb44bdb0c6094c36dd62fd780a686b6ccd/README.zh-CN.md)
 
 YukiZygisk is a standalone, kernel-based Zygisk implementation for rooted Android devices. It runs Zygisk and ZN native modules, with a built-in WebUI for checking status and changing settings.
 
@@ -53,4 +53,4 @@ If something goes wrong, [open an issue](https://github.com/Rouyashiki/YukiZygis
 
 ## License
 
-Original work is licensed under [Apache-2.0](https://github.com/Rouyashiki/YukiZygisk/blob/2a767ad8f6de824895596619a16ff55eb2b0e58f/LICENSE); [GPL-2.0](https://github.com/Rouyashiki/YukiZygisk/blob/2a767ad8f6de824895596619a16ff55eb2b0e58f/LICENSE-GPL-2.0) applies when used with the Linux kernel. Third-party components retain their original licenses. See [NOTICE](https://github.com/Rouyashiki/YukiZygisk/blob/2a767ad8f6de824895596619a16ff55eb2b0e58f/NOTICE) for credits and details.
+Original work is licensed under [Apache-2.0](https://github.com/Rouyashiki/YukiZygisk/blob/435e59fb44bdb0c6094c36dd62fd780a686b6ccd/LICENSE); [GPL-2.0](https://github.com/Rouyashiki/YukiZygisk/blob/435e59fb44bdb0c6094c36dd62fd780a686b6ccd/LICENSE-GPL-2.0) applies when used with the Linux kernel. Third-party components retain their original licenses. See [NOTICE](https://github.com/Rouyashiki/YukiZygisk/blob/435e59fb44bdb0c6094c36dd62fd780a686b6ccd/NOTICE) for credits and details.
