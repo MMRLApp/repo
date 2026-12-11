@@ -1,14 +1,17 @@
 ![](/assets/ea2dc01924a53089.png)
 
   ![](/assets/c1630170d2f9a231.svg)
+  ![](/assets/0902fac2f8936c67.svg)
+  ![](/assets/e93dfac6c85f978e.svg)
   [![](/assets/773ed082715ef429.svg)](https://auriya.pages.dev/)
-  [![](/assets/a4a11f88c416f86e.svg)](https://github.com/pavelc4/auriya/releases)
-  [![](/assets/95c146ad8dc62b34.svg)](https://crowdin.com/project/auriya)
-  [![](/assets/80156d6817645147.svg)](https://github.com/pavelc4/auriya/blob/eefcf2b58725c20fc47f09af99463c172c269483/LICENSE)
+  [![](/assets/f409c415a9a7600b.svg)](https://github.com/pavelc4/auriya/releases)
+  [![](/assets/48a1ad50315a6a69.svg)](https://github.com/pavelc4/auriya/releases)
+  [![](/assets/7533fac050a9b811.svg)](https://ko-fi.com/P6I12C1POZ)
+  [![](/assets/80156d6817645147.svg)](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/LICENSE)
 
 ## About Auriya
 
-Auriya is an Android performance optimization daemon written in Rust, with a Jetpack Compose manager app and native Binder IPC.
+Yet another Android performance module. Looks familiar at first glance, though it handles things a bit differently once a game is running.
 
 Documentation is available at [auriya.pages.dev](https://auriya.pages.dev/).
 
@@ -18,53 +21,33 @@ This module is an experimental project for rooted devices. Features and tuning b
 
 ## Features
 
-- Native Rust daemon for system tuning and profile management
-
-- Dynamic frame-aware scheduling based on real-time frametimes
+- System daemon for runtime tuning and profile management
 
 - Per-game profiles for target FPS, refresh rates, and automated Do Not Disturb
 
 - Telemetry and session recording for FPS, temperature, and battery metrics
 
-- Compose app with an optional floating HUD overlay
+- Compose manager app with an optional floating HUD overlay
 
 - `auriyactl` CLI for terminal monitoring and profile switching
 
+Keep an eye on the next few updates; something interesting is on the way.
+
 ## Screenshots
 
-Home
-Games
-Tuning
-
-![](/assets/ab756f7919bd4386.png)
-![](/assets/3a2c52f2b09e3f9a.png)
-![](/assets/c9cd4367c21a631f.png)
-
-Telemetry
-Benchmark
-Floating HUD
-
-![](/assets/ad6391eb731e988c.png)
-![](/assets/8fde1579c170a73c.png)
-![](/assets/c8b4f8b0285dc00d.png)
-
-Domain Config
-Customization
-Settings
-
-![](/assets/3a88aad0e746864b.png)
-![](/assets/79ede5281dc7dba7.png)
-![](/assets/e446744f464106f2.png)
+Screen captures and short notes for each app screen are in [App Screenshots](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/doc/screenshots.md).
 
 ## Documentation
 
-- [auriyactl CLI Reference](https://github.com/pavelc4/auriya/blob/eefcf2b58725c20fc47f09af99463c172c269483/doc/auriyactl.md)
+- [App Screenshots](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/doc/screenshots.md)
+
+- [auriyactl CLI Reference](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/doc/auriyactl.md)
 
 - [Installation Guide](https://auriya.pages.dev/getting-started/installation/)
 
 - [Configuration and Profiles](https://auriya.pages.dev/getting-started/configuration/)
 
-- [Telemetry Protocol and FPS Benchmark API](https://auriya.pages.dev/reference/stats-api/)
+- [Telemetry API](https://auriya.pages.dev/reference/stats-api/)
 
 - [Architecture Overview](https://auriya.pages.dev/architecture/overview/)
 
@@ -74,14 +57,10 @@ Settings
 
 - [Issue Tracker](https://github.com/pavelc4/auriya/issues)
 
-## Translation
-
-Auriya translations are managed on [Crowdin](https://crowdin.com/project/auriya). Contributions for existing and new languages are welcome.
-
 ## Support
 
-If you find Auriya useful, consider starring the repository on GitHub.
+Star the repository on GitHub or buy a coffee on [Ko-fi](https://ko-fi.com/P6I12C1POZ).
 
 ## License
 
-Auriya is open-source software licensed under [GPLv3](https://github.com/pavelc4/auriya/blob/eefcf2b58725c20fc47f09af99463c172c269483/LICENSE).
+Auriya is open-source software licensed under [GPLv3](https://github.com/pavelc4/auriya/blob/2d502f2f73dc91eb7264f5d21a52689ff6bf06d5/LICENSE).

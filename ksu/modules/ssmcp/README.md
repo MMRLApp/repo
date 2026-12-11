@@ -1,12 +1,30 @@
 # SSMCP for KernelSU and Magisk
 
-Install `ssmcp-magisk-arm64.zip` on an arm64 Android 8+ device. The module keeps the first-run guide at `/data/adb/ssmcp/FIRST-RUN.txt`.
+Choose one ZIP for your arm64 phone. Both use the module ID `ssmcp` and keep the first-run guide at `/data/adb/ssmcp/FIRST-RUN.txt`.
+
+ZIP
+Android
+What happens when you flash it
+
+`ssmcp-magisk-arm64.zip` (default)
+8+
+Installs the core only. No APK is included.
+
+`ssmcp-magisk-arm64-with-app.zip`
+9+
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+
+The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
+
+Each variant has its own module update feed. Flash the other ZIP to switch. Switching to the core or removing the module leaves the app and its data on the phone. Remove the app separately in Android Settings. The app runs without root and can update itself independently.
 
 ## Configure the publisher
 
 - Open **Action → Edit configuration**. Uncomment `[background]` and set `target` to your connection name and receiver in `name@host` form, or use a `targets` list for several receivers. Save the configuration.
 
-- Select **Start service**. For each new server, the menu shows its exact host, port, and TLS public-key fingerprint. Verify that fingerprint with the server operator, then select **Trust and continue** and confirm the displayed identity. If discovery names a separate relay, review its identity separately. Complete GitHub authorization when prompted. Already authorized receivers can connect while another receiver awaits authorization. Check the connection status and recent logs. The publisher also starts at boot unless paused from the menu.
+- Select **Start service**. For each new server, the menu shows its exact host, port, and TLS public-key fingerprint. Verify that fingerprint with the server operator, then select **Trust and continue** and confirm the displayed identity. If discovery names a separate relay, review its identity separately. For each relay marked **Sign in**, check the device code and tap the sign-in link on the same row. The relay opens in a separate tab. Confirm the matching code and device, then return to Action. If the page asks you to enter a code, use **Copy code** in that row. A relay that only supports browser sign-in shows a link without a code.
+
+- Check the online count. Signed-in receivers can connect while another relay awaits approval. The publisher also starts at boot unless paused from the menu.
 
 The bundled config mounts Android's `/system/bin/sh` at `/bin/sh` with mode `0755`. From the account's root shell, run `exec /_hosts/my-phone/bin/sh {"args":["-c","id"]}`, replacing `my-phone` with the device name. This program runs with the module user's root privileges.
 
@@ -20,11 +38,15 @@ The module derives the initial device name from Android's model properties, conv
 publisher_name = "my-phone"
 
 [background]
-targets = ["[[email&#160;protected]](/cdn-cgi/l/email-protection)", "[[email&#160;protected]](/cdn-cgi/l/email-protection)"]
+targets = ["[[email&#160;protected]](/cdn-cgi/l/email-protection)", "[[email&#160;protected]](/cdn-cgi/l/email-protection)", "[[email&#160;protected]](/cdn-cgi/l/email-protection)"]
 
 ```
 
 Use either `target` or `targets`, then restart after changing the target list. Each receiver has separate trust, authorization, mounts and retries. The Action menu remains available when the configuration needs repair. The module status shows each receiver and a partial-connection state when only some are online.
+
+Use independent relay hosts so another route remains available if one host fails. Open an online relay to continue working. Existing requests stay on the original route.
+
+**Retry** starts a new sign-in attempt for one failed relay. **New code** replaces the pending login for just that relay. Reopening Action shows the current tunnel status. Tap **Check sign-in** to resume setup for any remaining relays. Saving changes cancels pending logins and server confirmations. Stop and start the service to apply a changed relay list.
 
 ### Configuration fragments
 
@@ -48,7 +70,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/521affa91edc8972e38fc4081dff50505f989935/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -68,7 +90,7 @@ Replace both placeholders with the existing record you verified. The same enviro
 
 ## Action menu
 
-The menu recovers automatically after a temporary connection failure and preserves unsaved configuration text. **Check service status** stays available during startup and recovery. If its private authorization has expired, reopen Action. Starting an unconfigured module shows the configuration step before launching a service.
+The menu recovers automatically after a temporary connection failure and preserves unsaved configuration text. **Refresh** stays available during startup and recovery. If its private authorization has expired, reopen Action. Starting an unconfigured module shows the configuration step before launching a service.
 
 Action opens a local browser menu with the GitHub guide, service controls, and **重新初始化** (Reinitialize). Run `action.sh` in an interactive root terminal for the same choices without a browser. The module description shows the connected receiver when its tunnel is online, the connecting state while it retries, and a red ❌ when stopped.
 
@@ -84,7 +106,7 @@ The background publisher retries both initial connection failures and interrupti
 
 Receivers with HTTP connection reuse keep completed requests on existing WSS channels, reducing repeated TLS handshakes. Each device has a bounded connection pool; a disconnected TCP connection still needs to be replaced. A complete request can finish its sending direction while continuing to receive the response. A fully interrupted request fails and is not replayed automatically, because the remote action may already have run. Check the result before manually repeating an action with side effects.
 
-Install the new `ssmcp-magisk-arm64.zip` over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
+Install the new ZIP for your chosen variant over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
 
 Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this ZIP once to enable future update checks in the module manager. The feed points to the exact release ZIP and changelog for each version.
 
@@ -92,8 +114,23 @@ Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this Z
 
 Use [Kam](https://github.com/MemDeco-WG/Kam), set `ANDROID_NDK_HOME` to the installed NDK, and install Rust's `aarch64-linux-android` target. Run `kam build packaging/magisk` from the SSMCP repository. The hook uses the NDK's Android API 26 compiler and produces `packaging/magisk/dist/ssmcp-magisk-arm64.zip`; `CARGO_TARGET_DIR` can point to an existing shared Cargo cache. The module version and version code must match `Cargo.toml`.
 
+To also build the companion ZIP, sign the Android app with the same key used for your previous APK. Run these commands from the repository root after the Kam build with Android SDK 36 configured.
+
+```
+apps/ssmcp-android/build.sh
+python3 scripts/release-artifacts.py bundle-android \
+  --core packaging/magisk/dist/ssmcp-magisk-arm64.zip \
+  --apk apps/ssmcp-android/build/ssmcp-android.apk \
+  --out packaging/magisk/dist
+
+```
+
+For a full release, pass `--apk apps/ssmcp-android/build/ssmcp-android.apk` to `scripts/release-artifacts.py assemble` before finalizing. Include the companion assets on every subsequent stable release so both update channels remain available. The original ZIP remains the default and its feed is unchanged. Assembly verifies the APK signature, package and version, then includes the standalone APK, companion ZIP, `ssmcp-android-update.json` and `ssmcp-magisk-with-app-update.json` in the release checksums. Increase the app version code whenever its APK changes.
+
 On a Linux development host, `make test-magisk` checks installation and upgrade preservation, the shipped menu handlers, authenticated approval routes, and real TLS connections to controlled discovery and relay endpoints. It requires Python 3.11+, Node.js, OpenSSL, and Cargo. These host checks do not replace installing the Android archive and testing Action, authorization, boot, and reconnect behavior on a rooted device.
 
 ## 设备码登录
 
-新版 Meter 支持设备码授权。Action 菜单会尝试打开确认页，终端也可使用 --device-code，在已登录的其他设备确认短码。已有授权保留，后台服务继续复用凭据。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/521affa91edc8972e38fc4081dff50505f989935/docs/device-login.md)。
+在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
+
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/docs/device-login.md)。

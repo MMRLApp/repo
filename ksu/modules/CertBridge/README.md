@@ -1,15 +1,17 @@
+![](/assets/affb120055ad4ba7.svg)
+
 # 证书桥（CertBridge）
 
 面向 Magisk / KernelSU / APatch 的 **系统 CA 注入**
 
 把 Reqable、ProxyPin、自定义 PEM 合并进 Android 系统信任库——不改写系统分区。
 
-[English](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/README.md) · [文档](https://eikeitsu.github.io/CertBridge/) · [Releases](https://github.com/Eikeitsu/CertBridge/releases)
+[English](https://github.com/Eikeitsu/CertBridge/blob/9f125d97e0aea15682044cd226cd6a565a1a3c71/README.md) · [文档](https://eikeitsu.github.io/CertBridge/) · [Releases](https://github.com/Eikeitsu/CertBridge/releases)
 
 [![](/assets/716044658722c7ff.svg)](https://github.com/Eikeitsu/CertBridge/releases)
-[![](/assets/0ca5e747c9ce20c8.svg)](https://eikeitsu.github.io/CertBridge/guide/install)
+[![](/assets/2bfd28c8395e8154.svg)](https://eikeitsu.github.io/CertBridge/guide/install)
 [![](/assets/c820843dfc367c03.svg)](https://eikeitsu.github.io/CertBridge/)
-[![](/assets/aaa729390ea15b3d.svg)](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/LICENSE)
+[![](/assets/aaa729390ea15b3d.svg)](https://github.com/Eikeitsu/CertBridge/blob/9f125d97e0aea15682044cd226cd6a565a1a3c71/LICENSE)
 
 ![](/assets/8dda85f69f729463.svg)
 
@@ -28,7 +30,7 @@ WebUI
 用户区 / 存储卡证书临时注入，重启后消失
 
 挂载隐藏协助
-`ksud` 内核 umount / SuSFS / NoHello（默认会装、开关默认关）
+`ksud` / SuSFS / NoHello / FolkPatch umount（默认会装、开关默认关）
 
 Zygisk 过滤
 在目标进程内过滤本模块挂载行（默认不安）
@@ -60,7 +62,7 @@ CLI
 
 在线更新（`updateJson`）始终跟踪 **arm64 完整版**。
 
-📖 [安装](https://eikeitsu.github.io/CertBridge/guide/install) · [功能](https://eikeitsu.github.io/CertBridge/guide/features) · [FAQ](https://eikeitsu.github.io/CertBridge/guide/faq)
+📖 [快速上手](https://eikeitsu.github.io/CertBridge/guide/quickstart) · [安装](https://eikeitsu.github.io/CertBridge/guide/install) · [FAQ](https://eikeitsu.github.io/CertBridge/guide/faq)
 
 ## 挂载模式
 
@@ -73,7 +75,7 @@ CLI
 **轻量 Magic**
 仅叠 addon 到 `system/`；Magisk 一般可用，KernelSU 需确认叠层
 
-Android 14+：默认优先 bind 主 APEX、跳过 system（`experimental_14_system=skip`）。详见 [配置说明](https://eikeitsu.github.io/CertBridge/guide/config)。
+Android 14+：默认优先 bind 主 APEX、跳过 system（`experimental_14_system=skip`）。详见 [配置项参考](https://eikeitsu.github.io/CertBridge/reference/config)。
 
 ## 技术栈
 
@@ -90,7 +92,7 @@ POSIX shell · Magisk 模块脚本
 Zygisk C++（NDK）· 可选 `cbx509`（Java → dex）
 
 文档
-VitePress
+Fumadocs（Next.js 16 · Tailwind CSS v4）
 
 工具链
 Node.js · ESLint · ShellCheck · Prettier · GitHub Actions
@@ -102,7 +104,7 @@ Node.js · ESLint · ShellCheck · Prettier · GitHub Actions
 ```
 module/       Magisk 模块
 webui/        React WebUI
-docs/         VitePress（中文根路径 + /en）
+docs/         Fumadocs（中文根路径 + /en）
 locales/      共享文案 JSON
 scripts/      构建 / 发版 / i18n
 tools/        cbx509 等
@@ -112,7 +114,7 @@ legacy/       旧版 WebUI 归档
 
 ```
 
-构建与发版：[docs-dev/BUILD.md](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/docs-dev/BUILD.md) · [docs-dev/RELEASE.md](https://github.com/Eikeitsu/CertBridge/blob/358929bdba0011e0d5eaf0dd62c16aad44a5eb37/docs-dev/RELEASE.md)
+构建与发版：[docs-dev/BUILD.md](https://github.com/Eikeitsu/CertBridge/blob/9f125d97e0aea15682044cd226cd6a565a1a3c71/docs-dev/BUILD.md) · [docs-dev/RELEASE.md](https://github.com/Eikeitsu/CertBridge/blob/9f125d97e0aea15682044cd226cd6a565a1a3c71/docs-dev/RELEASE.md)
 
 ## 链接
 

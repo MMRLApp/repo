@@ -2,9 +2,9 @@
 
 [![](/assets/ee9032de84d3f639.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
 [![](/assets/23b42df0c461b9aa.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/README.zh-CN.md)
 
 Big Brother records when apps on a rooted Android device read your files,
 collect device identifiers, use sensors or permissions, or query system
@@ -99,7 +99,7 @@ providers record content provider access.
 installed app visibility, privileged permissions, and persisted grants from
 the system file picker.
 
-To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CONTRIBUTING.md#building).
+To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/CONTRIBUTING.md#building).
 
 ### Installing as a root module
 
@@ -280,8 +280,9 @@ virtual `ANDROID_ID` (kept across isolation cycles so the app still looks
 like the same device to its server), zeroes out Google Play services
 advertising ID, Android AdServices ID, and vendor OAIDs, and hides
 non-system installed apps. Preinstalled apps are also denied the privileged
-permissions that would read phone identifiers, every app's network usage
-or every account, or record the screen, other apps' sound or calls, past
+permissions that would read phone identifiers, the device's MAC addresses,
+every app's network usage or every account, dump the system services, read
+the system logs, or record the screen, other apps' sound or calls, past
 Jail.
 
 - **Auto-isolate newly installed apps**: Turn on **Isolate newly installed
@@ -302,7 +303,7 @@ the system and reports **not in effect** or **unknown** if a part is missing
 or could not be verified. Each item on an app's Jail page also shows whether
 the app requested that data within the last hour.
 
-See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/sandbox.md) for the full item list, mount and
+See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/docs/sandbox.md) for the full item list, mount and
 app-ops mechanics, and recovery details.
 
 ## Security and privacy
@@ -313,11 +314,12 @@ recording and Jail enforcement run locally.
 
 Records stay in `/data/adb/big_brother` (readable only by root) for up to 30
 days or until recording is removed. Diagnostic logs exported from **Settings ›
-Export logs** contain operational app and daemon logs plus device and version
+Export logs** contain operational app and daemon logs, the state of the
+module's files and why the device last restarted, plus device and version
 metadata, never recorded paths, package names, or search text; they leave the
 device only if you share them.
 
-Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/SECURITY.md) for what Big Brother changes on the device, its
+Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/SECURITY.md) for what Big Brother changes on the device, its
 boot and recovery safeguards, known boundaries, and vulnerability reporting.
 
 ## Limitations
@@ -566,8 +568,8 @@ permission state, an eBPF netfilter chain and DNS relay for network rules, and
 an optional LSPosed hook in content providers and System Framework. The Android
 app reads the daemon's JSON output as root.
 
-See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/how-it-works.md) for the recording pipeline and
-[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/sandbox.md) for Jail internals.
+See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/docs/how-it-works.md) for the recording pipeline and
+[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/docs/sandbox.md) for Jail internals.
 
 ## Languages
 
@@ -576,13 +578,13 @@ French, German, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian,
 Spanish, Turkish, and Vietnamese. It follows the system language, and on
 Android 13 or later you can choose a separate language under Android's "App
 languages" settings. Translation improvements from native speakers are welcome;
-see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/docs/translations.md) for terminology and checks.
+see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/docs/translations.md) for terminology and checks.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Read
-[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CONTRIBUTING.md) for building, testing, and project
-conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/CODE_OF_CONDUCT.md).
+[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/CONTRIBUTING.md) for building, testing, and project
+conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -590,12 +592,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/LICENSE).
 
 The eBPF programs (`bb-ebpf/`) and the types they share with the daemon
 (`bb-common/`) are loaded into the kernel and are licensed under the GNU
 General Public License version 2 or, at your option, any later version. See
-[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/d129b1c947a8fe483c65814ad2f85e3ffcb76dad/LICENSE-GPL-2.0).
+[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/b971b98477400cbc93ecec69ab2b78c566e94587/LICENSE-GPL-2.0).
 
 The app's module structure follows
 [Now in Android](https://github.com/android/nowinandroid), as used by
