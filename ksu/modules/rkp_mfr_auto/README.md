@@ -1,10 +1,21 @@
+![](/assets/e08d3536c4a9a080.png)
+
 # RKP Manufacturer Auto-Match
 
-[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/README.zh-CN.md)
+  [![](/assets/f1ec6a2799e12494.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
+  [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/LICENSE)
+  ![](/assets/7fa420c24aa87d73.svg)
+
+[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/README.zh-CN.md)
 
 Simple KSU / APatch / Magisk module to auto-match manufacturer props with your active RKP keybox.
 
 Instead of hardcoding `nubia` (or whatever OEM the public RKP kb is from), this reads `map[3]` straight from the keybox that your keystore module actually uses at boot, and applies it via `resetprop`, with Zygisk handling Pixel Camera / whitelisted app restore. It keeps working when you switch to a different public RKP keybox later.
+
+  
+    ![](/assets/55db73bf273287b0.png)
+    ![](/assets/58955fa8e9f755c2.png)
+  
 
 ## Quick start
 
@@ -21,25 +32,25 @@ Found a problem? In the WebUI open **Settings > Report Issue**. If a keystore en
 Page
 What is in it
 
-[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/keystore.md)
+[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/keystore.md)
 Supported modules, keybox locations, how the active keybox is chosen
 
-[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/how-it-works.md)
+[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/how-it-works.md)
 Props, Zygisk per-app restore, whitelist / blacklist mode, detector apps, Oh My Keymint attestation IDs
 
-[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/install.md)
+[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/install.md)
 Install, hot-install, update, uninstall, dry-run
 
-[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/webui.md)
+[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/webui.md)
 Home, Apps and Settings tabs
 
-[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/notes.md)
+[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/notes.md)
 Pixel Camera, strict banking / UPI apps
 
-[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/troubleshooting.md)
+[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/troubleshooting.md)
 Every error code in the WebUI, what it means and what to do
 
-[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/roadmap.md)
+[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/roadmap.md)
 What is planned and why
 
 ## Recommended pair
@@ -64,7 +75,7 @@ Each module works on its own. Installed together, they also:
 
 ## Roadmap
 
-Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/docs/roadmap.md).
+Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/docs/roadmap.md).
 
 -  Auto-read `map[3]` manufacturer from the keybox
 
@@ -96,7 +107,7 @@ Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Aut
 
 ## Credits
 
-- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/df4abef710b1e813627123e4f240eddccf395939/archive/fix-rkp.sh)). This module grew from it.
+- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/archive/fix-rkp.sh)). This module grew from it.
 
 - [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint): the original Oh My Keymint, the preferred keystore module.
 

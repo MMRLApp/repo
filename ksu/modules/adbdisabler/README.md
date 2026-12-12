@@ -1,6 +1,6 @@
 ## ADB Disabler
 
-[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/d6937f4ca89b0683ceec890b5aad9da84c307cd6/README_zh.md)
+[简体中文](https://github.com/Shuos118/ADB-Disabler/blob/3520906059d4d06308b4763ae61440853e5efa33/README_zh.md)
 
 - Compatible with Magisk / KernelSU / APatch
 
@@ -8,7 +8,7 @@
 
 ## Install
 
-Download `ADB-Disabler-1.1.2.zip`, flash it in your manager, and reboot.
+Download `ADB-Disabler-1.1.4.zip`, flash it in your manager, and reboot.
 
 Manager
 Version
@@ -42,6 +42,8 @@ and follows the Miuix / HyperOS design language.
 A built-in language panel follows the system language by default and also lets
 you pick one manually: 简体中文, 繁體中文, English, 日本語, 한국어, Русский,
 Español, Deutsch, Français, Português.
+The manager's action button (`action.sh`) re-applies every protection
+immediately, without rebooting.
 
 ## Build
 

@@ -2,13 +2,13 @@
 
 **A from-scratch, standalone implementation of the Zygisk Next API.**
 
-[![](/assets/ee245273888b189d.svg)](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
-[![](/assets/c66edfa3cc670363.svg)](https://github.com/Rouyashiki/ZNNext/releases/latest)
-[![](/assets/4b870031765772e3.svg)](https://github.com/Rouyashiki/ZNNext/releases/)
-[![](/assets/6935a7f3db58a90a.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE)
-[![](/assets/24e9c4288888d264.svg)](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL)
+[![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
+[![](/assets/73559717c7b6da7c.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
+[![](/assets/9925a1d2db047063.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
+[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/LICENSE)
+[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/LICENSE-DCLPL)
 
-[中文（简体）](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_zh-CN.md) [文言（華夏）](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_lzh.md) [Русский](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/README_ru.md)
+[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/README_ru.md)
 
 Important
 
@@ -49,11 +49,27 @@ python3 build.py zipRelease --abis riscv64
 
 Use `zipDebug` for a debug build. Outputs go to `module/build/outputs/release/`. Add `--split-debug-symbols` to generate a matching `.symbols.zip`.
 
+### Independent hook plugins
+
+Official plugin repositories: [ZNNPlugins](https://github.com/ZNNPlugins).
+
+The main module ZIP includes only `libzn_loader.so` in `lib/` and `lib64/`; hook engines are built separately and are not bundled. Put plugins in `/data/adb/zygisknextsu/plugins/<ABI>/`, named `libinline_<id>.so` or `libplt_<id>.so`. Without plugins, the corresponding hook functions are disabled.
+
+When `/data/adb/zygisknextsu/plugins/` contains no `.so` plugins, the installation script downloads Dobby and YukiPLT from their GitHub Latest Releases (`releases/latest/download/`), using rv64hook instead of Dobby on riscv64. It installs libraries for the installed loader ABIs and leaves existing plugins untouched. Unsupported ABIs, missing `curl`, download failures or validation failures produce a notice without stopping the main-module installation; plugins can still be installed manually.
+
+Each `plugins/plugin_<id>/` directory is an independent repository with its own pinned upstream submodules and CMake build. The main module does not build these repositories. Set the repository URL and optional `UpdateUrl` in each plugin configuration; its version code is its repository's Git commit count.
+
+The WebUI Plugins card reads embedded ELF metadata, including a free-form License field. Plugins also export `znn_plugin_query` for runtime metadata access; both forms are generated from the same CMake configuration. Update checks are disabled by default and use JSON with `version`, `versionCode`, `libUrl[ABI][kind]` (`inline` or `plt`), and optional `changelog`. Successful checks are cached for six hours and failures for fifteen minutes. Updates compare `versionCode`, independently of the hosting provider or release name, and offer only libraries matching the installed plugin's ABI and hook kind.
+
+Plugin releases publish individual `libinline_<id>-<ABI>.so` and/or `libplt_<id>-<ABI>.so` files. If you need to install plugins manually, download the libraries for each Android ABI you need, remove the `-<ABI>` suffix from their filenames, and copy them as root into `/data/adb/zygisknextsu/plugins/<ABI>/`, creating the directory if needed. For example, place `libinline_dobby-arm64-v8a.so` at `/data/adb/zygisknextsu/plugins/arm64-v8a/libinline_dobby.so`. If you need both `arm64-v8a` and `armeabi-v7a`, install their libraries in separate ABI directories. Use `0755` for directories and `0644` for library files.
+
+For a validated installation, run `bin/znnd --ctl plugin-install <library.so> <repository URL> <ABI> <library filename> <versionCode>` from the installed module directory. The installer checks the embedded ABI, library filename, repository and exact version code before installing the file atomically. No installation scripts are executed. Updated engines apply to newly injected processes; already loaded engines are not replaced while running.
+
 ### Install
 
 - Install Magisk 26402+ or KernelSU 11425+ or APatch 10700+
 
-- [Download](#user-content-download) and install ZNNext in your root solution manager
+- [Download](#user-content-download) the ZNNext module ZIP and install it in your root solution manager
 
 - Reboot
 
@@ -65,10 +81,10 @@ Channel
 Source
 
 Stable
-[GitHub Releases](https://github.com/Rouyashiki/ZNNext/releases)
+[GitHub Releases](https://github.com/VeryBaaad/ZNNext/releases)
 
 CI
-[GitHub Actions](https://github.com/Rouyashiki/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster)
+[GitHub Actions](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster)
 
 NOTE: The debug version is provided only in GitHub Actions.
 
@@ -78,11 +94,11 @@ NOTE: The debug version is provided only in GitHub Actions.
 
 **Please ensure that you are a NATIVE SPEAKER** of the language in question for translation.
 
-- GitHub issues: [Issues](https://github.com/Rouyashiki/ZNNext/issues/)
+- GitHub issues: [Issues](https://github.com/VeryBaaad/ZNNext/issues/)
 
-- Pull Requests: [Pull Requests](https://github.com/Rouyashiki/ZNNext/pulls/)
+- Pull Requests: [Pull Requests](https://github.com/VeryBaaad/ZNNext/pulls/)
 
-- GitHub discussions: [Discussions](https://github.com/Rouyashiki/ZNNext/discussions)
+- GitHub discussions: [Discussions](https://github.com/VeryBaaad/ZNNext/discussions)
 
 ### Version Naming
 
@@ -108,56 +124,6 @@ This project is made possible by the following open-source contributions:
 
 - [libcxx](https://github.com/LSPosed/prefab-libcxx): libc++ statically linker
 
-used for inline hooking
-
-- [Dobby](https://github.com/LSPosed/Dobby): a lightweight, multi-platform, multi-architecture hook framework
-
-- [rv64hook](https://github.com/eirv/riscv64-inline-hook): Lightweight inline hook library for RISC-V 64 / 适用于 RISC-V 64 的轻量级 Inline Hook 库
-
-- [ShadowHook](https://github.com/bytedance/android-inline-hook): 通用的Android inline hook库，支持thumb，arm32，arm64
-
-- [And64InlineHook](https://github.com/Rprop/And64InlineHook): Lightweight ARMv8-A(ARM64, AArch64, Little-Endian) Inline Hook Library for Android C/C++
-
-- [frida-gum](https://github.com/frida/frida-gum): Cross-platform instrumentation and introspection library written in C
-
-- [HookZz](https://github.com/jmpews/HookZz/tree/2b48240203c95eb4164eded8f2b31f4bc846528a): a hook framework for arm/arm64/ios/android
-
-- [UrHook](https://github.com/SMlc666/urhook): 一个安卓/Linux Arm64的多功能hook库
-
-- [Whale](https://github.com/asLody/whale): Hook Framework for Android/IOS/Linux/MacOS
-
-- [BaaadHook](https://github.com/VeryBaaad/BaaadHook): inline/plt hook
-
-- [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk): A new kernel-level Zygisk implementation designed to explore better, cleaner, and more flexible ways of injecting.
-
-- [SandHook](https://github.com/asLody/SandHook): Android ART Hook/Native Inline Hook/Single Instruction Hook - support 4.4 - 11.0 32/64 bit - Xposed API Compat
-
-- [srx_inline_hook](https://github.com/Kindness-Kismet/srx_inline_hook): Rust inline hook
-
-used for plt hooking
-
-- [LSPlt](https://github.com/LSPosed/LSPlt): Simple PLT hook for Android
-
-- [ByteHook](https://github.com/bytedance/bhook): 通用的Android PLT hook库，支持armeabi-v7a，arm64-v8a，x86，x86_64
-
-- [xHook](https://github.com/iqiyi/xHook): A PLT hook library for Android native ELF
-
-- [PLTI](https://github.com/PerformanC/PLTI): PerformanC's modern PLT hooking library
-
-- [PLTHook](https://github.com/metacall/plthook): Hook function calls by replacing PLT (Procedure Linkage Table) entries.
-
-- [UrHook](https://github.com/SMlc666/urhook): 一个安卓/Linux Arm64的多功能hook库
-
-- [BaaadHook](https://github.com/VeryBaaad/BaaadHook): inline/plt hook
-
-- [YukiPLT](https://github.com/Rouyashiki/YukiPLT): A standalone Android PLT/GOT hooking library
-
-- [Profilo](https://github.com/facebookarchive/profilo): A library for performance traces from production.
-
-- [srx_hook](https://github.com/Kindness-Kismet/srx_hook): Rust PLT Hook 库
-
-decompressors
-
 - [LZMA SDK](https://www.7-zip.org/sdk.html): 7-Zip
 
 - [xz-embedded](https://github.com/tukaani-project/xz-embedded): XZ Embedded
@@ -168,8 +134,8 @@ decompressors
 
 ZNNext is licensed under the:
 
-- [**GNU General Public License v3 (GPL-3)**](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE).
+- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/LICENSE).
 
-- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/Rouyashiki/ZNNext/blob/aee2166ea165f8243ddf54048028baee688f9f1c/LICENSE-DCLPL).
+- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/aafe2a2f8b8a6e38269037e08587927e788e34e5/LICENSE-DCLPL).
 
 Third-party license texts are bundled verbatim under `licenses/` in the module zip.

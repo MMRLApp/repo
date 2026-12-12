@@ -2,10 +2,10 @@
 
 # VD Dropbear
 
-  [![](/assets/36843ffc1fd96d88.svg)](https://github.com/VD171/VD-dropbear/releases/latest)
+  [![](/assets/f8071fc4b30657ae.svg)](https://github.com/VD171/VD-dropbear/releases/latest)
   [![](/assets/2117d80ef9c1b439.svg)](https://github.com/VD171/VD-dropbear/blob/55fa7e3ed4ce33be900916563d034ccecbbfe3dd/LICENSE)
-  [![](/assets/dadcd903f410b71e.svg)](https://github.com/VD171/VD-dropbear/releases)
-  [![](/assets/fd5b7c469b11576b.svg)](https://github.com/VD171/VD-dropbear/stargazers)
+  [![](/assets/9b7595f7c7cfa128.svg)](https://github.com/VD171/VD-dropbear/releases)
+  [![](/assets/7653a3b2e962cbfc.svg)](https://github.com/VD171/VD-dropbear/stargazers)
 
   [Releases](https://github.com/VD171/VD-dropbear/releases) ·
   [Wiki](https://github.com/VD171/VD-dropbear/wiki) ·

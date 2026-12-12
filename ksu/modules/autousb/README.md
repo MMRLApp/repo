@@ -1,15 +1,15 @@
 ## Auto USB
 
-[简体中文](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/README_zh.md)
+[简体中文](https://github.com/Shuos118/Auto-USB/blob/bd58b018d13862dcd04411a94e703de4b1591052/README_zh.md)
 
 Works on Magisk / KernelSU / APatch
 Plug in a data cable and adb turns on automatically, unplug and it turns off
 
-License: GPL-3.0-or-later. See [`LICENSE`](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/LICENSE) for the full text.
+License: GPL-3.0-or-later. See [`LICENSE`](https://github.com/Shuos118/Auto-USB/blob/bd58b018d13862dcd04411a94e703de4b1591052/LICENSE) for the full text.
 
 ## Install
 
-Download from [Releases](https://github.com/Shuos118/Auto-USB/blob/bee78143e71c20777e3622c759c99f253e0f4f2b/releases), flash it in your manager, reboot
+Download from [Releases](https://github.com/Shuos118/Auto-USB/blob/bd58b018d13862dcd04411a94e703de4b1591052/releases), flash it in your manager, reboot
 
 Open the module in a WebUI and pick a mode: MTP / PTP / USB Ethernet / MIDI / Charge only
 
@@ -38,6 +38,15 @@ Module card → WebUI
 
 Magisk
 Install [MMRL](https://github.com/MMRLApp/MMRL) and allow the **Advanced KernelSU API**
+
+A built-in language panel follows the system language by default and also lets
+
+you pick one manually: 简体中文, 繁體中文, English, 日本語, 한국어, Русский,
+
+Español, Deutsch, Français, Português.
+
+The diagnostics sheet also shows the current USB debugging state and how many
+ADB host keys are authorized.
 
 ## Build
 

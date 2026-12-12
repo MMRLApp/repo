@@ -1,8 +1,8 @@
 # ADBlocker
 
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/README.zh-CN.md)
 
 ADBlocker blocks ads and trackers in Android apps using standard browser filter
 lists such as EasyList, uBlock Origin, and AdGuard. One Rust filtering engine
@@ -21,7 +21,7 @@ filtered traffic to a SOCKS5 or HTTP CONNECT proxy.
   ![](/assets/489b9a6912c8dbd2.png)
   ![](/assets/6600947e470684d0.png)
   ![](/assets/fbd904ed3d3a4f01.png)
-  ![](/assets/edcbf752aab3415b.png)
+  ![](/assets/cf18cd25f59aae77.png)
 
 ## Root mode vs. VPN mode
 
@@ -49,7 +49,7 @@ Works in apps that trust user certificates once you install the local CA; other 
 
 DNS filtering
 Plain DNS from filtered apps, plus optional DoT/DoH upstream, CNAME uncloaking, and optional TCP 853 fallback
-Virtual resolver for filtered apps, plus optional DoT/DoH upstream and CNAME uncloaking
+Virtual resolver with optional DoT/DoH upstream, plus app-directed plain DNS on port 53. Both support CNAME uncloaking.
 
 Certificate pinning
 Falls back to domain filtering; the same APK includes an optional LSPosed/Vector hook
@@ -86,7 +86,7 @@ immediately without rebooting and restarts automatically after each boot.
 permission. Domain and DNS filtering work right away; installing the local
 CA for HTTPS URL filtering is optional.
 
-To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/CONTRIBUTING.md#building).
+To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/CONTRIBUTING.md#building).
 
 **MIUI / HyperOS note:** Some ROMs hide installed apps until ADBlocker is
 granted permission to read the app list. Onboarding and **Apps** prompt for
@@ -146,7 +146,12 @@ that app alone. In **User apps** (user-installed personal apps only) and
 **All apps**, newly installed matching personal apps are filtered
 automatically; use **Exclude** or **Include** for exceptions. ADBlocker
 itself and system UIDs are never filtered, and work apps always use
-individual selections.
+individual selections. Expand **Filtering details** on an app to see seven
+local days of domain and address blocks, allowed and blocked requests,
+and TLS connections. The breakdown explains why connections stayed
+encrypted. One connection can carry many requests. Older counts may lack
+reasons, and updates can take about 30 seconds. Viewing counts does not
+start a recording.
 
 - **Filters**: Manage subscribed lists (remote URLs or imported local files),
 edit custom rules (**My rules**), test how active rules treat a URL in a
@@ -156,9 +161,32 @@ exclusions.
 - **Activity**: Start a live recording, or enable the rolling in-memory
 activity buffer (off by default, cleared immediately when turned off or
 cleared, and never written to disk) to inspect recent requests without
-leaving a recording running. Open any request to see the matching rule, block
-its domain or exact path (`||host/path^`), allow the domain, or edit a custom
-rule.
+leaving a recording running. Choose **DNS** to see the queried name, record
+type, transport, time taken and result. A DNS reply can report an error
+and does not prove a subsequent connection succeeded.
+Open a request to see when it was decided and
+what the engine did. **Test current rules** checks the recorded details
+locally without sending the request again. It shows the current match and
+its source when available. Rules may have changed since recording. You can
+allow or block a domain directly. For a narrower rule, choose **Create rule**.
+Choose a domain and its subdomains, or the exact address and path when
+available. Select up to three query parameters to match their values in any
+order. None are selected by default. Some potentially sensitive or long
+values are omitted. Check the rule before saving because custom rules can
+be exported. An app rule follows that package across profiles. Shared UID
+groups require an explicit choice of all filtered apps in this editor.
+**Test draft** checks only this rule against the recording. A successful
+test enables **Save rule**. Other rules can affect the final result.
+
+- **Temporary exception**: From a recorded request, allow one exact host or
+path, or pause HTTPS inspection for that host. Choose 5, 15 or 60 minutes.
+Only the recorded app in that profile is affected, including every member
+of a shared UID. Paths include the scheme, host and port, ignore queries
+and require a readable URL. A host exception excludes subdomains. Pausing
+inspection leaves domain rules in effect. Open the clock in **Activity**
+to review and revoke exceptions, even after clearing the recording. They
+expire in memory and end when filtering stops. Existing connections and
+cached DNS answers may persist until the app reconnects or resolves again.
 
 - **Settings**: Switch between Root and VPN modes, configure HTTPS filtering,
 DNS, and (in VPN mode) Outbound proxy, toggle Stealth tracking switches or
@@ -214,7 +242,14 @@ can choose `0.0.0.0`, `NXDOMAIN`, or `REFUSED` as the block response. Blocked
 answers have a 0-second TTL so Android's shared resolver cache never serves a
 blocked answer to an unselected app.
 
-- **Encrypted upstream DNS (DoT and DoH)**: Allowed queries forward to the
+- **Apps with their own DNS server** in VPN mode can send plain queries
+over UDP or TCP port 53. For queries attributed to a filtered app, the VPN
+checks domain rules and sends allowed queries to the server the app chose.
+This also works when the virtual resolver is unavailable. The encrypted
+upstream setting does not redirect these queries.
+
+- **Encrypted upstream DNS (DoT and DoH)**: In root mode and at the VPN's
+virtual resolver, allowed queries forward to the
 network's resolver by default. In **Settings › DNS**, you can switch to
 DNS-over-TLS (DoT) or DNS-over-HTTPS (DoH) using built-in presets or a custom
 server with bootstrap IPs, verified against Android's system roots.
@@ -263,7 +298,7 @@ scripts run in page context on decrypted HTML documents with support for
 cross-origin `GM_*` bridge). They follow `$extension`, `$document`, and
 `Cache-Control: no-transform`.
 
-See [docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/docs/how-it-works.md#filtering) for exact syntax,
+See [docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/docs/how-it-works.md#filtering) for exact syntax,
 matching behavior, and trusted-list rules.
 
 ### Filter lists, local rules, and backups
@@ -281,6 +316,11 @@ Chinese, and AdGuard Mobile Ads; uBlock Origin build for AdGuard Tracking
 Protection; AdGuard Base already includes EasyList). Active `!#include`
 directives are followed only within the list's HTTPS origin and directory; if
 a required file fails to download, the previous copy stays active.
+
+- **List status** shows when the running engine has loaded a saved copy.
+If an update fails, open the list to see the error and retry just that
+download. Each remote list can use up to 24 MiB including its expanded
+files. Enabled lists and custom rules share a 64 MiB limit.
 
 - **Local filter list import**: Import `.txt` filter list files from device
 storage (`local://`) alongside remote subscriptions.
@@ -303,7 +343,7 @@ persist while a work profile is paused and are cleared if the profile is
 deleted. Domain filtering works out of the box; for HTTPS URL filtering,
 export the public certificate from the work app's HTTPS setup and have the
 profile administrator install it (the app must also trust user certificates
-for the target host). See [work profile trust](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/SECURITY.md#work-profiles).
+for the target host). See [work profile trust](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/SECURITY.md#work-profiles).
 
 ## Security and privacy
 
@@ -318,8 +358,8 @@ longer apply. Connections to sensitive sites on the exclusion lists (such as
 banks and payment services), sites using Extended Validation (EV) certificates,
 and hosts pinned by an app stay encrypted and fall back to domain filtering.
 
-Read [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/SECURITY.md#what-using-it-changes) for the full threat
-model and details on [page element hiding](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/SECURITY.md#hiding-page-elements).
+Read [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/SECURITY.md#what-using-it-changes) for the full threat
+model and details on [page element hiding](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/SECURITY.md#hiding-page-elements).
 Turn off **URL filtering** in **Settings** at any time to keep all HTTPS
 traffic encrypted.
 
@@ -371,9 +411,9 @@ forward filtered traffic through a proxy, use **Settings › Outbound proxy**
 - Most third-party apps trust only system certificates and therefore receive
 domain filtering rather than URL filtering.
 
-- Filters DNS queries sent through the system resolver (including non-HTTP
-traffic). Strict Private DNS and app-level encrypted DNS (such as DoH) bypass
-it.
+- Filters plain DNS through the virtual resolver and recognized app queries
+to other servers on UDP or TCP port 53. Strict Private DNS and an app's
+encrypted DNS (such as DoH) bypass this filter.
 
 - Refuses recognized QUIC Initial packets on any UDP port for active filtered
 apps unless exempted by a `$network` address rule.
@@ -398,8 +438,8 @@ Open the app in **Apps**, pause filtering for an hour, and try again. If that
 resolves the issue, leave filtering off for that app, or disable only HTTPS URL
 filtering or page element hiding in its detail screen. To pinpoint a rule,
 resume filtering, enable the rolling activity buffer or start a recording in
-**Activity**, and repeat the failing action. Open blocked requests to inspect
-which rule matched, allow the domain for that app or all apps, or delete a
+**Activity**, and repeat the failing action. Open blocked requests to test
+the current rules, allow the domain for that app or all apps, or delete a
 custom rule from **My rules** (you can also tap **Undo** right after changing a
 rule). When reporting a broken app, include its name.
 
@@ -415,7 +455,7 @@ URL afterwards. LSPosed/Vector is only needed for pinned apps, and the app must
 remain enabled in **Apps**. Hosts refused less than a minute earlier are not
 retried immediately, and an opened connection that the app never uses counts as
 a refusal, so a host may need one more restart a minute later. See
-[limits of HTTPS inspection](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/SECURITY.md#limits-of-https-inspection).
+[limits of HTTPS inspection](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/SECURITY.md#limits-of-https-inspection).
 
 ### Can I use another VPN or a proxy module alongside ADBlocker?
 
@@ -509,6 +549,9 @@ Enable or disable page element hiding on decrypted pages (on by default).
 `abd activity-buffer on|off`
 Enable or disable the bounded in-memory activity ring buffer (off by default).
 
+`abd temporary --json`
+List, grant or revoke a temporary exception in the running engine. Supply one JSON command on stdin.
+
 `abd watch clear`
 Discard events currently held in the in-memory activity ring buffer.
 
@@ -545,6 +588,9 @@ Append rules from standard input. With `--unique`, add a single rule only if abs
 `abd rules remove`
 Remove exact rule lines supplied on standard input (ignoring surrounding whitespace).
 
+`abd rules preview --json`
+Test one rule against a recording supplied as JSON on standard input. See [the input example](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/testdata/protocol/rules-preview-input.json).
+
 `abd rules check`
 Validate custom rules from standard input and report the class and reason for each unapplied line.
 
@@ -563,8 +609,8 @@ Reload lists, rules, and app selections.
 `abd stats`
 Show filtering statistics.
 
-`abd check [--app <package>] <url>`
-Test whether the lists block a URL and show the matching list. With `--app`, app-specific rules apply as well.
+`abd check [--app <package>] [--method <verb>] <url>`
+Check a URL against the current rules and show the matching list. The method defaults to GET. Use `--app` to include app-specific rules.
 
 **Addressing work apps and shared UIDs:**
 
@@ -602,7 +648,7 @@ In root mode, ADBlocker resolves the sending app's UID before passing a
 connection to the filter and connects upstream using that same app's network
 identity. In VPN mode, the same Rust filtering engine runs inside the app over
 a userspace TCP/IP stack with optional outbound proxy chaining. See
-[docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/docs/how-it-works.md) for the full path from kernel
+[docs/how-it-works.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/docs/how-it-works.md) for the full path from kernel
 routing and HTTPS verification to the
 [adblock-rust](https://github.com/brave/adblock-rust) rule engine.
 
@@ -613,14 +659,14 @@ French, German, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian,
 Spanish, Turkish, and Vietnamese. It follows the system language, and on
 Android 13 or later you can pick a separate language under Android's "App
 languages" settings. Translation fixes from native speakers are welcome; see
-[docs/translations.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/docs/translations.md) for terminology and verification
+[docs/translations.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/docs/translations.md) for terminology and verification
 checks.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Please read
-[CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/CONTRIBUTING.md) for build steps, tests, and conventions, and
-follow our [Code of Conduct](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/CODE_OF_CONDUCT.md).
+[CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/CONTRIBUTING.md) for build steps, tests, and conventions, and
+follow our [Code of Conduct](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -628,12 +674,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/LICENSE).
 
 Filter lists and
 [AdGuard HTTPS exclusions](https://github.com/AdguardTeam/HttpsExclusions) are
 downloaded from their respective maintainers. AdGuard declares the exclusions
 project under MIT in its
 [`package.json`](https://github.com/AdguardTeam/HttpsExclusions/blob/master/package.json).
-See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/a7d2d623d69ae961bba29e5ca0b5d18c892c9729/THIRD_PARTY_NOTICES.md) for upstream attributions
+See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/0db8d2c4b3a341d3a9d4edc1781cefc34c61b622/THIRD_PARTY_NOTICES.md) for upstream attributions
 and license materials distributed with releases.
