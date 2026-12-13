@@ -12,11 +12,21 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
 Each variant has its own module update feed. Flash the other ZIP to switch. Switching to the core or removing the module leaves the app and its data on the phone. Remove the app separately in Android Settings. The app runs without root and can update itself independently.
+
+## Install or check the Android app
+
+Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
+
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+
+- If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
+
+- If Android cannot confirm the package state or the release check fails, retry after the problem is resolved. The publisher keeps running.
 
 ## Configure the publisher
 
@@ -70,7 +80,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -133,4 +143,4 @@ On a Linux development host, `make test-magisk` checks installation and upgrade 
 
 在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/27c7f12c9c9fd699bb3fe48629d3aa9c1aea3f01/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/docs/device-login.md)。

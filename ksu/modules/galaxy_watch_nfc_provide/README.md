@@ -1,6 +1,6 @@
 # Galaxy Watch NFC Provide
 
-[English](https://github.com/gohj99/galaxy_watch_nfc_provide/blob/34c8b0fed3cd30163a412dffe78199c3d5563a9a/README.md) | [简体中文](https://github.com/gohj99/galaxy_watch_nfc_provide/blob/34c8b0fed3cd30163a412dffe78199c3d5563a9a/README.zh-CN.md)
+[English](https://github.com/gohj99/galaxy_watch_nfc_provide/blob/4bf737892b6804db28f7fec8df07303f4154c3fa/README.md) | [简体中文](https://github.com/gohj99/galaxy_watch_nfc_provide/blob/4bf737892b6804db28f7fec8df07303f4154c3fa/README.zh-CN.md)
 
 A KernelSU/BakaSU systemless module for making the device's existing NFC configuration editable. It keeps the device's original files backed up, does not hard-code a UID, and does not replace the NFC service.
 
@@ -19,7 +19,7 @@ galaxy_watch_nfc_provide
 Download the ZIP for the version you need from the GitHub **Releases** page. A release asset looks like:
 
 ```
-galaxy_watch_nfc_provide-v1.0.8.zip
+galaxy_watch_nfc_provide-v1.0.9.zip
 
 ```
 
@@ -117,18 +117,18 @@ Local output is written to `dist/`: the module ZIP, its SHA-256 file, and `build
 GitHub Actions checks pushes to `master`, pull requests, and manual runs. The workflow reads the version from `module.prop` and automatically adds the `v` prefix:
 
 ```
-module.prop: version=1.0.8
-Git tag:      v1.0.8
+module.prop: version=1.0.9
+Git tag:      v1.0.9
 
 ```
 
-For a non-PR run, the workflow first checks whether Release `v1.0.8` already exists. If it does not exist, the workflow builds the module, creates tag `v1.0.8` on the current commit, and publishes a GitHub Release. You do not need to create the release tag manually. If the Release already exists, the workflow leaves it unchanged.
+For a non-PR run, the workflow first checks whether Release `v1.0.9` already exists. If it does not exist, the workflow builds the module, creates tag `v1.0.9` on the current commit, and publishes a GitHub Release. You do not need to create the release tag manually. If the Release already exists, the workflow leaves it unchanged.
 
 The workflow publishes these release assets:
 
 ```
-galaxy_watch_nfc_provide-v1.0.8.zip
-galaxy_watch_nfc_provide-v1.0.8.zip.sha256
+galaxy_watch_nfc_provide-v1.0.9.zip
+galaxy_watch_nfc_provide-v1.0.9.zip.sha256
 build-report.json
 
 ```

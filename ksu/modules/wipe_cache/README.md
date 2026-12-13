@@ -3,7 +3,7 @@
 # ClearBox
 
 [![](/assets/5aa7dbce7472bd10.svg)](https://github.com/FLYCOM-E/ClearBox/blob/a8de1f7f6d70121d154a5a290261e53546bd2742/LICENSE)
-[![](/assets/7509c4d4759c89f4.svg)](https://github.com/FLYCOM-E/ClearBox/releases)
+[![](/assets/e13eee113c4fc2ec.svg)](https://github.com/FLYCOM-E/ClearBox/releases)
 
 [![](/assets/eb89e755d943f9f9.svg)](https://t.me/clearbox_update)
 [![](/assets/d472076800bc2e81.svg)](https://qm.qq.com/q/GpE08mrl2G)
@@ -239,4 +239,4 @@ The module **ClearBox App** is made using the [**Kr-Script**](https://github.com
 
 # Star History
 
-![](/assets/65ac47ffbb22d6d3.svg)
+![](/assets/f9fa3b7edf1add72.svg)
