@@ -4,11 +4,11 @@
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
 [![](/assets/4cb35fe0a8931dfa.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
-[![](/assets/9925a1d2db047063.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
-[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/LICENSE)
-[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/LICENSE-DCLPL)
+[![](/assets/50b30a2a9d935a85.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
+[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE)
+[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE-DCLPL)
 
-[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/README_ru.md)
+[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_ru.md)
 
 Important
 
@@ -30,7 +30,7 @@ Thus, I created this project—built specifically for the open-source community.
 
 ### Compatibility
 
-ZNNext supports Android 5 and above.
+ZNNext requires Android 5.0 or later with a Linux kernel 3.4 or later.
 
 Supported ABIs: arm64-v8a, armeabi-v7a, armeabi, x86_64, x86, riscv64, mips64, mips
 
@@ -137,8 +137,8 @@ This project is made possible by the following open-source contributions:
 
 ZNNext is licensed under the:
 
-- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/LICENSE).
+- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE).
 
-- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/1e87d8a94748488c6cd1aac65ec20c33db9d726f/LICENSE-DCLPL).
+- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE-DCLPL).
 
 Third-party license texts are bundled verbatim under `licenses/` in the module zip.

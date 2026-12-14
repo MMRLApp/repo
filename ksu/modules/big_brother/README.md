@@ -2,9 +2,9 @@
 
 [![](/assets/ee9032de84d3f639.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
 [![](/assets/a167e97da613ba6f.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/README.zh-CN.md)
 
 Big Brother records when apps on a rooted Android device read your files,
 collect device identifiers, use sensors or permissions, or query system
@@ -23,20 +23,21 @@ when the module is disabled or removed.
   ![](/assets/02087b6cfcc48256.png)
   ![](/assets/5770b54887bb42e3.png)
   ![](/assets/cd061c1ba8f755d6.png)
-  ![](/assets/9f1e456a2096e6a6.png)
+  ![](/assets/4b829f73234fe3ac.png)
 
   ![](/assets/a703900d16e76515.png)
 
 The apps and records in the screenshots are sample data.
 
-## Root alone vs. Root with LSPosed
+## Root alone vs. Root with LSPosed or Vector
 
 Recording and most Jail controls work with root alone. Adding
-[LSPosed](https://github.com/LSPosed/LSPosed) extends recording to Android's
+[LSPosed](https://github.com/LSPosed/LSPosed) or
+[Vector](https://github.com/JingMatrix/Vector) extends recording to Android's
 content providers and adds Jail controls that run inside System Framework.
 
 Root alone
-Root + LSPosed
+Root + LSPosed / Vector
 
 Best for
 Trying Big Brother quickly, kernel-level auditing, isolated storage, permission/app-ops isolation, and network control
@@ -74,7 +75,8 @@ Adds per-app virtual `ANDROID_ID`, zeroed advertising IDs and vendor OAIDs, and 
 [APatch](https://apatch.dev/). With other root solutions, recording starts
 when you open Big Brother after a reboot instead of at boot
 
-- Optional: [LSPosed](https://github.com/LSPosed/LSPosed) (Xposed API 101 or
+- Optional: [LSPosed](https://github.com/LSPosed/LSPosed) or
+[Vector](https://github.com/JingMatrix/Vector) (Xposed API 101 or
 newer) for content provider recording and System Framework Jail controls
 
 On `x86_64`, including the Android emulator, only 64-bit apps are recorded.
@@ -89,8 +91,8 @@ Development and device testing target Android 16 with kernel 6.6 and KernelSU.
 starts right away without a reboot, and **Settings** shows **Recording** once
 it is running.
 
-If you use LSPosed, enable Big Brother in LSPosed, keep the suggested scopes,
-and reboot:
+If you use LSPosed or Vector, enable Big Brother there, keep the suggested
+scopes, and reboot:
 
 - The media, external storage, download, contacts, telephony, and calendar
 providers record content provider access.
@@ -99,7 +101,7 @@ providers record content provider access.
 installed app visibility, privileged permissions, and persisted grants from
 the system file picker.
 
-To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/CONTRIBUTING.md#building).
+To build from source, see [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/CONTRIBUTING.md#building).
 
 ### Installing as a root module
 
@@ -208,9 +210,9 @@ Records are stored locally in SQLite and kept for 30 days.
 
 - **Shared storage files**: Every file opened on shared storage, with
 timestamps and counts. Directory listings, existence checks, inotify watches,
-and denied opens are recorded separately from reads. With LSPosed, files
-opened through MediaStore, the Storage Access Framework, and the download
-provider are attributed to the requesting app.
+and denied opens are recorded separately from reads. With LSPosed or Vector,
+files opened through MediaStore, the Storage Access Framework, and the
+download provider are attributed to the requesting app.
 
 - **Device identifiers and system probes**: Reads of `/proc`, `/sys`, and
 `/dev` entries that identify the device or expose its state, including
@@ -234,7 +236,7 @@ presses, and whether an app can capture without Android asking the user.
 - **Permission use**: Uses and refusals of the camera, microphone, location,
 and other sensitive permissions from Android's app-ops records.
 
-- **Personal data queries (LSPosed)**: Queries for contacts, the call log, text
+- **Personal data queries (LSPosed or Vector)**: Queries for contacts, the call log, text
 messages, and the calendar. Only the collection name and row count are
 recorded, never the specific contact or message.
 
@@ -269,7 +271,17 @@ while keeping the rest of shared storage isolated. Inside **Jail**, you can
 browse files an isolated app saved, export or move them to `BigBrother/`
 folders in `Pictures`, `DCIM`, `Movies`, `Music`, or `Download`, or clear
 them. Released apps with leftover files remain accessible under **Jail ›
-Global settings › Released apps' storage**.
+Global settings › Released apps' storage**. In **Isolated storage**, tap **Add files** to
+give the app copies of selected documents. The app may keep or share them.
+
+- **Clipboard** is blocked by default. On Android 16 with the system hook active,
+select **Ask each time** for a single-package app on the primary user.
+The dialog shows short plain text immediately. Allow continues the pending
+read. Deny or a 15-second timeout returns nothing. The app can become
+unresponsive while waiting. Apply an answer once, for 1, 5, 10, 30 or
+60 minutes, or until revoked. Remembered answers cover new plain text too.
+Tap **Ask each time** again to reset. If the hook fails, Android decides
+access. Accounts have their own setting.
 
 - **Personal data, sensors, and special access**: Returns empty results for
 contacts, messages and call log, calendar, clipboard and accounts, body
@@ -278,11 +290,14 @@ sensors, and nearby devices. Location also supports **Approximate location**
 support **Only while in use**. Notification listeners and accessibility
 services lose access while isolated and get it back when isolation ends.
 
-- **Identity and app visibility (LSPosed)**: Assigns each app a persistent
+- **Identity and app visibility (LSPosed or Vector)**: Assigns each app a persistent
 virtual `ANDROID_ID` (kept across isolation cycles so the app still looks
 like the same device to its server), zeroes out Google Play services
 advertising ID, Android AdServices ID, and vendor OAIDs, and hides
-non-system installed apps. Preinstalled apps are also denied the privileged
+other non-system apps by default. If an isolated app needs to find a
+companion app, select it under [Installed apps](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/docs/sandbox.md#installed-apps)
+in **Global settings** or on the isolated app's page. Android's own
+visibility rules still apply. Preinstalled apps are also denied the privileged
 permissions that would read phone identifiers, the device's MAC addresses,
 every app's network usage or every account, dump the system services, read
 the system logs, or record the screen, other apps' sound or calls, past
@@ -306,7 +321,7 @@ the system and reports **not in effect** or **unknown** if a part is missing
 or could not be verified. Each item on an app's Jail page also shows whether
 the app requested that data within the last hour.
 
-See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/docs/sandbox.md) for the full item list, mount and
+See [docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/docs/sandbox.md) for the full item list, mount and
 app-ops mechanics, and recovery details.
 
 ## Security and privacy
@@ -322,16 +337,16 @@ module's files and why the device last restarted, plus device and version
 metadata, never recorded paths, package names, or search text; they leave the
 device only if you share them.
 
-Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/SECURITY.md) for what Big Brother changes on the device, its
+Read [SECURITY.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/SECURITY.md) for what Big Brother changes on the device, its
 boot and recovery safeguards, known boundaries, and vulnerability reporting.
 
 ## Limitations
 
 ### Recording
 
-- Without LSPosed, access through content providers is not recorded. With
-LSPosed, only successful calls are recorded, and queries record only the
-collection and row count, never individual items.
+- Without LSPosed or Vector, access through content providers is not recorded.
+With LSPosed or Vector, only successful calls are recorded, and queries record
+only the collection and row count, never individual items.
 
 - Existence checks, inotify watches, and opens that fail during path lookup are
 matched on the path string the app passed, so unusual path spelling can evade
@@ -372,9 +387,9 @@ that a file was opened, not how much of it was read.
 ### Jail
 
 - `ANDROID_ID`, advertising IDs, installed app visibility, and restricting
-persisted system file-picker grants require the LSPosed **System Framework**
-scope. Without it, Jail marks those items as not in effect and keeps all
-other restrictions working.
+persisted system file-picker grants require the LSPosed or Vector **System
+Framework** scope. Without it, Jail marks those items as not in effect and
+keeps all other restrictions working.
 
 - Isolated processes of a sandboxed app (such as WebView renderers or services
 declared with `isolatedProcess`) run under separate UIDs and do not receive
@@ -412,14 +427,15 @@ manager. Installing `big_brother-<version>.apk` sets up recording directly from
 inside the app without rebooting, and still starts at boot on KernelSU, Magisk,
 and APatch.
 
-### Can I use Big Brother without LSPosed?
+### Can I use Big Brother without LSPosed or Vector?
 
 Yes. All kernel recording (direct file reads, device probes, system service
 calls, sensors, permissions, local connections) and most Jail features
 (isolated storage, personal data, camera/microphone/location modes,
 notification and accessibility isolation, auto-isolation, and network controls)
-work with root alone. See the [Root alone vs. Root with
-LSPosed](#user-content-root-alone-vs-root-with-lsposed) table for the exact differences.
+work with root alone. See the [Root alone vs. Root with LSPosed or
+Vector](#user-content-root-alone-vs-root-with-lsposed-or-vector) table for the exact
+differences.
 
 ### Will putting an app in Jail break it or stop me from sending photos?
 
@@ -456,9 +472,9 @@ uninstalling Big Brother restores those saved values automatically.
 [issue](https://github.com/lihenggui/bigbrother/issues).
 
 - For a Jail item marked **not in effect**: open the app or **Jail › Global
-settings** to see which part is missing (for example, the LSPosed **System
-Framework** scope, or a device restriction whose retry budget was hit because
-another manager kept changing it back).
+settings** to see which part is missing (for example, the LSPosed or Vector
+**System Framework** scope, or a device restriction whose retry budget was hit
+because another manager kept changing it back).
 
 ### Does it drain the battery?
 
@@ -568,11 +584,11 @@ pass them through a ring buffer to a Rust daemon (`bbd`) that classifies and
 stores them in SQLite. For Jail, the daemon combines a kernel `setresuid` gate
 for mount namespaces, a resident Android `FrameworkHelper` for app ops and
 permission state, an eBPF netfilter chain and DNS relay for network rules, and
-an optional LSPosed hook in content providers and System Framework. The Android
+an optional LSPosed or Vector hook in content providers and System Framework. The Android
 app reads the daemon's JSON output as root.
 
-See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/docs/how-it-works.md) for the recording pipeline and
-[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/docs/sandbox.md) for Jail internals.
+See [docs/how-it-works.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/docs/how-it-works.md) for the recording pipeline and
+[docs/sandbox.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/docs/sandbox.md) for Jail internals.
 
 ## Languages
 
@@ -581,13 +597,13 @@ French, German, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian,
 Spanish, Turkish, and Vietnamese. It follows the system language, and on
 Android 13 or later you can choose a separate language under Android's "App
 languages" settings. Translation improvements from native speakers are welcome;
-see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/docs/translations.md) for terminology and checks.
+see [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/docs/translations.md) for terminology and checks.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Read
-[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/CONTRIBUTING.md) for building, testing, and project
-conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/CODE_OF_CONDUCT.md).
+[CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/CONTRIBUTING.md) for building, testing, and project
+conventions, and follow our [Code of Conduct](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -595,12 +611,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/LICENSE).
 
 The eBPF programs (`bb-ebpf/`) and the types they share with the daemon
 (`bb-common/`) are loaded into the kernel and are licensed under the GNU
 General Public License version 2 or, at your option, any later version. See
-[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/548cc046a16617b56f8130d97cc5163fcf3baae1/LICENSE-GPL-2.0).
+[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/05d0869fc9f99b8be9f1216a0d48d9ded8fa4a67/LICENSE-GPL-2.0).
 
 The app's module structure follows
 [Now in Android](https://github.com/android/nowinandroid), as used by

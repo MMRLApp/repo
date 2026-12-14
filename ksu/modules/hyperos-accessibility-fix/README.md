@@ -1,5 +1,7 @@
 # hyperos-accessibility-fix
 
+[![](/assets/b0f07b26cdf27e56.svg)](https://modules.kernelsu.org/en/modules/hyperos-accessibility-fix/) [![](/assets/d6c17501294c6eb1.svg)](https://ko-fi.com/chkndrp)
+
 Stop HyperOS from randomly disabling accessibility services
 
 ## What's happening
@@ -95,6 +97,8 @@ python build.py
 - [Download the module archive here](https://github.com/chkndrp/hyperos-accessibility-fix/releases/latest/download/hyperos-accessibility-fix.zip). There is also a [mirror at SourceForge](https://sourceforge.net/projects/hyperos-accessibility-fix/)
 
 - Flash it in magisk app, or using command line
+
+[![](/assets/9157d44371cc800d.svg)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![](/assets/c83721f021488276.svg)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
 
 ## Requirements
 

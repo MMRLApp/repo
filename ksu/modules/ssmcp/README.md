@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/5f62c6e7e365cceba89f8727cbb5118e399748dd/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/5f62c6e7e365cceba89f8727cbb5118e399748dd/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -95,6 +95,12 @@ Every installation checks stock shell mounts and generated tools. The installer 
 
 An upgrade converts the old path prefixes and empty-directory syntax in `config.toml` and its fragments, validates the combined configuration, and atomically replaces each changed file. Environment and startup commands are preserved. Legacy `read_only` settings and native resource declarations need explicit migration before installation; the upgrader leaves all configuration files unchanged when it detects one. A directory's mode controls that directory and does not make its existing child files read-only.
 
+### Maintenance files
+
+Each sudo command gets a private `TMPDIR` under `/data/adb/ssmcp/run`. `TMP` and `TEMP` point to the same directory. SSMCP removes it when the command ends, including on failure. After a crash, the next sudo request reclaims unlocked work directories. Keep temporary work within one command, for example `sudo sh -c 'cd "$TMPDIR" && mktemp'`. An explicit path outside it stays under the caller's control.
+
+For a manual update spanning a publisher restart, run `/data/adb/modules/ssmcp/control.sh update-begin` as root and save the returned path. Stage the candidate and rollback files together there. Verify the new process and connections, or finish restoring the previous version. Once recovery files are no longer needed, call the same script with `update-finish "$work"` using the exact path returned earlier. A pending update blocks another one. If interrupted, inspect `/data/adb/ssmcp/run/update` before finishing it. The standard module manager installation requires neither command.
+
 ### Device name and multiple receivers
 
 The module derives the initial device name from Android's model properties, converts it to a path-safe name, and saves it as a top-level `publisher_name`. It never publishes the phone under the placeholder `default`. Set `publisher_name = "my-phone"` before `[background]` to choose your own name; upgrades and reconnects keep that value. Give two phones of the same model different names when publishing to the same account.
@@ -135,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/5f62c6e7e365cceba89f8727cbb5118e399748dd/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -198,6 +204,8 @@ On a Linux development host, `make test-magisk` checks installation and upgrade 
 
 ## Bash 与 sudo
 
+每条 sudo 命令都有独立的临时目录。请在提权后的命令中使用 `$TMPDIR`，命令结束后目录会自动清理。手动更新需要跨服务重启时，用 root 执行 `/data/adb/modules/ssmcp/control.sh update-begin`，将返回的完整路径记作 `work`。把候选程序和回滚文件放在该目录中。确认更新或恢复成功后，执行 `/data/adb/modules/ssmcp/control.sh update-finish "$work"`。更新中断时先检查 `/data/adb/ssmcp/run/update`，未处理完前不能开启下一次手动更新。正常刷入模块无需手动执行这些命令。
+
 打开模块的「操作」→「Bash 与 sudo」，可直接编辑 `/data/adb/ssmcp/shell.toml`。默认挂载 `/bash`，旧入口 `/bin/sh` 也使用 Bash。普通命令以 UID 9999 运行。默认配置 `auth = "none"` 允许能执行 Shell 的用户通过 `sudo` 免验证运行任意 root 命令。
 
 使用 `none` 或 `deny` 时，只装模块即可。启用验证后，打开或保存「Bash 与 sudo」配置会检查本机应用。若提示未安装，请点「安装或检查应用」，再打开应用选择 Root 模式。下载源版本过旧时会跳过下载。没有可用的应用时，要求验证的命令会被拒绝。
@@ -214,4 +222,4 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/5f62c6e7e365cceba89f8727cbb5118e399748dd/docs/device-login.md)。

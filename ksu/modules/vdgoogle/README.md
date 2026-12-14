@@ -2,12 +2,12 @@
 
   ![](/assets/9282de0691661771.png)
 
-  [![](/assets/d56adb503119ebbf.svg)](https://github.com/VD171/VD-Google/releases/latest)
-  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/LICENSE)
-  [![](/assets/e5b6bc55ef56afc8.svg)](https://github.com/VD171/VD-Google/releases)
-  [![](/assets/ce9efb563dac9bad.svg)](https://github.com/VD171/VD-Google/stargazers)
+  [![](/assets/c460a1edf7c71c59.svg)](https://github.com/VD171/VD-Google/releases/latest)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/LICENSE)
+  [![](/assets/a24eba5bf685ee07.svg)](https://github.com/VD171/VD-Google/releases)
+  [![](/assets/cfb93aa7c34f8628.svg)](https://github.com/VD171/VD-Google/stargazers)
 
-  **Your Google services, read on your device. No internet, ever.**
+  **Your Google services, read on your device. Nothing you see ever leaves it.**
 
   VD Google shows what Google itself records on your phone about RCS, Wallet and Play Integrity, and explains each item, without sending anything anywhere.
 
@@ -18,10 +18,10 @@
   [Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY) ·
   [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) ·
   [File structure](https://github.com/VD171/VD-Google/wiki/FILE-STRUCTURE) ·
-  [Changelog](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/CHANGELOG.md) ·
+  [Changelog](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CHANGELOG.md) ·
   [XDA thread](https://xdaforums.com/t/VD-Google.4803837/)
 
-**Languages:** English · [العربية](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.ar.md) · [Čeština](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.de.md) · [Español](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.es.md) · [فارسی](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.fa.md) · [Français](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.id.md) · [Italiano](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.it.md) · [日本語](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.ja.md) · [한국어](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.nl.md) · [Polski](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.pl.md) · [Português](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.pt.md) · [Русский](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.ru.md) · [Svenska](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.sv.md) · [ไทย](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.th.md) · [Türkçe](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.tr.md) · [Українська](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.vi.md) · [中文](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ar.md) · [Čeština](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.de.md) · [Español](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.es.md) · [فارسی](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.fa.md) · [Français](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.id.md) · [Italiano](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.it.md) · [日本語](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ja.md) · [한국어](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.nl.md) · [Polski](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.pl.md) · [Português](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.pt.md) · [Русский](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ru.md) · [Svenska](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.sv.md) · [ไทย](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.th.md) · [Türkçe](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.tr.md) · [Українська](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.vi.md) · [中文](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.zh.md)
 
   ![](/assets/306810362128b7fa.png)
   ![](/assets/dc57f59a0cc3228f.png)
@@ -31,7 +31,7 @@
 
 ## App or WebUI
 
-Every release comes two ways, and both read the same things on your device with no internet:
+Every release comes two ways, and both read the same things on your device:
 
 - **App**: the `.apk`, a normal Android app.
 
@@ -59,9 +59,9 @@ The apps that recently asked Google Play Integrity to vouch for your device, eac
 
 Every item carries a short, plain-language explanation of what it really means.
 
-## Privacy: no internet
+## Privacy: zero telemetry
 
-VD Google declares **no permissions at all**, not even internet access. Nothing it reads ever leaves your device. You can confirm this in the manifest and in the source.
+The VD Google app declares **no permissions at all**, not even internet access, and nothing it reads ever leaves your device: no telemetry, no analytics. You can confirm this in the manifest and in the source. The WebUI module can fetch its own signed updates over the network, the only thing it ever sends out being a request for its own new version.
 
 ## Requirements
 
@@ -77,11 +77,21 @@ All times are shown in your device's current timezone, and the timezone is alway
 
 ## AI agents
 
-VD Google writes a single JSON **export**: a structured, machine-readable snapshot of what Google records on your device about RCS, Wallet and Play Integrity, with no personal data in it. An agent auditing a device reads that one file instead of scraping several Google apps and databases by hand. The App and the WebUI produce the exact same schema, and neither ever touches the network. See [docs/AI-AGENTS.md](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/docs/AI-AGENTS.md).
+VD Google writes a single JSON **export**: a structured, machine-readable snapshot of what Google records on your device about RCS, Wallet and Play Integrity, with no personal data in it. An agent auditing a device reads that one file instead of scraping several Google apps and databases by hand. The App and the WebUI produce the exact same schema, and generating the export never touches the network. See [docs/AI-AGENTS.md](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/docs/AI-AGENTS.md).
 
 ## Build
 
-Always release, never debug. The Android app builds from `VDGoogle/` with `./gradlew assembleRelease`, the WebUI module is packaged with `webui/package.sh`. The only native binary is `sqlite3`, fetched from the Termux repository with its library closure and recorded with its SHA-256. See [Contributing](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/CONTRIBUTING.md), [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) and the [wiki](https://github.com/VD171/VD-Google/wiki).
+Always release, never debug. The Android app builds from `VDGoogle/` with `./gradlew assembleRelease`, the WebUI module is packaged with `webui/package.sh`. The only native binary is `sqlite3`, fetched from the Termux repository with its library closure and recorded with its SHA-256. See [Contributing](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CONTRIBUTING.md), [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) and the [wiki](https://github.com/VD171/VD-Google/wiki).
+
+## Incremental updates (VDLU)
+
+VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDLU)** engine (vendored in `webui/vdlu/`): the WebUI module updates itself by fetching only the files that changed (content-addressed blobs plus a signed `manifest.json`), instead of re-downloading the whole `.zip`. The **hardened** profile makes the ed25519 signature mandatory and blocks downgrades, and the full `.zip` stays valid as a fallback. The app `.apk` is unaffected and keeps its zero-permission, on-device reads.
+
+- **LIVE-only** (no reboot): updates apply on the next boot via `service.sh`, backgrounded, a no-op when no feed is reachable.
+
+- **State** lives in `/data/adb/vdgoogle/vdlu/`, outside the module, so it survives a reflash.
+
+- **WebUI**: an **Updates** tab with a progress toast and cancel, auto-update is opt-in.
 
 ## Documentation
 
@@ -91,13 +101,13 @@ Always release, never debug. The Android app builds from `VDGoogle/` with `./gra
 
 - **[Architecture](https://github.com/VD171/VD-Google/wiki/ARCHITECTURE)** and **[File structure](https://github.com/VD171/VD-Google/wiki/FILE-STRUCTURE)**: how it works and where everything lives.
 
-- **[Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY)**: no internet permission, every read goes through root, nothing ever leaves the device.
+- **[Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY)**: every read goes through root, no telemetry, nothing you see ever leaves the device.
 
 - **[Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES)**: provenance and SHA-256 of every prebuilt binary, for full auditing.
 
 - **[Contributing](https://github.com/VD171/VD-Google/wiki/CONTRIBUTING)** and **[Security](https://github.com/VD171/VD-Google/wiki/SECURITY)**.
 
-- **[Changelog](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-Google/wiki/CODE_OF_CONDUCT)**.
+- **[Changelog](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-Google/wiki/CODE_OF_CONDUCT)**.
 
 ## See also
 
@@ -133,7 +143,7 @@ Always release, never debug. The Android app builds from `VDGoogle/` with `./gra
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#2d5b49035d5f445b156d5d40034048)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f88e9cd6888a918ec0b88895d6959d)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
@@ -143,7 +153,7 @@ Always release, never debug. The Android app builds from `VDGoogle/` with `./gra
 
 ## License
 
-**GNU AGPL-3.0-or-later**. See [LICENSE](https://github.com/VD171/VD-Google/blob/e3a0ed452fa91fad074f4665f9071658dfb4e0ee/LICENSE). Copyleft, including the network clause: anyone who runs a modified version (even as a service) must offer its source. Chosen deliberately to keep forks open.
+**GNU AGPL-3.0-or-later**. See [LICENSE](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/LICENSE). Copyleft, including the network clause: anyone who runs a modified version (even as a service) must offer its source. Chosen deliberately to keep forks open.
 
 ## Trademarks
 

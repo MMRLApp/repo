@@ -1,21 +1,21 @@
 [![](/assets/e25c4431c0e3ae19.svg)](https://github.com/WayneShao/KernelSU-Tailscaled)
 [![](/assets/0418fd9c50421843.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/actions/workflows/publish-source.yml)
-[![](/assets/d8d6a644f303a22a.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases)
-[![](/assets/3f789e620dc42372.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest)
+[![](/assets/0469befaaa9e4dbc.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases)
+[![](/assets/d63208f303698ed4.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest)
 [![](/assets/7fe71418e8fc5180.svg)](https://github.com/WayneShao/KernelSU-Tailscaled/issues)
 
 # KernelSU-Tailscaled
 
-Run the official Tailscale daemon on rooted Android without occupying Android's
+Run the Tailscale daemon on rooted Android without occupying Android's
 VPN slot. KernelSU-first module with a local WebUI, serialized lifecycle control,
-diagnostic health checks, explicit legacy migration, and verified runtime updates.
+diagnostic health checks, explicit legacy migration, and verified module updates.
 
-**[2.0.5 is the current stable release](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest).**
+**[2.0.6 is the current stable release](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest).**
 The legacy Magisk-Tailscaled v1 release and update channel are retired. Only the
 `kernelsu-tailscaled` module line is maintained. Official store review is separate.
 This is an independent continuation of `ryukora/Magisk-Tailscaled`, not an official
-Tailscale or KernelSU product. The daemon remains the official Tailscale 1.104.2
-binary; this project maintains the Android module integration.
+Tailscale or KernelSU product. [Version 2.0.6](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/docs/releases/v2.0.6.md) bundles
+a [modified 1.106.5-kst1 engine](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/engine/compat/README.md) for Android.
 
 ## Identity And Compatibility
 
@@ -51,7 +51,7 @@ under `docs/verification` for actual results and remaining limits.
 ## Install And Activate
 
 - Obtain a ZIP from the [current release](https://github.com/WayneShao/KernelSU-Tailscaled/releases/latest).
-The universal ZIP includes both architectures; an ARM64-only ZIP is also built.
+The universal ZIP includes both architectures. Smaller ARM and ARM64 ZIPs are also available.
 
 - Install the ZIP through KernelSU Manager, or `ksud module install ZIP`.
 The installer verifies the complete bundle, switches the owned runtime, and
@@ -72,16 +72,11 @@ candidate; routine ZIP installation does not need that extra step.
 
 ## Update The Tailscale Engine
 
-Open **Tailscale engine update** in Details. Check for an official stable
-version, download and verify it, then apply when ready. Downloading does not
-interrupt the service; applying briefly restarts it while retaining your login
-and settings. No Android reboot is requested.
-
-Downloads use the official HTTPS server and its SHA-256 checksum. Failed
-activation restores the previous engine and saved identity. Pending recovery
-respects a later stop/disable. Updated engines persist across module installs
-and boot; a newer bundled engine takes precedence. See the
-[v2.0.5 release notes](https://github.com/WayneShao/KernelSU-Tailscaled/blob/f53ec850408fac799a91868652dbf8d2282703a6/docs/releases/v2.0.5.md) for validation and limits.
+On 2.0.6, **Tailscale engine update** in Details checks the upstream version
+but does not replace the bundled engine. Install a new module ZIP to update
+the engine without losing the Android compatibility fixes. The installer
+rejects a downgrade if an engine installed separately on 2.0.5 is newer.
+See the [engine policy](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/engine/compat/README.md) for details.
 
 ## Migrate An Existing Login
 
@@ -203,7 +198,7 @@ the tag. It verifies the successful build's commit and all existing draft assets
 before publishing; already published immutable assets are verified, not replaced.
 
 The official store submission and distribution requirements are documented in
-[the research record](https://github.com/WayneShao/KernelSU-Tailscaled/blob/f53ec850408fac799a91868652dbf8d2282703a6/docs/research/2026-09-07-kernelsu-store-requirements.md).
+[the research record](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/docs/research/2026-09-07-kernelsu-store-requirements.md).
 Submission requires manual review and is not performed by the build workflow.
 After approval, configure the store repository's default-branch metadata,
 immutable releases, a protected `kernelsu-store` environment, and a separately
@@ -224,4 +219,4 @@ default download. It never replaces existing assets or tags.
 - [ryukora/Magisk-Tailscaled](https://github.com/ryukora/Magisk-Tailscaled),
 ANASFANANI, and prior contributors: original module and retained history.
 
-See [LICENSE](https://github.com/WayneShao/KernelSU-Tailscaled/blob/f53ec850408fac799a91868652dbf8d2282703a6/LICENSE), [NOTICE](https://github.com/WayneShao/KernelSU-Tailscaled/blob/f53ec850408fac799a91868652dbf8d2282703a6/NOTICE), and `webroot/licenses` for license texts.
+See [LICENSE](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/LICENSE), [NOTICE](https://github.com/WayneShao/KernelSU-Tailscaled/blob/7555426f10b713c7d760b287c0edd3771152623f/NOTICE), and `webroot/licenses` for license texts.
