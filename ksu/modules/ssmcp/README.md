@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -36,7 +36,62 @@ Open **Action → Install or check app** in Magisk or KernelSU. The interactive 
 
 - Check the online count. Signed-in receivers can connect while another relay awaits approval. The publisher also starts at boot unless paused from the menu.
 
-The bundled config mounts Android's `/system/bin/sh` at `/bin/sh` with mode `0755`. From the account's root shell, run `exec /_hosts/my-phone/bin/sh {"args":["-c","id"]}`, replacing `my-phone` with the device name. This program runs with the module user's root privileges.
+### Bash and sudo
+
+Open **Action → Bash & sudo** to view or edit `/data/adb/ssmcp/shell.toml`. The next command receives the saved PATH. Each sudo request reads the latest policy.
+
+Both `/bash` and the compatibility path `/bin/sh` start the bundled Bash. To check the identities, replace `my-phone` in this command with the published device name.
+
+```
+exec /_hosts/my-phone/bash -- id -u; sudo id -u; id -u
+
+```
+
+With the default policy, the expected IDs are 9999, 0 and 9999. **Anyone allowed to run this shell can run arbitrary commands as root with sudo by default.** Enable verification before sharing the shell if you need to approve commands on the phone.
+
+```
+path = "/data/local/ssmcp/bin:/system/bin:/system/xbin:/vendor/bin"
+auth = "device"
+nopasswd = [
+    ["/system/bin/id", "-u"],
+    ["/system/bin/getprop", "ro.build.version.release"],
+]
+
+```
+
+`auth`
+Behavior
+
+`none`
+Every explicit sudo request runs without confirmation. This is the installation default.
+
+`device`
+Require a strong biometric or the system screen lock.
+
+`biometric`
+Require a strong biometric, such as an enrolled fingerprint.
+
+`credential`
+Require the phone's PIN, pattern or password.
+
+`deny`
+Block every sudo request, including exceptions.
+
+The module works on its own with `none` or `deny`. With verification enabled, opening or saving **Bash & sudo** checks for a compatible app on this device. If prompted, choose **Install or check app** and set up Root mode. A missing app blocks commands that require verification. If the feed offers only an incompatible version, the installer skips the download.
+
+Verification needs Android 11 or later and SSMCP Android 0.2.7 or later in Root mode. Review the full command on the phone. Approval applies once. A rejection, unavailable verifier, changed policy or 45-second timeout cancels the request. `sudo -n` returns immediately if approval would be required.
+
+Each `nopasswd` entry matches the exact executable path and all arguments. For example, the first rule allows `sudo id -u` and still prompts for `sudo id`. Arguments are literal, with no wildcard expansion by the policy. Only allow commands whose inputs you trust. Granting an interpreter, a command that runs other programs or a tool that reads commands from standard input can effectively grant unrestricted root access.
+
+Bash uses `/data/local/ssmcp/home` and `/data/local/ssmcp/tmp`. Keep `/data/local/ssmcp/bin` on PATH for sudo and the bundled Unix tools. Root commands start in `/` with a fresh environment. Use absolute paths for files. Sudo looks up program names in `/system/bin`, `/system/xbin`, `/vendor/bin` and `/data/local/ssmcp/bin`, in that order. Only direct children of those directories can appear as the program in an exception.
+
+The module supervisor still needs root to manage the private state and the configured file mounts. Review writable mounts separately. Keep the module, its policy and its runtime binaries outside writable shares. The ordinary Android CLI extension runs under its own app identity.
+
+Run `ssmcp-doctor` for an offline check of your user ID, writable directories and command paths. Scripts can use `ssmcp-doctor --json` and check the exit status. It never requests root. Use `jq` for JSON, `rg` to search files and `tree` to inspect a directory.
+
+Bash sets `umask 077` and creates private directories for configuration, caches, data and state under `$HOME`. Put executable scripts in `~/.local/bin`. This directory comes last in the default PATH and is outside sudo’s search path. Upgrades add it only when the previous `shell.toml` still matches the original file byte for byte.
+
+Every installation checks stock shell mounts and generated tools. The installer retains edited policies, custom mounts, disabled fragments, login data and trusted servers. It removes obsolete BusyBox links and archives an unused, verified legacy Bash installation as `/data/adb/ssmcp/.shell-before-bundled-bash`. Reboot to activate the new publisher before relying on the new execution policy.
 
 An upgrade converts the old path prefixes and empty-directory syntax in `config.toml` and its fragments, validates the combined configuration, and atomically replaces each changed file. Environment and startup commands are preserved. Legacy `read_only` settings and native resource declarations need explicit migration before installation; the upgrader leaves all configuration files unchanged when it detects one. A directory's mode controls that directory and does not make its existing child files read-only.
 
@@ -80,7 +135,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -106,7 +161,7 @@ Action opens a local browser menu with the GitHub guide, service controls, and *
 
 The action menu supports English and Simplified Chinese. The browser follows its preferred language and has a language selector. The terminal menu and setup guide follow Android's language. Set `SSMCP_LANG=en` or `SSMCP_LANG=zh-CN` to override the language when running `action.sh` from a terminal.
 
-Reinitializing stops the publisher and clears the contents of `/data/adb/ssmcp`, including custom configuration, trusted server identities, saved OAuth sign-in, and logs. It restores `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module and creates an empty `config.d` directory. The service stays stopped until you configure it, select **Start service**, review server identities, and authorize the connection again.
+Reinitializing stops the publisher and clears the contents of `/data/adb/ssmcp`, including custom configuration, trusted server identities, saved OAuth sign-in, and logs. It restores `shell.toml` with passwordless sudo, `config.toml`, `start.sh`, `ssmcp.env`, and `FIRST-RUN.txt` from the installed module and creates an empty `config.d` directory. The service stays stopped until you configure it, select **Start service**, review server identities, and authorize the connection again.
 
 The service log is `/data/adb/ssmcp/service.log`. The current file and two rotated copies are each capped at 256 KiB. Use `service.log.1` for the most recent previous portion. The local Action menu shows recent logs and refreshes them while the menu is open.
 
@@ -124,6 +179,8 @@ Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this Z
 
 Use [Kam](https://github.com/MemDeco-WG/Kam), set `ANDROID_NDK_HOME` to the installed NDK, and install Rust's `aarch64-linux-android` target. Run `kam build packaging/magisk` from the SSMCP repository. The hook uses the NDK's Android API 26 compiler and produces `packaging/magisk/dist/ssmcp-magisk-arm64.zip`; `CARGO_TARGET_DIR` can point to an existing shared Cargo cache. The module version and version code must match `Cargo.toml`.
 
+The Unix tool build requires an AArch64 GNU cross compiler, binutils, Linux headers, Make, patch, curl and standard host build tools. The hook verifies Bash, BusyBox, musl and jq against `packaging/magisk/unix/sources.lock` and caches the static PIE binaries. The ripgrep build verifies the crate checksum in `unix/ripgrep.sh` and builds its locked dependencies with Cargo and the Android NDK. Distribute `$CARGO_TARGET_DIR/magisk-unix/ssmcp-magisk-unix-sources.tar.gz` alongside the ZIP. The default target directory is `target`.
+
 To also build the companion ZIP, sign the Android app with the same key used for your previous APK. Run these commands from the repository root after the Kam build with Android SDK 36 configured.
 
 ```
@@ -139,8 +196,22 @@ For a full release, pass `--apk apps/ssmcp-android/build/ssmcp-android.apk` to `
 
 On a Linux development host, `make test-magisk` checks installation and upgrade preservation, the shipped menu handlers, authenticated approval routes, and real TLS connections to controlled discovery and relay endpoints. It requires Python 3.11+, Node.js, OpenSSL, and Cargo. These host checks do not replace installing the Android archive and testing Action, authorization, boot, and reconnect behavior on a rooted device.
 
+## Bash 与 sudo
+
+打开模块的「操作」→「Bash 与 sudo」，可直接编辑 `/data/adb/ssmcp/shell.toml`。默认挂载 `/bash`，旧入口 `/bin/sh` 也使用 Bash。普通命令以 UID 9999 运行。默认配置 `auth = "none"` 允许能执行 Shell 的用户通过 `sudo` 免验证运行任意 root 命令。
+
+使用 `none` 或 `deny` 时，只装模块即可。启用验证后，打开或保存「Bash 与 sudo」配置会检查本机应用。若提示未安装，请点「安装或检查应用」，再打开应用选择 Root 模式。下载源版本过旧时会跳过下载。没有可用的应用时，要求验证的命令会被拒绝。
+
+如需逐次验证，可复制[上面的配置示例](#user-content-bash-and-sudo)。`device` 允许强生物识别或系统锁屏凭据，`biometric` 仅允许强生物识别，`credential` 仅允许锁屏 PIN、图案或密码。验证需要 Android 11 及以上，并在 0.2.7 及以上管理应用中选择 Root 模式。每条 `nopasswd` 规则按程序绝对路径和全部参数精确匹配。设为 `deny` 后，免密规则也会停用。
+
+运行 `ssmcp-doctor` 可离线检查当前身份、目录写入权限和常用命令路径，全程无需 root。脚本可用 `ssmcp-doctor --json` 读取结果，检查失败时退出码为 1。用 `jq` 处理 JSON，`rg` 搜索文件内容，`tree` 查看目录结构。
+
+Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状态创建私有目录。个人脚本可放在 `~/.local/bin`，记得加执行权限。该目录排在默认 PATH 末尾，sudo 不会在这里搜索命令。仅当旧版 `shell.toml` 与出厂文件逐字节一致时，升级才会追加这个目录。
+
+普通命令使用自定义 PATH，建议保留 `/data/local/ssmcp/bin`。root 命令使用固定 PATH，工作目录为 `/`。升级后请重启使新服务生效。安装会保留自定义配置、登录和信任记录，移除失效的工具链接，对确认无引用的旧版 Bash 做归档。
+
 ## 设备码登录
 
 在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/321f4f043296f3f6d59460dc5cce0b451ed54a6e/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/7071b88bb1ae3ed107946750844633371ff33252/docs/device-login.md)。

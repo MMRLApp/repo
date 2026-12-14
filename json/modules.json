@@ -7,7 +7,7 @@
   "description": "A decentralized ecosystem for sharing, distributing, and discovering Magisk modules.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797145710.757
+    "timestamp": 1797216422.851
   },
   "modules": [
     {
@@ -105,6 +105,55 @@
           "versionCode": 100,
           "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-debug.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/1sOtoOo63t0d/changelogs/1.0.0.md"
+        }
+      ]
+    },
+    {
+      "id": "autoapk",
+      "name": "AutoAPK",
+      "version": "V1.1",
+      "versionCode": 11,
+      "author": "Gamer99495",
+      "description": "Magisk module that auto-installs APK/XAPK/APKS/APKM files from /storage/emulated/0/AutoAPK folder",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/Weipr87M_JwQ/README.md",
+      "license": "MIT",
+      "categories": [
+        "system"
+      ],
+      "verified": false,
+      "added": 1796301565.245,
+      "timestamp": 1796256000,
+      "permissions": [],
+      "features": {},
+      "stars": 3,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1796301565.245,
+        "source": "https://github.com/Gamer99495/AutoAPK",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1796301565.245,
+          "version": "V1.1",
+          "versionCode": 11,
+          "zipUrl": "https://github.com/Gamer99495/AutoAPK/releases/download/V1.1/AutoAPK-v1.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/Weipr87M_JwQ/changelogs/V1.1.md"
+        },
+        {
+          "timestamp": 1797164533.401,
+          "version": "V1.0.1",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/Gamer99495/AutoAPK/releases/download/V1.0.1/autoapk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/Weipr87M_JwQ/changelogs/V1.0.1.md"
+        },
+        {
+          "timestamp": 1797164533.405,
+          "version": "V1.0",
+          "versionCode": 10,
+          "zipUrl": "https://github.com/Gamer99495/AutoAPK/releases/download/V1.0/autoapk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/Weipr87M_JwQ/changelogs/V1.0.md"
         }
       ]
     },
@@ -428,7 +477,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 1000,
+      "stars": 1002,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1773524551.091,
@@ -1725,7 +1774,7 @@
       "timestamp": 1790812800,
       "permissions": [],
       "features": {},
-      "stars": 144,
+      "stars": 146,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1790213186.696,
@@ -2526,7 +2575,7 @@
       "timestamp": 1772236800,
       "permissions": [],
       "features": {},
-      "stars": 1010,
+      "stars": 1013,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1772285340.189,
@@ -2919,7 +2968,7 @@
       "timestamp": 1786579200,
       "permissions": [],
       "features": {},
-      "stars": 169,
+      "stars": 172,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1773039290.686,
@@ -3053,7 +3102,7 @@
       "timestamp": 1771200000,
       "permissions": [],
       "features": {},
-      "stars": 445,
+      "stars": 446,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1771229811.017,
