@@ -2,7 +2,7 @@
 
 # RKP Manufacturer Auto-Match
 
-  [![](/assets/1993b9488f7273da.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
+  [![](/assets/86a8318b82211a2c.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
   [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/62a12695de41089222808f772ff3650b40eaa312/LICENSE)
   ![](/assets/7fa420c24aa87d73.svg)
 

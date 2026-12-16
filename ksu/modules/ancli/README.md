@@ -1,4 +1,4 @@
-[简体中文](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/README.md) · [English](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/README.en.md)
+[简体中文](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/README.md) · [English](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/README.en.md)
 
   ![](/assets/a8204981e4610cd4.png)
   
@@ -54,7 +54,7 @@ AnCLI 是一个为已 Root 安卓设备打造的统一、免系统修改（Syste
 
 ## 项目指导文件
 
-- [AGENTS.md](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/AGENTS.md) 是本地开发、模块维护、设备验证和发布流程的项目交接入口。修改核心脚本、registry、wrapper 或发布资产前先阅读它。
+- [AGENTS.md](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/AGENTS.md) 是本地开发、模块维护、设备验证和发布流程的项目交接入口。修改核心脚本、registry、wrapper 或发布资产前先阅读它。
 
 - `src/runtime-context/AGENTS.md` 是手机容器内 Agent 使用的模板，安装后渲染到 `/root/.agents/AGENTS.md`，与项目开发指导文件分开维护。
 
@@ -132,7 +132,7 @@ dsh headless "总结这个仓库"   # 一次性任务，打印结果后退出
 
 AnCLI 保留在自己的公开 GitHub 仓库中，KernelSU Modules 负责校验并索引不可变 Release。首次提交前，在 GitHub 仓库开启 **Settings → General → Releases → Enable release immutability**，然后在 [KernelSU Developer Portal](https://developers.kernelsu.org/) 中执行 **预检 → 预览 → 提交收录**。模块 ID 固定为 `ancli`。
 
-后续升级需提高 `versionCode` 并同步版本元数据，运行 `python scripts/build_module.py`，提交 `v*` 标签并推送；仓库内的 [KernelSU 发布工作流](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/.github/workflows/kernelsu-release.yml) 会构建并发布不可变 Release。官方资产名称为 `ancli-<versionCode>-<version>.zip`。Beta 发布保持 `update.json` 指向稳定版。完整维护步骤见 [KernelSU 官方目录维护](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/docs/KERNELSU-MAINTENANCE.md)。
+后续升级需提高 `versionCode` 并同步版本元数据，运行 `python scripts/build_module.py`，提交 `v*` 标签并推送；仓库内的 [KernelSU 发布工作流](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/.github/workflows/kernelsu-release.yml) 会构建并发布不可变 Release。官方资产名称为 `ancli-<versionCode>-<version>.zip`。Beta 发布保持 `update.json` 指向稳定版。完整维护步骤见 [KernelSU 官方目录维护](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/docs/KERNELSU-MAINTENANCE.md)。
 
 ## 安装方法
 
@@ -178,6 +178,8 @@ ancli config <app_id>          # 重新配置环境变量 (API Key 等)
 ancli list                     # 列出已安装的工具列表
 ancli check                    # 联网检查官方最新版本与可更新项
 ancli doctor --json            # 输出只读路径、挂载和工具诊断
+ancli logs                     # 汇总查看操作流水、反馈状态与报错日志
+ancli logs --failed --json     # 以 JSON 格式仅输出失败操作与检查异常
 ancli agent-init               # 生成容器全局 Agent 记忆和环境指导
 ancli agent-init --refresh     # 已安装工具变化后刷新 AnCLI 生成的记忆文件
 ancli repair                   # 检测并修复环境问题
@@ -492,4 +494,4 @@ export ANCLI_MIRROR="mirrors.ustc.edu.cn"
 
 ## 技术架构
 
-关于双重注入免重启原理、PRoot 挂载细节及应用目录格式，请参阅 [技术架构详细文档](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/ARCHITECTURE.md)。关于 Android 15/16 下 Node.js 和 Bun 的兼容性技术边界，请参阅 [兼容性 white paper](https://github.com/AHLLX/AnCLI/blob/7006ffdec6aeedbcd0e63e2a7c74a2e41950ffc6/COMPATIBILITY.md)。
+关于双重注入免重启原理、PRoot 挂载细节及应用目录格式，请参阅 [技术架构详细文档](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/ARCHITECTURE.md)。关于 Android 15/16 下 Node.js 和 Bun 的兼容性技术边界，请参阅 [兼容性 white paper](https://github.com/AHLLX/AnCLI/blob/050a2c5e317d85d89b727f1ceda6a05921394924/COMPATIBILITY.md)。

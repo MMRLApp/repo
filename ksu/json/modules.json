@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797291811.1
+    "timestamp": 1797408758.721
   },
   "modules": [
     {
@@ -89,7 +89,7 @@
       "size": 391550,
       "permissions": [],
       "features": {},
-      "stars": 20,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -136,7 +136,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 16,
+      "stars": 17,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -289,8 +289,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.20",
-      "versionCode": 21,
+      "version": "v0.1.21",
+      "versionCode": 22,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -303,11 +303,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1797109574,
-      "size": 23869630,
+      "timestamp": 1797388395,
+      "size": 23873938,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -355,6 +355,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.20/adblocker-v0.1.20.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.20.md",
           "size": 23869630
+        },
+        {
+          "timestamp": 1797388395,
+          "version": "v0.1.21",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.21/adblocker-v0.1.21.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.21.md",
+          "size": 23873938
         }
       ]
     },
@@ -414,8 +422,8 @@
     {
       "id": "ancli",
       "name": "AnCLI",
-      "version": "v1.2.671",
-      "versionCode": 82,
+      "version": "v1.2.678",
+      "versionCode": 90,
       "author": "AHLLX",
       "description": "在 Root 安卓设备上运行 Ubuntu Linux 命令行工具和 AI Agent。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/README.md",
@@ -430,11 +438,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/a8204981e4610cd4.png",
       "added": 1795696784,
-      "timestamp": 1796132540.876,
-      "size": 1209324,
+      "timestamp": 1797313039.553,
+      "size": 1235910,
       "permissions": [],
       "features": {},
-      "stars": 10,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795696784,
@@ -466,6 +474,14 @@
           "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.676-beta.md",
           "size": 1215742
+        },
+        {
+          "timestamp": 1797313006,
+          "version": "v1.2.678",
+          "versionCode": 90,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.678/ancli-90-v1.2.678.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.678.md",
+          "size": 1235910
         }
       ]
     },
@@ -490,7 +506,7 @@
       "size": 4673703,
       "permissions": [],
       "features": {},
-      "stars": 54,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -635,11 +651,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1796073623,
-      "timestamp": 1797290834.164,
+      "timestamp": 1797396190.524,
       "size": 10250861,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 24,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -783,7 +799,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 87,
+      "stars": 90,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -938,12 +954,13 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "v5.0.1-dev",
-      "versionCode": 5001,
+      "version": "v5.0.3",
+      "versionCode": 5003,
       "author": "liancan",
       "description": "Android ARM64 Root 清理与存储管理模块，提供应用缓存、系统垃圾、定时 APK 清理、文件分析与受限手动清理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
       "support": "https://github.com/yunyu614/AutoPurge-Pro/issues",
+      "license": "PolyForm-Noncommercial-1.0.0",
       "categories": [
         "android",
         "root",
@@ -953,11 +970,11 @@
         "kernelsu"
       ],
       "added": 1795296234,
-      "timestamp": 1797282174.054,
-      "size": 3530709,
+      "timestamp": 1797329537.889,
+      "size": 3533818,
       "permissions": [],
       "features": {},
-      "stars": 31,
+      "stars": 33,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1013,6 +1030,22 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.1-dev/Clear_Rubbish-5001-v5.0.1-dev.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.1-dev.md",
           "size": 3530709
+        },
+        {
+          "timestamp": 1797328814,
+          "version": "v5.0.2",
+          "versionCode": 5002,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.2/Clear_Rubbish-5002-v5.0.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.2.md",
+          "size": 3531732
+        },
+        {
+          "timestamp": 1797329514,
+          "version": "v5.0.3",
+          "versionCode": 5003,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.3/Clear_Rubbish-5003-v5.0.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.3.md",
+          "size": 3533818
         }
       ]
     },
@@ -1189,7 +1222,7 @@
       "size": 12276455,
       "permissions": [],
       "features": {},
-      "stars": 451,
+      "stars": 452,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1259,8 +1292,8 @@
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.23-vd",
-      "versionCode": 602300,
+      "version": "v6.24.1-vd",
+      "versionCode": 602401,
       "author": "VD171",
       "description": "Globally spoof your device fingerprint and build properties so that even system apps and the whole device see the forged values.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/README.md",
@@ -1279,11 +1312,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
       "added": 1796168420,
-      "timestamp": 1797252658,
-      "size": 909454,
+      "timestamp": 1797390884.729,
+      "size": 916568,
       "permissions": [],
       "features": {},
-      "stars": 198,
+      "stars": 204,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1323,14 +1356,30 @@
           "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.23-vd.md",
           "size": 909454
+        },
+        {
+          "timestamp": 1797360912,
+          "version": "v6.24-vd",
+          "versionCode": 602400,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.24-vd.md",
+          "size": 916552
+        },
+        {
+          "timestamp": 1797363455,
+          "version": "v6.24.1-vd",
+          "versionCode": 602401,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.24.1-vd.md",
+          "size": 916568
         }
       ]
     },
     {
       "id": "CRecordEvolution",
       "name": "CRecord Evolution",
-      "version": "1.4.3",
-      "versionCode": 43,
+      "version": "1.4.4",
+      "versionCode": 44,
       "author": "f1owkang, hcnk3HrzQe",
       "description": "在 root 管理器的模块描述里实时显示电池健康度，内置 WebUI 估算曲线，刷入即用、零配置。 | Real-time battery health in your root manager's module description, with a built-in WebUI — flash and go, zero configuration.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/README.md",
@@ -1345,8 +1394,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/ef5a7662da7b1a2d.png",
       "added": 1792338984,
-      "timestamp": 1797007155.534,
-      "size": 3273621,
+      "timestamp": 1797397643.227,
+      "size": 3455977,
       "permissions": [],
       "features": {},
       "stars": 45,
@@ -1413,6 +1462,14 @@
           "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.3/CRecordEvolution-43-1.4.3.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/changelogs/1.4.3.md",
           "size": 3273621
+        },
+        {
+          "timestamp": 1797397623,
+          "version": "1.4.4",
+          "versionCode": 44,
+          "zipUrl": "https://github.com/f1owkang/CRecordEvolution/releases/download/v1.4.4/CRecordEvolution-44-1.4.4.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/CRecordEvolution/changelogs/1.4.4.md",
+          "size": 3455977
         }
       ]
     },
@@ -1442,7 +1499,7 @@
       "size": 107273,
       "permissions": [],
       "features": {},
-      "stars": 13,
+      "stars": 14,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795823737,
@@ -1491,7 +1548,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 961,
+      "stars": 962,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1538,7 +1595,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 552,
+      "stars": 557,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -2006,7 +2063,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1949,
+      "stars": 1952,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2083,11 +2140,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796014709,
-      "timestamp": 1797287516.902,
+      "timestamp": 1797383924.88,
       "size": 919483,
       "permissions": [],
       "features": {},
-      "stars": 71,
+      "stars": 73,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796014709,
@@ -2301,8 +2358,8 @@
     {
       "id": "kernelsu-tailscaled",
       "name": "KernelSU-Tailscaled",
-      "version": "2.0.6",
-      "versionCode": 20000019,
+      "version": "2.0.7",
+      "versionCode": 20000022,
       "author": "WayneShao, ryukora, ANASFANANI",
       "description": "Tailscale for rooted Android with KernelSU WebUI, service health monitoring, and a bundled Android compatibility engine.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/kernelsu-tailscaled/README.md",
@@ -2314,11 +2371,11 @@
         "tailscale"
       ],
       "added": 1792659288,
-      "timestamp": 1797258531.814,
-      "size": 37767298,
+      "timestamp": 1797347557.797,
+      "size": 37819482,
       "permissions": [],
       "features": {},
-      "stars": 20,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792659288,
@@ -2342,6 +2399,14 @@
           "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.6/KernelSU-Tailscaled-v2.0.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/kernelsu-tailscaled/changelogs/2.0.6.md",
           "size": 37767298
+        },
+        {
+          "timestamp": 1797347430,
+          "version": "2.0.7",
+          "versionCode": 20000022,
+          "zipUrl": "https://github.com/WayneShao/KernelSU-Tailscaled/releases/download/v2.0.7/KernelSU-Tailscaled-v2.0.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/kernelsu-tailscaled/changelogs/2.0.7.md",
+          "size": 37819482
         }
       ]
     },
@@ -2720,7 +2785,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 674,
+      "stars": 675,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2786,7 +2851,7 @@
       "size": 3447,
       "permissions": [],
       "features": {},
-      "stars": 98,
+      "stars": 99,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2985,8 +3050,8 @@
     {
       "id": "magisk-netbird",
       "name": "Magisk NetBird",
-      "version": "v1.5.2-0.85.0",
-      "versionCode": 10502,
+      "version": "v1.5.3-0.85.1",
+      "versionCode": 10503,
       "author": "ahsaboy",
       "description": "NetBird mesh VPN client for rooted Android devices",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/README.md",
@@ -2998,8 +3063,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f02f1e5d4edd4fbe.png",
       "added": 1792770944,
-      "timestamp": 1796892005.797,
-      "size": 50535358,
+      "timestamp": 1797393257.19,
+      "size": 50540457,
       "permissions": [],
       "features": {},
       "stars": 13,
@@ -3074,6 +3139,14 @@
           "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.2/magisk-netbird-10502-v1.5.2-0.85.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.2-0.85.0.md",
           "size": 50535358
+        },
+        {
+          "timestamp": 1797393238,
+          "version": "v1.5.3-0.85.1",
+          "versionCode": 10503,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.3-0.85.1.md",
+          "size": 50540457
         }
       ]
     },
@@ -3205,7 +3278,7 @@
       "size": 35100,
       "permissions": [],
       "features": {},
-      "stars": 4,
+      "stars": 5,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794816467,
@@ -3285,8 +3358,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v8.7.6",
-      "versionCode": 1158,
+      "version": "v8.7.7",
+      "versionCode": 1166,
       "author": "Fanju",
       "description": "Android sing-box 透明代理模块，支持 eBPF、TUN、节点订阅和应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3296,28 +3369,20 @@
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1792055422,
-      "timestamp": 1797290810,
-      "size": 28835399,
+      "added": 1792071801,
+      "timestamp": 1797318000,
+      "size": 28829121,
       "permissions": [],
       "features": {},
-      "stars": 1548,
+      "stars": 1553,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1792055422,
+        "added": 1792071801,
         "source": "https://github.com/Fanju6/NetProxy-Releases",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1792055422,
-          "version": "v8.6.0",
-          "versionCode": 1085,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.6.0/netproxy-1085-v8.6.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.6.0.md",
-          "size": 27469621
-        },
         {
           "timestamp": 1792071801,
           "version": "v8.6.1",
@@ -3389,6 +3454,14 @@
           "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.6/netproxy-1158-v8.7.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.6.md",
           "size": 28835399
+        },
+        {
+          "timestamp": 1797318000,
+          "version": "v8.7.7",
+          "versionCode": 1166,
+          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.7/netproxy-1166-v8.7.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.7.md",
+          "size": 28829121
         }
       ]
     },
@@ -3416,7 +3489,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 838,
+      "stars": 840,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3466,7 +3539,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 888,
+      "stars": 895,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3584,8 +3657,8 @@
     {
       "id": "playintegrityfix",
       "name": "Play Integrity Fix",
-      "version": "v4.9-inject-s",
-      "versionCode": 490,
+      "version": "v4.10-inject-s",
+      "versionCode": 4100,
       "author": "KOWX712",
       "description": "Universal modular fix for Play Integrity on devices running Android 8-17",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/playintegrityfix/README.md",
@@ -3596,11 +3669,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c13b2850b0089151.jpg",
       "added": 1791813366,
-      "timestamp": 1792247008.718,
-      "size": 692511,
+      "timestamp": 1797400664,
+      "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4320,
+      "stars": 4326,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3624,6 +3697,14 @@
           "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.9-inject-s/PlayIntegrityFix_v4.9-inject-s.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/playintegrityfix/changelogs/v4.9-inject-s.md",
           "size": 692511
+        },
+        {
+          "timestamp": 1797400664,
+          "version": "v4.10-inject-s",
+          "versionCode": 4100,
+          "zipUrl": "https://github.com/KOWX712/PlayIntegrityFix/releases/download/v4.10-inject-s/PlayIntegrityFix_v4.10-inject-s.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/playintegrityfix/changelogs/v4.10-inject-s.md",
+          "size": 700760
         }
       ]
     },
@@ -3690,7 +3771,7 @@
       "size": 4852672,
       "permissions": [],
       "features": {},
-      "stars": 91,
+      "stars": 92,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -3780,7 +3861,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 206,
+      "stars": 209,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3820,7 +3901,7 @@
       "size": 156526,
       "permissions": [],
       "features": {},
-      "stars": 88,
+      "stars": 89,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796189649,
@@ -3931,7 +4012,7 @@
       "size": 13610975,
       "permissions": [],
       "features": {},
-      "stars": 63,
+      "stars": 65,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793627484,
@@ -4172,7 +4253,7 @@
       "size": 11109,
       "permissions": [],
       "features": {},
-      "stars": 4,
+      "stars": 5,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795266813,
@@ -4359,8 +4440,8 @@
     {
       "id": "SvcHub",
       "name": "SvcHub",
-      "version": "1.5.1",
-      "versionCode": 14,
+      "version": "1.5.2",
+      "versionCode": 15,
       "author": "LimpidMo",
       "description": "一个开机启动和保活 Termux 服务和二进制服务的管理模块，支持多种启停策略、二进制服务更新，并带有 WebUI 聚合管理",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/README.md",
@@ -4373,11 +4454,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791709999,
-      "timestamp": 1794964995.169,
-      "size": 155681,
+      "timestamp": 1797331311.368,
+      "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4441,6 +4522,14 @@
           "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.1/SvcHub-14-1.5.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.5.1.md",
           "size": 155681
+        },
+        {
+          "timestamp": 1797331293,
+          "version": "1.5.2",
+          "versionCode": 15,
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.2/SvcHub-15-1.5.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.5.2.md",
+          "size": 175529
         }
       ]
     },
@@ -4464,7 +4553,7 @@
       "size": 32979,
       "permissions": [],
       "features": {},
-      "stars": 10,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793870109,
@@ -4592,7 +4681,7 @@
       "size": 66742925,
       "permissions": [],
       "features": {},
-      "stars": 134,
+      "stars": 135,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4670,8 +4759,8 @@
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.18",
-      "versionCode": 101800,
+      "version": "v1.19",
+      "versionCode": 101900,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk, with port, keys, passwords and start behaviour all set from its WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/README.md",
@@ -4689,8 +4778,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1797025884,
-      "size": 2857582,
+      "timestamp": 1797335364.382,
+      "size": 2853416,
       "permissions": [],
       "features": {},
       "stars": 33,
@@ -4733,16 +4822,24 @@
           "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.18/VD-dropbear-v1.18.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.18.md",
           "size": 2857582
+        },
+        {
+          "timestamp": 1797335337,
+          "version": "v1.19",
+          "versionCode": 101900,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.19/VD-dropbear-v1.19.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.19.md",
+          "size": 2853416
         }
       ]
     },
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.18.1",
-      "versionCode": 101801,
+      "version": "v1.19.1",
+      "versionCode": 101901,
       "author": "VD171",
-      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device through root, with no internet access.",
+      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
       "support": "https://xdaforums.com/t/4803837",
       "license": "AGPL-3.0-or-later",
@@ -4759,11 +4856,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1797278247.973,
-      "size": 4973999,
+      "timestamp": 1797398866,
+      "size": 4983043,
       "permissions": [],
       "features": {},
-      "stars": 172,
+      "stars": 173,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4811,6 +4908,22 @@
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.18.1.md",
           "size": 4973999
+        },
+        {
+          "timestamp": 1797396167,
+          "version": "v1.19",
+          "versionCode": 101900,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.19.md",
+          "size": 4982972
+        },
+        {
+          "timestamp": 1797398866,
+          "version": "v1.19.1",
+          "versionCode": 101901,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.19.1.md",
+          "size": 4983043
         }
       ]
     },
@@ -4840,7 +4953,7 @@
       "size": 4155225,
       "permissions": [],
       "features": {},
-      "stars": 46,
+      "stars": 47,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -4964,7 +5077,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 67,
+      "stars": 68,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -4986,8 +5099,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10223",
-      "versionCode": 10223,
+      "version": "v0.7.0-10225",
+      "versionCode": 10225,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -4998,28 +5111,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1796709789,
-      "timestamp": 1797239913,
-      "size": 4387727,
+      "added": 1796715593,
+      "timestamp": 1797298924,
+      "size": 4403270,
       "permissions": [],
       "features": {},
-      "stars": 206,
+      "stars": 208,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796709789,
+        "added": 1796715593,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796709789,
-          "version": "v0.5.1-10175",
-          "versionCode": 10175,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10175.md",
-          "size": 4501498
-        },
         {
           "timestamp": 1796715593,
           "version": "v0.5.1-10176",
@@ -5091,6 +5196,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49251985500/YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10223.md",
           "size": 4387727
+        },
+        {
+          "timestamp": 1797298924,
+          "version": "v0.7.0-10225",
+          "versionCode": 10225,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49439903309/YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10225.md",
+          "size": 4403270
         }
       ]
     },
@@ -5116,7 +5229,7 @@
       "size": 7498266,
       "permissions": [],
       "features": {},
-      "stars": 50,
+      "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796030840,
@@ -5340,7 +5453,7 @@
       "size": 7966612,
       "permissions": [],
       "features": {},
-      "stars": 136,
+      "stars": 135,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,

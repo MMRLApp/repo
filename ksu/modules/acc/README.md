@@ -5,7 +5,7 @@
 
 # Advanced Charging Controller (ACC) with WebUI
 
-[![](/assets/ef759488250a47dc.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/8374bc1a5e7d7e0e.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/4bb954e4fad43439.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/7ec80e230e37c17e.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/65e79d677cc1bb45.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/9566eb9cb432ba5a.svg)](https://crowdin.com/project/acc-with-webui)
+[![](/assets/ef759488250a47dc.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/8374bc1a5e7d7e0e.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/4bb954e4fad43439.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/7ec80e230e37c17e.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/9a97d5292d46d317.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/9566eb9cb432ba5a.svg)](https://crowdin.com/project/acc-with-webui)
 
 Important
 

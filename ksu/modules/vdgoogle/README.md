@@ -3,7 +3,7 @@
   ![](/assets/9282de0691661771.png)
 
   [![](/assets/c460a1edf7c71c59.svg)](https://github.com/VD171/VD-Google/releases/latest)
-  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/LICENSE)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/LICENSE)
   [![](/assets/a24eba5bf685ee07.svg)](https://github.com/VD171/VD-Google/releases)
   [![](/assets/cfb93aa7c34f8628.svg)](https://github.com/VD171/VD-Google/stargazers)
 
@@ -18,10 +18,10 @@
   [Privacy](https://github.com/VD171/VD-Google/wiki/PRIVACY) ·
   [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) ·
   [File structure](https://github.com/VD171/VD-Google/wiki/FILE-STRUCTURE) ·
-  [Changelog](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CHANGELOG.md) ·
+  [Changelog](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/CHANGELOG.md) ·
   [XDA thread](https://xdaforums.com/t/VD-Google.4803837/)
 
-**Languages:** English · [العربية](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ar.md) · [Čeština](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.de.md) · [Español](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.es.md) · [فارسی](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.fa.md) · [Français](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.id.md) · [Italiano](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.it.md) · [日本語](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ja.md) · [한국어](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.nl.md) · [Polski](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.pl.md) · [Português](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.pt.md) · [Русский](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.ru.md) · [Svenska](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.sv.md) · [ไทย](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.th.md) · [Türkçe](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.tr.md) · [Українська](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.vi.md) · [中文](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.ar.md) · [Čeština](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.de.md) · [Español](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.es.md) · [فارسی](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.fa.md) · [Français](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.id.md) · [Italiano](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.it.md) · [日本語](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.ja.md) · [한국어](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.nl.md) · [Polski](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.pl.md) · [Português](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.pt.md) · [Русский](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.ru.md) · [Svenska](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.sv.md) · [ไทย](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.th.md) · [Türkçe](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.tr.md) · [Українська](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.vi.md) · [中文](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/README.zh.md)
 
   ![](/assets/306810362128b7fa.png)
   ![](/assets/dc57f59a0cc3228f.png)
@@ -77,11 +77,11 @@ All times are shown in your device's current timezone, and the timezone is alway
 
 ## AI agents
 
-VD Google writes a single JSON **export**: a structured, machine-readable snapshot of what Google records on your device about RCS, Wallet and Play Integrity, with no personal data in it. An agent auditing a device reads that one file instead of scraping several Google apps and databases by hand. The App and the WebUI produce the exact same schema, and generating the export never touches the network. See [docs/AI-AGENTS.md](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/docs/AI-AGENTS.md).
+VD Google writes a single JSON **export**: a structured, machine-readable snapshot of what Google records on your device about RCS, Wallet and Play Integrity, with no personal data in it. An agent auditing a device reads that one file instead of scraping several Google apps and databases by hand. The App and the WebUI produce the exact same schema, and generating the export never touches the network. See [docs/AI-AGENTS.md](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/docs/AI-AGENTS.md).
 
 ## Build
 
-Always release, never debug. The Android app builds from `VDGoogle/` with `./gradlew assembleRelease`, the WebUI module is packaged with `webui/package.sh`. The only native binary is `sqlite3`, fetched from the Termux repository with its library closure and recorded with its SHA-256. See [Contributing](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CONTRIBUTING.md), [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) and the [wiki](https://github.com/VD171/VD-Google/wiki).
+Always release, never debug. The Android app builds from `VDGoogle/` with `./gradlew assembleRelease`, the WebUI module is packaged with `webui/package.sh`. The only native binary is `sqlite3`, fetched from the Termux repository with its library closure and recorded with its SHA-256. See [Contributing](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/CONTRIBUTING.md), [Bundled binaries](https://github.com/VD171/VD-Google/wiki/BINARIES) and the [wiki](https://github.com/VD171/VD-Google/wiki).
 
 ## Incremental updates (VDLU)
 
@@ -107,7 +107,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **[Contributing](https://github.com/VD171/VD-Google/wiki/CONTRIBUTING)** and **[Security](https://github.com/VD171/VD-Google/wiki/SECURITY)**.
 
-- **[Changelog](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-Google/wiki/CODE_OF_CONDUCT)**.
+- **[Changelog](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/CHANGELOG.md)** and **[Code of Conduct](https://github.com/VD171/VD-Google/wiki/CODE_OF_CONDUCT)**.
 
 ## See also
 
@@ -143,7 +143,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f88e9cd6888a918ec0b88895d6959d)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#4731236937352e317f07372a692a22)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
@@ -153,7 +153,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 ## License
 
-**GNU AGPL-3.0-or-later**. See [LICENSE](https://github.com/VD171/VD-Google/blob/9e789ceaf212566aca2aa6fe05f81c7dfd9ae7c6/LICENSE). Copyleft, including the network clause: anyone who runs a modified version (even as a service) must offer its source. Chosen deliberately to keep forks open.
+**GNU AGPL-3.0-or-later**. See [LICENSE](https://github.com/VD171/VD-Google/blob/f5f4d56501b8b602e51a52d4fd3f68c6d5463b3e/LICENSE). Copyleft, including the network clause: anyone who runs a modified version (even as a service) must offer its source. Chosen deliberately to keep forks open.
 
 ## Trademarks
 

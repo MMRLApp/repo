@@ -2,7 +2,7 @@
 
 # SvcHub
 
-  [中文](https://github.com/LimpidMo/SvcHub/blob/a3a0be4cf2621730451d38bd7e59ece339293956/README.md) | [English](https://github.com/LimpidMo/SvcHub/blob/a3a0be4cf2621730451d38bd7e59ece339293956/README.en.md) 
+  中文 | [English](https://github.com/LimpidMo/SvcHub/blob/11f7e9c590f849bb51a9f72fafc868665126c5b2/README.en.md) 
   
     **一个 Termux / 二进制服务启动、保活和更新的管理模块，支持多种启停策略，WebUI 聚合管理**
   
@@ -21,13 +21,13 @@
       ![](/assets/ac0c2431c7f05b4d.svg)
     ](https://github.com/LimpidMo/SvcHub/blob/master/LICENSE)
     [
-      ![](/assets/7859743cb3e20f62.svg)
+      ![](/assets/8295833cedab7f9a.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/c47065f115cda15e.svg)
+      ![](/assets/418b4fe7d82c8ed9.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/d74985cf1904cc91.svg)
+      ![](/assets/480e6b114f0f30f5.svg)
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
@@ -45,21 +45,21 @@
 服务配置
 功能设置
 
-![](/assets/3c84288e590ce6fa.png)
-![](/assets/b576031b33ba63d0.png)
-![](/assets/f86764cce425410c.png)
+![](/assets/94c580b56d04443c.png)
+![](/assets/04acd90c74566792.png)
+![](/assets/faf057f9fd4a8274.png)
 
-启停功能
+启停策略
 二进制更新
-服务日志
+配置编辑
 
-![](/assets/b72ac713a90d7caf.png)
-![](/assets/2ca8e41a2740124e.png)
-![](/assets/a011cc5595767b97.png)
+![](/assets/62bff8faf5dd4caa.png)
+![](/assets/8726f39af5ab0c0d.png)
+![](/assets/c442147f64844298.png)
 
 ## 核心功能
 
-- **WebUI**：中英双语界面，统一管理服务启停、配置管理、查看服务日志及占用；网页访问支持 PWA 安装
+- **WebUI**：中英双语界面，统一管理服务启停、配置管理及文件编辑、查看服务日志及占用；网页访问支持 PWA 安装至桌面
 
 - **两类服务**：支持 **Termux 服务** 与 **二进制服务** 的启动配置及收尾命令管理。Termux 服务无需软件挂后台，可以 root 执行
 
@@ -81,17 +81,9 @@
 
 - 在 KernelSU 或 APatch 等管理器 → 模块 → 点击打开 SvcHub → 进入 WebUI
 
+- 添加服务项，编辑配置并启动
+
 Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:5555`，默认密码 `admin`，首次登录强制修改。KernelSU / APatch 默认关闭外部访问，改密后在管理器内开启
-
-## 注意事项
-
-- 请自行确认服务以及命令的安全性，再放到模块中应用和执行，自行对操作和处理结果负责
-
-- Termux 服务依赖已安装的 Termux 应用并下载`pkg install`对应软件包，二进制服务自行从可信渠道下载使用，并赋权（`chmod +x`）使用。
-
-- 所有脚本为 POSIX sh，兼容 Android `/system/bin/sh`
-
-- 玩机有风险，请自行备份数据。代码全公开，请自行检阅后按需刷入
 
 ## 项目文档
 
@@ -121,8 +113,18 @@ Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；
 
 - [模块构建](https://limpidmo.github.io/SvcHub/dev/build) — 打包与校验流程
 
+## 注意事项
+
+- 请自行确认服务以及命令的安全性，再放到模块中应用和执行，自行对操作和处理结果负责
+
+- Termux 服务依赖已安装的 Termux 应用并下载`pkg install`对应软件包，二进制服务自行从可信渠道下载使用，并赋权（`chmod +x`）使用。
+
+- 所有脚本为 POSIX sh，兼容 Android `/system/bin/sh`
+
+- 玩机有风险，请自行备份数据。代码全公开，请自行检阅后按需刷入
+
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/a3a0be4cf2621730451d38bd7e59ece339293956/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/11f7e9c590f849bb51a9f72fafc868665126c5b2/LICENSE)
 
 Copyright (C) 2026 LimpidMo
