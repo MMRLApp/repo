@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797408758.721
+    "timestamp": 1797453018.327
   },
   "modules": [
     {
@@ -289,8 +289,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.21",
-      "versionCode": 22,
+      "version": "v0.1.22",
+      "versionCode": 23,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -303,11 +303,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1797388395,
-      "size": 23873938,
+      "timestamp": 1797437943,
+      "size": 23880126,
       "permissions": [],
       "features": {},
-      "stars": 46,
+      "stars": 50,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -363,6 +363,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.21/adblocker-v0.1.21.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.21.md",
           "size": 23873938
+        },
+        {
+          "timestamp": 1797437943,
+          "version": "v0.1.22",
+          "versionCode": 23,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.22/adblocker-v0.1.22.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.22.md",
+          "size": 23880126
         }
       ]
     },
@@ -651,7 +659,7 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1796073623,
-      "timestamp": 1797396190.524,
+      "timestamp": 1797442813.172,
       "size": 10250861,
       "permissions": [],
       "features": {},
@@ -974,7 +982,7 @@
       "size": 3533818,
       "permissions": [],
       "features": {},
-      "stars": 33,
+      "stars": 37,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1148,7 +1156,7 @@
       "size": 141595,
       "permissions": [],
       "features": {},
-      "stars": 22,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794480507,
@@ -1222,7 +1230,7 @@
       "size": 12276455,
       "permissions": [],
       "features": {},
-      "stars": 452,
+      "stars": 453,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1398,7 +1406,7 @@
       "size": 3455977,
       "permissions": [],
       "features": {},
-      "stars": 45,
+      "stars": 46,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -2140,11 +2148,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796014709,
-      "timestamp": 1797383924.88,
+      "timestamp": 1797436118.978,
       "size": 919483,
       "permissions": [],
       "features": {},
-      "stars": 73,
+      "stars": 75,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796014709,
@@ -2729,7 +2737,7 @@
       "size": 668508,
       "permissions": [],
       "features": {},
-      "stars": 35,
+      "stars": 36,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -2785,7 +2793,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 675,
+      "stars": 677,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2851,7 +2859,7 @@
       "size": 3447,
       "permissions": [],
       "features": {},
-      "stars": 99,
+      "stars": 100,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -2937,8 +2945,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.14",
-      "versionCode": 10632,
+      "version": "v1.9.15",
+      "versionCode": 10633,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -2951,28 +2959,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1796206324,
-      "timestamp": 1797198484.678,
-      "size": 52940264,
+      "added": 1796310301,
+      "timestamp": 1797447883.181,
+      "size": 52943227,
       "permissions": [],
       "features": {},
-      "stars": 251,
+      "stars": 252,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796206324,
+        "added": 1796310301,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796206324,
-          "version": "v1.9.5",
-          "versionCode": 10623,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.5/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.5.md",
-          "size": 61599725
-        },
         {
           "timestamp": 1796310301,
           "version": "v1.9.6",
@@ -3044,6 +3044,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.14/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.14.md",
           "size": 52940264
+        },
+        {
+          "timestamp": 1797447763,
+          "version": "v1.9.15",
+          "versionCode": 10633,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.15/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.15.md",
+          "size": 52943227
         }
       ]
     },
@@ -3358,8 +3366,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v8.7.7",
-      "versionCode": 1166,
+      "version": "v8.8.0",
+      "versionCode": 1175,
       "author": "Fanju",
       "description": "Android sing-box 透明代理模块，支持 eBPF、TUN、节点订阅和应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3369,28 +3377,20 @@
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1792071801,
-      "timestamp": 1797318000,
-      "size": 28829121,
+      "added": 1792989596,
+      "timestamp": 1797420898.169,
+      "size": 18554531,
       "permissions": [],
       "features": {},
       "stars": 1553,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1792071801,
+        "added": 1792989596,
         "source": "https://github.com/Fanju6/NetProxy-Releases",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1792071801,
-          "version": "v8.6.1",
-          "versionCode": 1088,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.6.1/netproxy-1088-v8.6.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.6.1.md",
-          "size": 27469893
-        },
         {
           "timestamp": 1792989596,
           "version": "v8.6.2",
@@ -3462,6 +3462,14 @@
           "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.7/netproxy-1166-v8.7.7.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.7.md",
           "size": 28829121
+        },
+        {
+          "timestamp": 1797420878,
+          "version": "v8.8.0",
+          "versionCode": 1175,
+          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.8.0/netproxy-1175-v8.8.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.8.0.md",
+          "size": 18554531
         }
       ]
     },
@@ -3489,7 +3497,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 840,
+      "stars": 846,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3603,7 +3611,7 @@
       "size": 171816,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -3771,7 +3779,7 @@
       "size": 4852672,
       "permissions": [],
       "features": {},
-      "stars": 92,
+      "stars": 94,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -3901,7 +3909,7 @@
       "size": 156526,
       "permissions": [],
       "features": {},
-      "stars": 89,
+      "stars": 90,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796189649,
@@ -3975,20 +3983,20 @@
           "size": 153338
         },
         {
-          "timestamp": 1797287497,
-          "version": "v0.4.7-canary-a9be55e",
-          "versionCode": 1799954791,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.7-canary-a9be55e-b180/rkp-mfr-auto-canary-v0.4.7-a9be55e.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.7-canary-a9be55e.md",
-          "size": 156535
-        },
-        {
           "timestamp": 1797289080,
           "version": "v0.4.7",
           "versionCode": 1799954817,
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.7/rkp-mfr-auto-v0.4.7.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.7.md",
           "size": 156526
+        },
+        {
+          "timestamp": 1797452627,
+          "version": "v0.4.8-canary-edcdabc",
+          "versionCode": 1799957543,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.8-canary-edcdabc-b182/rkp-mfr-auto-canary-v0.4.8-edcdabc.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.8-canary-edcdabc.md",
+          "size": 159416
         }
       ]
     },
@@ -4275,8 +4283,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.27.2",
-      "versionCode": 2702,
+      "version": "v0.28.1",
+      "versionCode": 2801,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4286,36 +4294,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1796948346,
-      "timestamp": 1797232137.108,
-      "size": 6310672,
+      "added": 1797018156,
+      "timestamp": 1797448521,
+      "size": 6310853,
       "permissions": [],
       "features": {},
       "stars": 18,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796948346,
+        "added": 1797018156,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796948346,
-          "version": "v0.21.0",
-          "versionCode": 2100,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.21.0.md",
-          "size": 2458744
-        },
-        {
-          "timestamp": 1796957649,
-          "version": "v0.21.1",
-          "versionCode": 2101,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.21.1/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.21.1.md",
-          "size": 2493669
-        },
         {
           "timestamp": 1797018156,
           "version": "v0.22.0",
@@ -4379,6 +4371,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.27.2.md",
           "size": 6310672
+        },
+        {
+          "timestamp": 1797447445,
+          "version": "v0.28.0",
+          "versionCode": 2800,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.0/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.28.0.md",
+          "size": 6310878
+        },
+        {
+          "timestamp": 1797448521,
+          "version": "v0.28.1",
+          "versionCode": 2801,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.1/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.28.1.md",
+          "size": 6310853
         }
       ]
     },
@@ -4458,7 +4466,7 @@
       "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 44,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4836,8 +4844,8 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.19.1",
-      "versionCode": 101901,
+      "version": "v1.19.2",
+      "versionCode": 101902,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
@@ -4856,11 +4864,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1797398866,
+      "timestamp": 1797431573,
       "size": 4983043,
       "permissions": [],
       "features": {},
-      "stars": 173,
+      "stars": 175,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4923,6 +4931,14 @@
           "versionCode": 101901,
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.19.1.md",
+          "size": 4983043
+        },
+        {
+          "timestamp": 1797431573,
+          "version": "v1.19.2",
+          "versionCode": 101902,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.2/VDGoogle-WebUI-v1.19.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.19.2.md",
           "size": 4983043
         }
       ]
@@ -5210,8 +5226,8 @@
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.242 (242-16365fb-release)",
-      "versionCode": 242,
+      "version": "1.243 (243-f6a23c0-release)",
+      "versionCode": 243,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -5224,28 +5240,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796030840,
-      "timestamp": 1797157057,
-      "size": 7498266,
+      "added": 1796032372,
+      "timestamp": 1797443248,
+      "size": 12117213,
       "permissions": [],
       "features": {},
       "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796030840,
+        "added": 1796032372,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796030840,
-          "version": "1.233 (233-5338294-release)",
-          "versionCode": 233,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v233-5338294/FuseHide-1.233_233-5338294-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.233__233-5338294-release_.md",
-          "size": 7969306
-        },
         {
           "timestamp": 1796032372,
           "version": "1.234 (234-c215bff-release)",
@@ -5317,14 +5325,22 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v242-16365fb/FuseHide-1.242_242-16365fb-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.242__242-16365fb-release_.md",
           "size": 7498266
+        },
+        {
+          "timestamp": 1797443248,
+          "version": "1.243 (243-f6a23c0-release)",
+          "versionCode": 243,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v243-f6a23c0/FuseHide-1.243_243-f6a23c0-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.243__243-f6a23c0-release_.md",
+          "size": 12117213
         }
       ]
     },
     {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (607-d550a7b-release)",
-      "versionCode": 607,
+      "version": "v13.5.4.3 (608-17b6f49-release)",
+      "versionCode": 608,
       "author": "XiaoTong, RikkaW, Sui Contributors",
       "description": "Fork by XiaoTong. Modern super user interface implementation on Android.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/README.md",
@@ -5338,28 +5354,20 @@
         "sui",
         "zygisk"
       ],
-      "added": 1795954124,
-      "timestamp": 1797209029,
-      "size": 1632526,
+      "added": 1796004895,
+      "timestamp": 1797441103,
+      "size": 1632531,
       "permissions": [],
       "features": {},
-      "stars": 27,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795954124,
+        "added": 1796004895,
         "source": "https://github.com/XiaoTong6666/zygisk-sui",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795954124,
-          "version": "v13.5.4.3 (596-dfbb97c-release)",
-          "versionCode": 596,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__596-dfbb97c-release_.md",
-          "size": 1608430
-        },
         {
           "timestamp": 1796004895,
           "version": "v13.5.4.3 (597-0a9f053-release)",
@@ -5431,6 +5439,14 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v607-d550a7b/Sui-v13.5.4.3_607-d550a7b-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__607-d550a7b-release_.md",
           "size": 1632526
+        },
+        {
+          "timestamp": 1797441103,
+          "version": "v13.5.4.3 (608-17b6f49-release)",
+          "versionCode": 608,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v608-17b6f49/Sui-v13.5.4.3_608-17b6f49-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__608-17b6f49-release_.md",
+          "size": 1632531
         }
       ]
     },
