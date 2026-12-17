@@ -2,8 +2,8 @@
 
 # Magisk NetBird
 
-  ![](/assets/8830fbdda92dda08.svg)
-  ![](/assets/afc575508f32f637.svg)
+  ![](/assets/a7cfb7cc41e13790.svg)
+  ![](/assets/e08ed8fbc11d54c5.svg)
   ![](/assets/b42c523423396425.svg)
   ![](/assets/5ff0bf7bd2110a0c.svg)
   ![](/assets/395bf05a1447717a.svg)

@@ -2,9 +2,9 @@
 
 English · [简体中文](https://github.com/PEMessage/tailscale-bindhosts/blob/4799494b910c78566bc8ef24457cb9967d3852fe/README.zh.md)
 
-  [![](/assets/d0cfa1b5ff8e73eb.svg)](https://github.com/PEMessage/tailscale-bindhosts)
+  [![](/assets/d050463377290830.svg)](https://github.com/PEMessage/tailscale-bindhosts)
   [![](/assets/84dcceac893df761.svg)](https://github.com/PEMessage/tailscale-bindhosts/commits/main)
-  [![](/assets/3d497ad6b52ea9b0.svg)](https://github.com/PEMessage/tailscale-bindhosts/releases)
+  [![](/assets/274e3c7ef59715f7.svg)](https://github.com/PEMessage/tailscale-bindhosts/releases)
   ![](/assets/f9a41ff9760b05cb.svg)
   [![](/assets/9c382a5a73fdd558.svg)](https://github.com/bindhosts/bindhosts)
 
