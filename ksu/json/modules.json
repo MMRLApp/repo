@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797508779.734
+    "timestamp": 1797529365.111
   },
   "modules": [
     {
@@ -658,8 +658,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.0",
-      "versionCode": 18,
+      "version": "v0.7.1",
+      "versionCode": 19,
       "author": "Mercury Li",
       "description": "Records which apps access shared files or request device identifiers and other private data. Jail lets you isolate selected apps and control what they can access.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/README.md",
@@ -667,11 +667,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1796073623,
-      "timestamp": 1797474579.664,
-      "size": 11363813,
+      "timestamp": 1797525349,
+      "size": 11385509,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -719,6 +719,14 @@
           "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.0/big_brother-v0.7.0.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.7.0.md",
           "size": 11363813
+        },
+        {
+          "timestamp": 1797525349,
+          "version": "v0.7.1",
+          "versionCode": 19,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.1/big_brother-v0.7.1.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.7.1.md",
+          "size": 11385509
         }
       ]
     },
@@ -2164,11 +2172,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796014709,
-      "timestamp": 1797436118.978,
+      "timestamp": 1797511245.184,
       "size": 919483,
       "permissions": [],
       "features": {},
-      "stars": 75,
+      "stars": 76,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796014709,
@@ -2809,7 +2817,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 677,
+      "stars": 678,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2855,8 +2863,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v7.1",
-      "versionCode": 239,
+      "version": "v7.1.2",
+      "versionCode": 243,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -2871,8 +2879,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1797210678,
-      "size": 3447,
+      "timestamp": 1797521428,
+      "size": 3452,
       "permissions": [],
       "features": {},
       "stars": 100,
@@ -2949,12 +2957,12 @@
           "size": 3446
         },
         {
-          "timestamp": 1797210678,
-          "version": "v7.1",
-          "versionCode": 239,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1/magic_v2ray-v7.1-stub.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.md",
-          "size": 3447
+          "timestamp": 1797521428,
+          "version": "v7.1.2",
+          "versionCode": 243,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1.2/magic_v2ray-v7.1.2-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.2.md",
+          "size": 3452
         }
       ]
     },
@@ -3237,7 +3245,7 @@
       "size": 3384620,
       "permissions": [],
       "features": {},
-      "stars": 17,
+      "stars": 18,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -3382,8 +3390,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v8.9.0",
-      "versionCode": 1192,
+      "version": "v8.9.1",
+      "versionCode": 1199,
       "author": "Fanju",
       "description": "Android sing-box 透明代理模块，支持 eBPF、TUN、节点订阅和应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3393,28 +3401,20 @@
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1794472868,
-      "timestamp": 1797488409,
-      "size": 18427369,
+      "added": 1795069312,
+      "timestamp": 1797526658,
+      "size": 18431465,
       "permissions": [],
       "features": {},
-      "stars": 1560,
+      "stars": 1559,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794472868,
+        "added": 1795069312,
         "source": "https://github.com/Fanju6/NetProxy-Releases",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1794472868,
-          "version": "v8.7.0",
-          "versionCode": 1100,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.0/netproxy-1100-v8.7.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.0.md",
-          "size": 27525137
-        },
         {
           "timestamp": 1795069312,
           "version": "v8.7.1",
@@ -3486,6 +3486,14 @@
           "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.0/netproxy-1192-v8.9.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.0.md",
           "size": 18427369
+        },
+        {
+          "timestamp": 1797526658,
+          "version": "v8.9.1",
+          "versionCode": 1199,
+          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.1/netproxy-1199-v8.9.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.1.md",
+          "size": 18431465
         }
       ]
     },
@@ -3513,7 +3521,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 846,
+      "stars": 852,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3795,7 +3803,7 @@
       "size": 4852672,
       "permissions": [],
       "features": {},
-      "stars": 94,
+      "stars": 95,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -4482,7 +4490,7 @@
       "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 44,
+      "stars": 47,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4682,8 +4690,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.26.1",
-      "versionCode": 102601,
+      "version": "v1.27",
+      "versionCode": 102700,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -4701,11 +4709,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
       "added": 1796148584,
-      "timestamp": 1797282158,
-      "size": 66742925,
+      "timestamp": 1797525779.697,
+      "size": 66793718,
       "permissions": [],
       "features": {},
-      "stars": 136,
+      "stars": 137,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4777,6 +4785,14 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.26.1.md",
           "size": 66742925
+        },
+        {
+          "timestamp": 1797525778,
+          "version": "v1.27",
+          "versionCode": 102700,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.27.md",
+          "size": 66793718
         }
       ]
     },
@@ -4860,8 +4876,8 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.19.2",
-      "versionCode": 101902,
+      "version": "v1.20",
+      "versionCode": 102000,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
@@ -4880,11 +4896,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1797431573,
-      "size": 4983043,
+      "timestamp": 1797511370,
+      "size": 4991563,
       "permissions": [],
       "features": {},
-      "stars": 175,
+      "stars": 177,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -4956,6 +4972,14 @@
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.2/VDGoogle-WebUI-v1.19.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.19.2.md",
           "size": 4983043
+        },
+        {
+          "timestamp": 1797511370,
+          "version": "v1.20",
+          "versionCode": 102000,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.20/VDGoogle-WebUI-v1.20.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.20.md",
+          "size": 4991563
         }
       ]
     },
@@ -5109,7 +5133,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 68,
+      "stars": 69,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -5485,7 +5509,7 @@
       "size": 7966612,
       "permissions": [],
       "features": {},
-      "stars": 135,
+      "stars": 137,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
