@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797594134.745
+    "timestamp": 1797613189.205
   },
   "modules": [
     {
@@ -636,7 +636,7 @@
       "size": 9981861,
       "permissions": [],
       "features": {},
-      "stars": 159,
+      "stars": 160,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -831,7 +831,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 90,
+      "stars": 91,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -2157,8 +2157,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.6.0",
-      "versionCode": 260,
+      "version": "v2.6.1",
+      "versionCode": 261,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -2171,28 +2171,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1796014709,
-      "timestamp": 1797593257.805,
-      "size": 919483,
+      "added": 1796087692,
+      "timestamp": 1797596302,
+      "size": 950499,
       "permissions": [],
       "features": {},
       "stars": 77,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796014709,
+        "added": 1796087692,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796014709,
-          "version": "v2.5.0",
-          "versionCode": 250,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.0.md",
-          "size": 444000
-        },
         {
           "timestamp": 1796087692,
           "version": "v2.5.2",
@@ -2264,6 +2256,14 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.6.0.md",
           "size": 919483
+        },
+        {
+          "timestamp": 1797596302,
+          "version": "v2.6.1",
+          "versionCode": 261,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.6.1.md",
+          "size": 950499
         }
       ]
     },
@@ -2863,8 +2863,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v7.1.3",
-      "versionCode": 245,
+      "version": "v7.1.4",
+      "versionCode": 247,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -2879,8 +2879,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1797565275,
-      "size": 3450,
+      "timestamp": 1797606318,
+      "size": 3449,
       "permissions": [],
       "features": {},
       "stars": 100,
@@ -2957,12 +2957,12 @@
           "size": 3446
         },
         {
-          "timestamp": 1797565275,
-          "version": "v7.1.3",
-          "versionCode": 245,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1.3/magic_v2ray-v7.1.3-stub.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.3.md",
-          "size": 3450
+          "timestamp": 1797606318,
+          "version": "v7.1.4",
+          "versionCode": 247,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1.4/magic_v2ray-v7.1.4-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.4.md",
+          "size": 3449
         }
       ]
     },
@@ -3811,7 +3811,7 @@
       "size": 4852672,
       "permissions": [],
       "features": {},
-      "stars": 95,
+      "stars": 96,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -4161,7 +4161,7 @@
       "size": 1212709,
       "permissions": [],
       "features": {},
-      "stars": 50,
+      "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658,
@@ -4498,7 +4498,7 @@
       "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 47,
+      "stars": 48,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4721,7 +4721,7 @@
       "size": 66793718,
       "permissions": [],
       "features": {},
-      "stars": 137,
+      "stars": 138,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -5293,7 +5293,7 @@
       "size": 12117213,
       "permissions": [],
       "features": {},
-      "stars": 51,
+      "stars": 52,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796032372,
@@ -5385,6 +5385,53 @@
       ]
     },
     {
+      "id": "zygisk_lsposed",
+      "name": "LSPosed",
+      "version": "v2.2.3 (7982)",
+      "versionCode": 7982,
+      "author": "LSPosed Developers",
+      "description": "A Zygisk module providing an ART hooking framework powered by LSPlant, supporting Modern Xposed API (libxposed) and legacy Xposed API.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/README.md",
+      "support": "https://github.com/LSPosed/LSPosed/issues",
+      "license": "Proprietary",
+      "categories": [
+        "xposed",
+        "zygisk"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/5306fa844a0aec2e.png",
+      "added": 1797593400,
+      "timestamp": 1797601997,
+      "size": 6155062,
+      "permissions": [],
+      "features": {},
+      "stars": 26076,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1797593400,
+        "source": "https://github.com/LSPosed/LSPosed",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1797593400,
+          "version": "v2.2.2 (7982)",
+          "versionCode": 7982,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7982/LSPosed-v2.2.2-7982-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.2__7982_.md",
+          "size": 6156331
+        },
+        {
+          "timestamp": 1797601997,
+          "version": "v2.2.3 (7982)",
+          "versionCode": 7982,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7982_.md",
+          "size": 6155062
+        }
+      ]
+    },
+    {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
       "version": "v13.5.4.3 (608-17b6f49-release)",
@@ -5402,7 +5449,7 @@
         "sui",
         "zygisk"
       ],
-      "added": 1796004895,
+      "added": 1797050960,
       "timestamp": 1797441103,
       "size": 1632531,
       "permissions": [],
@@ -5410,20 +5457,12 @@
       "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796004895,
+        "added": 1797050960,
         "source": "https://github.com/XiaoTong6666/zygisk-sui",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796004895,
-          "version": "v13.5.4.3 (597-0a9f053-release)",
-          "versionCode": 597,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v597-0a9f053/Sui-v13.5.4.3_597-0a9f053-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__597-0a9f053-release_.md",
-          "size": 1608662
-        },
         {
           "timestamp": 1797050960,
           "version": "v13.5.4.3 (599-953efa3-release)",
@@ -5541,6 +5580,43 @@
           "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.1.0__540-3f420d5-release_.md",
           "size": 7966612
+        }
+      ]
+    },
+    {
+      "id": "zygisksu",
+      "name": "Zygisk Next",
+      "version": "1.5.3 (880-22a1bf5-release)",
+      "versionCode": 880,
+      "author": "5ec1cff, Nullptr, Aviraxp, LSPosed Developers",
+      "description": "Standalone implementation of Zygisk",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/README.md",
+      "support": "https://github.com/Dr-TSNG/ZygiskNext/issues",
+      "categories": [
+        "zygisk",
+        "zygisk-next"
+      ],
+      "added": 1794069131,
+      "timestamp": 1794196129.487,
+      "size": 6638473,
+      "permissions": [],
+      "features": {},
+      "stars": 11559,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1794069131,
+        "source": "https://github.com/Dr-TSNG/ZygiskNext",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1794069131,
+          "version": "1.5.3 (880-22a1bf5-release)",
+          "versionCode": 880,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__880-22a1bf5-release_.md",
+          "size": 6638473
         }
       ]
     }

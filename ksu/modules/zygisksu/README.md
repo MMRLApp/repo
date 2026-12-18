@@ -26,11 +26,11 @@ You can contribute to translations for the WebUI via making pull requests to the
 
 ## Zygisk Next API
 
-Zygisk Next provides an API for injecting into init-oriented processes. See [zygisk_next_api.h](https://github.com/LSPosed/ZygiskNext/blob/db994f8caebd440eedd02beab38ca62f3d1f8a2a/zygisk_next_api.h) for more information.
+Zygisk Next provides an API for injecting into init-oriented processes. See [zygisk_next_api.h](https://github.com/Dr-TSNG/ZygiskNext/blob/a638ed1d6a60f8cd732b07223a95fcadf7ec09f2/zygisk_next_api.h) for more information.
 
 Example usage can be found in [ZygiskNextModuleSample](https://github.com/5ec1cff/ZygiskNextModuleSample).
 
-Zygisk Next also supports application callbacks for HyperOS Rust Runtime, which are documented in [docs/hyos_runtime.md](https://github.com/LSPosed/ZygiskNext/blob/db994f8caebd440eedd02beab38ca62f3d1f8a2a/docs/hyos_runtime.md). This is a native-only API and does not provide ART or JNI compatibility to regular Zygisk modules.
+Zygisk Next also supports application callbacks for HyperOS Rust Runtime, which are documented in [docs/hyos_runtime.md](https://github.com/Dr-TSNG/ZygiskNext/blob/a638ed1d6a60f8cd732b07223a95fcadf7ec09f2/docs/hyos_runtime.md). This is a native-only API and does not provide ART or JNI compatibility to regular Zygisk modules.
 
 ## Copyright Notice
 
