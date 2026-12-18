@@ -2,9 +2,12 @@
 
 # SvcHub
 
-  中文 | [English](https://github.com/LimpidMo/SvcHub/blob/11f7e9c590f849bb51a9f72fafc868665126c5b2/README.en.md) 
   
-    **一个 Termux / 二进制服务启动、保活和更新的管理模块，支持多种启停策略，WebUI 聚合管理**
+    **把手机变成小 “NAS” ，无容器裸核运行服务，开机自启、保活、更新一站式搞定**
+  
+
+  
+    **初衷就是为了聚合运行一些服务，省得一个服务装一个模块，统一管理服务。若你觉得好用，欢迎给仓库来个 Star ⭐~**
   
 
   
@@ -31,12 +34,9 @@
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
+     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/122663b75903cbb5328d61563b2a06b80eabd995/README.en.md) 
   
     在线文档：[limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)
-  
-
-  
-    **初衷就是为了聚合运行一些服务，省得一个服务装一个模块，统一管理服务。若你觉得好用，欢迎给仓库来个 Star ⭐~**
   
 
 ## 界面概览
@@ -69,7 +69,9 @@
 
 - **更新服务**：支持来源于 GitHub 仓库的二进制文件更新，可按每小时/天/周检查版本，可开启自动更新，替换失败自动回滚
 
-注：本模块默认不开启唤醒锁，如需减少锁屏 Doze 或 CPU 休眠的对巡检、更新检查等的影响，可在「基本设置」开启唤醒锁
+Tip
+
+本模块默认不开启唤醒锁，如需减少锁屏 Doze 或 CPU 休眠的对巡检、更新检查等的影响，可在「基本设置」开启唤醒锁
 
 ## 快速开始
 
@@ -83,7 +85,9 @@
 
 - 添加服务项，编辑配置并启动
 
-Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:5555`，默认密码 `admin`，首次登录强制修改。KernelSU / APatch 默认关闭外部访问，改密后在管理器内开启
+Note
+
+对于 Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:5555`，默认密码 `admin`，首次登录强制修改。
 
 ## 项目文档
 
@@ -125,6 +129,6 @@ Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；
 
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/11f7e9c590f849bb51a9f72fafc868665126c5b2/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/122663b75903cbb5328d61563b2a06b80eabd995/LICENSE)
 
 Copyright (C) 2026 LimpidMo
