@@ -2,9 +2,9 @@
 
   ![](/assets/9282de0691661771.png)
 
-  [![](/assets/a5f0f0329eb8c254.svg)](https://github.com/VD171/VD-Google/releases/latest)
+  [![](/assets/6c45009483dee55b.svg)](https://github.com/VD171/VD-Google/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/75bd51841bd53eab1685f4178b82224edbf70042/LICENSE)
-  [![](/assets/a759a2ea5110c731.svg)](https://github.com/VD171/VD-Google/releases)
+  [![](/assets/f3235d51ef47acad.svg)](https://github.com/VD171/VD-Google/releases)
   [![](/assets/252a330ed1520524.svg)](https://github.com/VD171/VD-Google/stargazers)
 
   **Your Google services, read on your device. Nothing you see ever leaves it.**
@@ -143,7 +143,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#a7d1c389d7d5ced19fe7d7ca89cac2)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#2254460c52504b541a62524f0c4f47)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

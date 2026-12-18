@@ -9,36 +9,52 @@ Unlike traditional mount solutions like Magic Mount or OverlayFS that rely on mo
 **View Screenshots**
 
   
-    [![](/assets/f27a988a931c7411.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_1.jpg)
-    [![](/assets/a4b63917a451f4c2.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_2.jpg)
+    [![](/assets/3600bfb51ee7b2de.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_home_status_driver_active.png)
+    [![](/assets/3809c0ac8d613b83.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_home_status_driver_unavailable.png)
   
   
-    **Home Status**
+    **Home Status (Driver Active)**
+    **Home Status (Driver Unavailable)**
+  
+  
+    [![](/assets/419e433cd3db0339.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_list_modules_1.png)
+    [![](/assets/f6e4eb6f400a0a98.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_list_modules_2.png)
+  
+  
     **Modules List**
+    **Modules list showing external modules**
   
   
-    [![](/assets/3f1032df07c51be5.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_3.jpg)
-    [![](/assets/e0460de72f22fcb5.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_4.jpg)
+    [![](/assets/544c2641fd31112a.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_exclusion_list_empty.png)
+    [![](/assets/4141638e5707a20d.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_exclusion_list_notempty.png)
   
   
-    **Exclusions Empty**
-    **Exclusions Active**
+    **Exclusions (Empty)**
+    **Exclusions (Active)**
   
   
-    [![](/assets/a0fb0f8ae772d5e5.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_5.jpg)
-    [![](/assets/fd5cbea168c6f051.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_6.jpg)
+    [![](/assets/46035b2beeca9096.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_apps_selector.png)
+    [![](/assets/aed1bcaba837f532.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_custom_uid_dialog.png)
   
   
     **App Selector**
-    **Manual Entry**
+    **Manual UID Entry**
   
   
-    [![](/assets/a7fd5d485aa49853.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_7.jpg)
-    [![](/assets/0727d264fa5925b5.jpg)](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/assets/module_8.jpg)
+    [![](/assets/e57c3725328a0a89.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_options_materialyou.png)
+    [![](/assets/1ecda18d87791603.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_options_customcolor.png)
   
   
-    **Options**
-    **Installation**
+    **Settings (Material You)**
+    **Settings (Custom Color)**
+  
+  
+    [![](/assets/9bd1baf3277f4e79.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_custom_color_presets.png)
+    [![](/assets/63b60b6c8066fbd0.png)](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/assets/module_custom_color_picker.png)
+  
+  
+    **Custom Color Presets**
+    **Custom Color Picker**
   
 
 ## How it Works
@@ -73,7 +89,7 @@ Since NoMount operates at the VFS layer, it requires kernel-level integration. H
 
 - **Legacy Kernels (< 5.10) and Strict Kernels:** If you are on an older kernel (e.g., 4.14, 4.19) or a strictly locked kernel (e.g., Sultan kernels with `CONFIG_INTEGRATED_MODULES=y`), the pre-compiled LKMs will not load. You will need to integrate NoMount directly into your kernel source or compile a specific LKM for your device.
 
-For detailed instructions on how to patch your kernel source or compile a custom LKM, please read [kernel/README.md](https://github.com/maxsteeel/nomount/blob/ab93ee32a589ccb021257b3c1f280e058520d844/kernel/README.md).
+For detailed instructions on how to patch your kernel source or compile a custom LKM, please read [kernel/README.md](https://github.com/maxsteeel/nomount/blob/950d2ca6193d26fcd460e39397c31758e04d06ae/kernel/README.md).
 
 ### How to Install the NoMount Metamodule
 
@@ -102,11 +118,8 @@ Hide the original contents of `vdir` and use `rdir` as the new base.
 `nm rule del <vpath>`
 Remove a specific injection rule.
 
-`nm rule list`
-Show currently active injection rules.
-
-`nm rule list --json`
-Show currently active injection rules in JSON format.
+`nm rule list [--json] [--mod=<id|path>]`
+Show currently active injection rules (optionally filtered by module).
 
 `nm rule clear`
 Flush all rules immediately.
@@ -153,6 +166,28 @@ Clear all isolated UIDs.
 
 `nm uid block_isolated on/off`
 Toggle blocking for Android isolated processes (UIDs 90000-99999).
+
+### Module Commands
+
+These commands are mainly used by the metamodule, but are also available for manual control.
+
+Command
+Description
+
+`nm module load <mod_path>`
+Inject rules for a module's partitions.
+
+`nm module load --all [--only=<a,b,...>]`
+Load all eligible modules from `/data/adb/modules`.
+
+`nm module unload <mod_path>`
+Remove rules belonging to a module.
+
+`nm module unload --all [--only=<a,b,...>]`
+Unload all eligible modules.
+
+`nm module list [--json] [--only=<a,b,...>]`
+List modules and their injected file counts.
 
 ### General Commands
 
@@ -201,11 +236,17 @@ nm rule add --uid 10123 /system/build.prop /data/local/tmp/my_build.prop
 
 **Note:** Because NoMount operates entirely in RAM, manual rules or modifications created via the CLI are lost upon reboot. The metamodule handles the persistent injection of your installed modules automatically during the boot process.
 
+## Translations
+
+WebUI translations are managed on Crowdin. If you want to help improve or add a language, contribute here:
+
+- [Crowdin — NoMount](https://crowdin.com/project/nomount)
+
 ### Special Thanks
 
 - **[Kasumi](https://github.com/Anatdx/Kasumi)**: Inspiration during first versions of this project.
 
-- **[ZQZCC](https://github.com/ZQZCC)**: Great contributor to this project.
+- **[ZQZCC](https://github.com/ZQZCC), [nleloc](https://github.com/nleloc) and [sohan-f](https://github.com/sohan-f)**: Great contributors to this project.
 
 - **[backslashxx](https://github.com/backslashxx)**: Code optimization (binary side)
 

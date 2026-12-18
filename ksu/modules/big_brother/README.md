@@ -1,7 +1,7 @@
 # Big Brother
 
-[![](/assets/3be6ee2fd56e31a6.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
-[![](/assets/a6df007ece09c048.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
+[![](/assets/ee9032de84d3f639.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
+[![](/assets/7193440fe0b7f4e1.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
 [![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/2fc151d312a8793f159798696111f4e02ae69470/LICENSE)
 
 English | [简体中文](https://github.com/lihenggui/bigbrother/blob/2fc151d312a8793f159798696111f4e02ae69470/README.zh-CN.md)

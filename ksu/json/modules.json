@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797543282.009
+    "timestamp": 1797562617.787
   },
   "modules": [
     {
@@ -136,7 +136,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 17,
+      "stars": 18,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -303,11 +303,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1797452970,
+      "timestamp": 1797551703.623,
       "size": 24071518,
       "permissions": [],
       "features": {},
-      "stars": 51,
+      "stars": 57,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -522,7 +522,7 @@
       "size": 4673703,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -1627,7 +1627,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 563,
+      "stars": 562,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -2095,7 +2095,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1956,
+      "stars": 1959,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2988,7 +2988,7 @@
       "size": 52943227,
       "permissions": [],
       "features": {},
-      "stars": 252,
+      "stars": 253,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796310301,
@@ -3390,8 +3390,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v8.9.1",
-      "versionCode": 1199,
+      "version": "v8.9.2",
+      "versionCode": 1205,
       "author": "Fanju",
       "description": "Android sing-box 透明代理模块，支持 eBPF、TUN、节点订阅和应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3401,28 +3401,20 @@
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1795069312,
-      "timestamp": 1797526658,
-      "size": 18431465,
+      "added": 1795322457,
+      "timestamp": 1797553614,
+      "size": 18428833,
       "permissions": [],
       "features": {},
-      "stars": 1559,
+      "stars": 1560,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795069312,
+        "added": 1795322457,
         "source": "https://github.com/Fanju6/NetProxy-Releases",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795069312,
-          "version": "v8.7.1",
-          "versionCode": 1107,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.1/netproxy-1107-v8.7.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.1.md",
-          "size": 27751684
-        },
         {
           "timestamp": 1795322457,
           "version": "v8.7.2",
@@ -3494,14 +3486,22 @@
           "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.1/netproxy-1199-v8.9.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.1.md",
           "size": 18431465
+        },
+        {
+          "timestamp": 1797553614,
+          "version": "v8.9.2",
+          "versionCode": 1205,
+          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.2/netproxy-1205-v8.9.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.2.md",
+          "size": 18428833
         }
       ]
     },
     {
       "id": "nomount",
       "name": "NoMount",
-      "version": "v2.3.1 (785)",
-      "versionCode": 785,
+      "version": "v2.4.0 (875)",
+      "versionCode": 875,
       "author": "maxsteeel",
       "description": "A kernel-level VFS path redirection metamodule for KernelSU and APatch.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/README.md",
@@ -3515,13 +3515,13 @@
         "metamodule"
       ],
       "added": 1792687379,
-      "timestamp": 1795116918,
-      "size": 588142,
+      "timestamp": 1797551703.623,
+      "size": 749216,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 852,
+      "stars": 854,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3545,6 +3545,14 @@
           "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.3.1/NoMount-v2.3.1-release-785.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/changelogs/v2.3.1__785_.md",
           "size": 588142
+        },
+        {
+          "timestamp": 1797551678,
+          "version": "v2.4.0 (875)",
+          "versionCode": 875,
+          "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.4.0/NoMount-v2.4.0-release-875.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/changelogs/v2.4.0__875_.md",
+          "size": 749216
         }
       ]
     },
@@ -3571,7 +3579,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 901,
+      "stars": 903,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3705,7 +3713,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4335,
+      "stars": 4340,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3893,7 +3901,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 210,
+      "stars": 211,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3933,7 +3941,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 91,
+      "stars": 93,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4668,7 +4676,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -5009,7 +5017,7 @@
       "size": 4155225,
       "permissions": [],
       "features": {},
-      "stars": 47,
+      "stars": 48,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -5155,8 +5163,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10226",
-      "versionCode": 10226,
+      "version": "v0.7.0-10228",
+      "versionCode": 10228,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -5167,28 +5175,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1796741582,
-      "timestamp": 1797479594,
-      "size": 4395517,
+      "added": 1796782375,
+      "timestamp": 1797559480,
+      "size": 4613785,
       "permissions": [],
       "features": {},
-      "stars": 215,
+      "stars": 216,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796741582,
+        "added": 1796782375,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796741582,
-          "version": "v0.5.1-10178",
-          "versionCode": 10178,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48085813614/YukiZygisk-v0.5.1-10178-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.1-10178.md",
-          "size": 4017913
-        },
         {
           "timestamp": 1796782375,
           "version": "v0.5.1-10179",
@@ -5260,6 +5260,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10226.md",
           "size": 4395517
+        },
+        {
+          "timestamp": 1797559480,
+          "version": "v0.7.0-10228",
+          "versionCode": 10228,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10228.md",
+          "size": 4613785
         }
       ]
     },
