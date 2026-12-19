@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797678576.8
+    "timestamp": 1797696608.714
   },
   "modules": [
     {
@@ -89,7 +89,7 @@
       "size": 391550,
       "permissions": [],
       "features": {},
-      "stars": 22,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -498,6 +498,22 @@
           "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.678/ancli-90-v1.2.678.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.678.md",
           "size": 1235910
+        },
+        {
+          "timestamp": 1797678766,
+          "version": "v1.2.679-beta",
+          "versionCode": 91,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.679-beta/ancli-91-v1.2.679-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.679-beta.md",
+          "size": 1237569
+        },
+        {
+          "timestamp": 1797680086,
+          "version": "v1.2.680-beta",
+          "versionCode": 92,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.680-beta/ancli-92-v1.2.680-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.680-beta.md",
+          "size": 1238288
         }
       ]
     },
@@ -2879,8 +2895,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v7.1.4",
-      "versionCode": 247,
+      "version": "v7.1.5",
+      "versionCode": 249,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -2895,8 +2911,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1797606318,
-      "size": 3449,
+      "timestamp": 1797685480,
+      "size": 3445,
       "permissions": [],
       "features": {},
       "stars": 100,
@@ -2973,12 +2989,12 @@
           "size": 3446
         },
         {
-          "timestamp": 1797606318,
-          "version": "v7.1.4",
-          "versionCode": 247,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1.4/magic_v2ray-v7.1.4-stub.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.4.md",
-          "size": 3449
+          "timestamp": 1797685480,
+          "version": "v7.1.5",
+          "versionCode": 249,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v7.1.5/magic_v2ray-v7.1.5-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v7.1.5.md",
+          "size": 3445
         }
       ]
     },
@@ -4514,7 +4530,7 @@
       "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 48,
+      "stars": 49,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -5333,7 +5349,7 @@
       "size": 12117213,
       "permissions": [],
       "features": {},
-      "stars": 52,
+      "stars": 53,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796032372,
@@ -5439,28 +5455,20 @@
         "zygisk"
       ],
       "icon": "https://modules.kernelsu.org/assets/5306fa844a0aec2e.png",
-      "added": 1797593400,
+      "added": 1797601997,
       "timestamp": 1797601997,
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26110,
+      "stars": 26142,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797593400,
+        "added": 1797601997,
         "source": "https://github.com/LSPosed/LSPosed",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797593400,
-          "version": "v2.2.2 (7982)",
-          "versionCode": 7982,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7982/LSPosed-v2.2.2-7982-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.2__7982_.md",
-          "size": 6156331
-        },
         {
           "timestamp": 1797601997,
           "version": "v2.2.3 (7982)",
@@ -5468,6 +5476,14 @@
           "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7982_.md",
           "size": 6155062
+        },
+        {
+          "timestamp": 1797691861,
+          "version": "v2.2.3 (7983)",
+          "versionCode": 7983,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7983/LSPosed-v2.2.3-7983-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7983_.md",
+          "size": 6155021
         }
       ]
     },
@@ -5649,7 +5665,7 @@
       "size": 6638473,
       "permissions": [],
       "features": {},
-      "stars": 11559,
+      "stars": 11581,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
