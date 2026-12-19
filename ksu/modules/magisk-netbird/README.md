@@ -8,10 +8,12 @@
   ![](/assets/5ff0bf7bd2110a0c.svg)
   ![](/assets/395bf05a1447717a.svg)
 
-**[English](https://github.com/ahsaboy/magisk-netbird/blob/7854fbdc37c333aea21510b040b041a58bd2b388/README.md) · [中文](https://github.com/ahsaboy/magisk-netbird/blob/7854fbdc37c333aea21510b040b041a58bd2b388/README.zh-CN.md)**
+**[English](https://github.com/ahsaboy/magisk-netbird/blob/22f19c86339d41d86443d82b33dfdfa3e3f72bbf/README.md) · [中文](https://github.com/ahsaboy/magisk-netbird/blob/22f19c86339d41d86443d82b33dfdfa3e3f72bbf/README.zh-CN.md)**
 
-Minimal Magisk module wrapper for the NetBird CLI daemon. Official NetBird
-binaries (currently v0.85.1) are bundled for three architectures.
+Minimal Magisk module wrapper for the NetBird CLI daemon. Release packages are
+built per architecture. Releases that update NetBird bundle the matching
+official binary (currently v0.85.2); code-only releases are small and reuse or
+download the pinned NetBird version at install time.
 
 DNS interception is off by default. Enable it with the WebUI's **Use NetBird DNS** switch or `netbird.service dns on`.
 
@@ -20,14 +22,37 @@ DNS interception is off by default. Enable it with the WebUI's **Use NetBird DNS
 Zip
 Devices
 
-`magisk-netbird-<version>.zip`
-arm64-v8a, armeabi-v7a, and x86_64
+`magisk-netbird-<versionCode>-<version>.zip`
+universal, code-only (any architecture)
+
+`magisk-netbird_arm64-v8a-<versionCode>-<version>.zip`
+arm64-v8a
+
+`magisk-netbird_armv7-<versionCode>-<version>.zip`
+armeabi-v7a (32-bit ARM)
+
+`magisk-netbird_x86_64-<versionCode>-<version>.zip`
+x86_64
 
 Latest release: [https://github.com/ahsaboy/magisk-netbird/releases/latest](https://github.com/ahsaboy/magisk-netbird/releases/latest)
 
-The release ZIP contains all three NetBird binaries and installs on arm64-v8a,
-32-bit ARM, and x86_64. Magisk-compatible managers can check for updates from
-the module's update information. The ACTION button needs Magisk v28+.
+Each release provides three architecture-specific ZIPs plus a universal
+code-only ZIP. The architecture-specific packages are referenced by the
+module's per-architecture update manifests: packages from a NetBird update
+release include that architecture's official NetBird binary, while code-only
+releases omit it to keep updates small. The universal
+`magisk-netbird-<versionCode>-<version>.zip` never bundles the NetBird binary;
+it is the asset used by KernelSU Modules and works on any supported
+architecture. Installers reuse an installed binary when it matches the pinned
+NetBird version and otherwise download that exact version with SHA-256
+verification; every source is checked against the checksums embedded in the
+package. The installer tries the official GitHub release first, then optional
+custom mirrors from `/data/adb/netbird/mirrors` (one prefix such as
+`https://your-mirror.example/` or a template containing `{url}` per line;
+`#` starts a comment), then built-in public mirrors. Installing a code-only ZIP
+or the universal ZIP therefore needs network access. Magisk-compatible managers
+can check for updates from the module's update information. The ACTION button
+needs Magisk v28+.
 
 ## Usage
 

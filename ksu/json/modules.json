@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797696608.714
+    "timestamp": 1797712787.139
   },
   "modules": [
     {
@@ -303,11 +303,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1797551703.623,
+      "timestamp": 1797706600.82,
       "size": 24071518,
       "permissions": [],
       "features": {},
-      "stars": 61,
+      "stars": 62,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -674,8 +674,8 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.2",
-      "versionCode": 20,
+      "version": "v0.7.3",
+      "versionCode": 21,
       "author": "Mercury Li",
       "description": "Records which apps access shared files or request device identifiers and other private data. Jail lets you isolate selected apps and control what they can access.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/README.md",
@@ -683,11 +683,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1796073623,
-      "timestamp": 1797630518,
-      "size": 11372980,
+      "timestamp": 1797712400,
+      "size": 11381856,
       "permissions": [],
       "features": {},
-      "stars": 27,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -751,6 +751,14 @@
           "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.2/big_brother-v0.7.2.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.7.2.md",
           "size": 11372980
+        },
+        {
+          "timestamp": 1797712400,
+          "version": "v0.7.3",
+          "versionCode": 21,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.3/big_brother-v0.7.3.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.7.3.md",
+          "size": 11381856
         }
       ]
     },
@@ -2915,7 +2923,7 @@
       "size": 3445,
       "permissions": [],
       "features": {},
-      "stars": 100,
+      "stars": 101,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -3114,8 +3122,8 @@
     {
       "id": "magisk-netbird",
       "name": "Magisk NetBird",
-      "version": "v1.5.3-0.85.1",
-      "versionCode": 10503,
+      "version": "v1.5.6-0.85.2",
+      "versionCode": 10506,
       "author": "ahsaboy",
       "description": "NetBird mesh VPN client for rooted Android devices",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/README.md",
@@ -3126,36 +3134,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/f02f1e5d4edd4fbe.png",
-      "added": 1792770944,
-      "timestamp": 1797393257.19,
-      "size": 50540457,
+      "added": 1793062548,
+      "timestamp": 1797707759.245,
+      "size": 3792392,
       "permissions": [],
       "features": {},
       "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1792770944,
+        "added": 1793062548,
         "source": "https://github.com/ahsaboy/magisk-netbird",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1792770944,
-          "version": "v1.4.9-0.81.3",
-          "versionCode": 10409,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.9/magisk-netbird-10409-v1.4.9-0.81.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.4.9-0.81.3.md",
-          "size": 45072549
-        },
-        {
-          "timestamp": 1792784231,
-          "version": "v1.4.10-0.81.3",
-          "versionCode": 10410,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.10/magisk-netbird-10410-v1.4.10-0.81.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.4.10-0.81.3.md",
-          "size": 45073244
-        },
         {
           "timestamp": 1793062548,
           "version": "v1.4.11-0.81.5",
@@ -3211,6 +3203,30 @@
           "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.3/magisk-netbird-10503-v1.5.3-0.85.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.3-0.85.1.md",
           "size": 50540457
+        },
+        {
+          "timestamp": 1797701908,
+          "version": "v1.5.4-0.85.2",
+          "versionCode": 10504,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.4/magisk-netbird-10504-v1.5.4-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.4-0.85.2.md",
+          "size": 50542773
+        },
+        {
+          "timestamp": 1797706732,
+          "version": "v1.5.5-0.85.2",
+          "versionCode": 10505,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.5/magisk-netbird-10505-v1.5.5-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.5-0.85.2.md",
+          "size": 3791778
+        },
+        {
+          "timestamp": 1797707733,
+          "version": "v1.5.6-0.85.2",
+          "versionCode": 10506,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.6-0.85.2.md",
+          "size": 3792392
         }
       ]
     },
@@ -4193,7 +4209,7 @@
       "size": 1212709,
       "permissions": [],
       "features": {},
-      "stars": 51,
+      "stars": 52,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658,
@@ -4515,7 +4531,7 @@
       "version": "1.5.2",
       "versionCode": 15,
       "author": "LimpidMo",
-      "description": "一个开机启动和保活 Termux 服务和二进制服务的管理模块，支持多种启停策略、二进制服务更新，并带有 WebUI 聚合管理",
+      "description": "Termux and binary service launcher with boot auto-start, keep-alive, start/stop strategies, binary updates, and a unified WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/README.md",
       "support": "https://github.com/LimpidMo/SvcHub/issues",
       "license": "GPL-3.0-only",
@@ -4526,7 +4542,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791709999,
-      "timestamp": 1797587660.844,
+      "timestamp": 1797698657.217,
       "size": 175529,
       "permissions": [],
       "features": {},
@@ -4753,7 +4769,7 @@
       "size": 66797986,
       "permissions": [],
       "features": {},
-      "stars": 139,
+      "stars": 140,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796148584,
@@ -4870,7 +4886,7 @@
       "size": 2856979,
       "permissions": [],
       "features": {},
-      "stars": 36,
+      "stars": 38,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -5065,7 +5081,7 @@
       "size": 4159866,
       "permissions": [],
       "features": {},
-      "stars": 49,
+      "stars": 52,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,

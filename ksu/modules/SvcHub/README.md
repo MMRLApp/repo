@@ -34,7 +34,7 @@
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
-     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/122663b75903cbb5328d61563b2a06b80eabd995/README.en.md) 
+     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/a3b4669712a5beba497df2f035b469b46748aed9/README.en.md) 
   
     在线文档：[limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)
   
@@ -129,6 +129,6 @@ Note
 
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/122663b75903cbb5328d61563b2a06b80eabd995/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/a3b4669712a5beba497df2f035b469b46748aed9/LICENSE)
 
 Copyright (C) 2026 LimpidMo
