@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797648825.95
+    "timestamp": 1797678576.8
   },
   "modules": [
     {
@@ -136,7 +136,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 18,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -1014,7 +1014,7 @@
       "size": 3533818,
       "permissions": [],
       "features": {},
-      "stars": 37,
+      "stars": 38,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1262,7 +1262,7 @@
       "size": 12276455,
       "permissions": [],
       "features": {},
-      "stars": 453,
+      "stars": 454,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1332,8 +1332,8 @@
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.24.1-vd",
-      "versionCode": 602401,
+      "version": "v6.25-vd",
+      "versionCode": 602500,
       "author": "VD171",
       "description": "Globally spoof your device fingerprint and build properties so that even system apps and the whole device see the forged values.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/README.md",
@@ -1352,11 +1352,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
       "added": 1796168420,
-      "timestamp": 1797390884.729,
-      "size": 916568,
+      "timestamp": 1797652806.711,
+      "size": 919533,
       "permissions": [],
       "features": {},
-      "stars": 206,
+      "stars": 209,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1412,6 +1412,14 @@
           "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.24.1-vd.md",
           "size": 916568
+        },
+        {
+          "timestamp": 1797652780,
+          "version": "v6.25-vd",
+          "versionCode": 602500,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.25-vd.md",
+          "size": 919533
         }
       ]
     },
@@ -1588,7 +1596,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 967,
+      "stars": 968,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -2180,11 +2188,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796087692,
-      "timestamp": 1797596302,
+      "timestamp": 1797675280.545,
       "size": 950499,
       "permissions": [],
       "features": {},
-      "stars": 77,
+      "stars": 78,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796087692,
@@ -2825,7 +2833,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 678,
+      "stars": 679,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2996,7 +3004,7 @@
       "size": 52943227,
       "permissions": [],
       "features": {},
-      "stars": 253,
+      "stars": 254,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796310301,
@@ -3212,7 +3220,7 @@
       "size": 975589,
       "permissions": [],
       "features": {},
-      "stars": 83,
+      "stars": 82,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791779976,
@@ -3587,7 +3595,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 903,
+      "stars": 904,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4060,7 +4068,7 @@
       "size": 13610975,
       "permissions": [],
       "features": {},
-      "stars": 66,
+      "stars": 67,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793627484,
@@ -4601,7 +4609,7 @@
       "size": 32979,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793870109,
@@ -4684,7 +4692,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 26,
+      "stars": 27,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -5436,7 +5444,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26076,
+      "stars": 26110,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797593400,
@@ -5486,7 +5494,7 @@
       "size": 1632531,
       "permissions": [],
       "features": {},
-      "stars": 28,
+      "stars": 29,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797050960,
@@ -5572,8 +5580,8 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "version": "v3.1.0 (540-3f420d5-release)",
-      "versionCode": 540,
+      "version": "v3.1.1 (552-df7ef76-release)",
+      "versionCode": 552,
       "author": "VeryBaaad",
       "description": "A from-scratch, standalone implementation of the Zygisk Next API",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/README.md",
@@ -5584,8 +5592,8 @@
         "zygisk-next"
       ],
       "added": 1797073377,
-      "timestamp": 1797254183.634,
-      "size": 7966612,
+      "timestamp": 1797672391,
+      "size": 7985606,
       "permissions": [],
       "features": {},
       "stars": 138,
@@ -5612,6 +5620,14 @@
           "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.1.0__540-3f420d5-release_.md",
           "size": 7966612
+        },
+        {
+          "timestamp": 1797672391,
+          "version": "v3.1.1 (552-df7ef76-release)",
+          "versionCode": 552,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1/ZNNext-v3.1.1-552-df7ef76-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.1.1__552-df7ef76-release_.md",
+          "size": 7985606
         }
       ]
     },
