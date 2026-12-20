@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797783986.32
+    "timestamp": 1797799846.484
   },
   "modules": [
     {
@@ -307,7 +307,7 @@
       "size": 24416106,
       "permissions": [],
       "features": {},
-      "stars": 62,
+      "stars": 67,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -871,7 +871,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 91,
+      "stars": 92,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -2931,7 +2931,7 @@
       "size": 3450,
       "permissions": [],
       "features": {},
-      "stars": 101,
+      "stars": 102,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -3032,7 +3032,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
       "added": 1796310301,
-      "timestamp": 1797617565.376,
+      "timestamp": 1797797158.419,
       "size": 52943227,
       "permissions": [],
       "features": {},
@@ -4371,8 +4371,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.28.1",
-      "versionCode": 2801,
+      "version": "v0.29.0",
+      "versionCode": 2900,
       "author": "LIghtJUNction",
       "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4382,28 +4382,20 @@
         "mcp",
         "tools"
       ],
-      "added": 1797018156,
-      "timestamp": 1797448521,
-      "size": 6310853,
+      "added": 1797021176,
+      "timestamp": 1797791881,
+      "size": 6358534,
       "permissions": [],
       "features": {},
       "stars": 19,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797018156,
+        "added": 1797021176,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797018156,
-          "version": "v0.22.0",
-          "versionCode": 2200,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.22.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.22.0.md",
-          "size": 2522681
-        },
         {
           "timestamp": 1797021176,
           "version": "v0.23.1",
@@ -4475,6 +4467,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.1/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.28.1.md",
           "size": 6310853
+        },
+        {
+          "timestamp": 1797791881,
+          "version": "v0.29.0",
+          "versionCode": 2900,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.0/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.29.0.md",
+          "size": 6358534
         }
       ]
     },
@@ -4649,7 +4649,7 @@
       "size": 32979,
       "permissions": [],
       "features": {},
-      "stars": 13,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793870109,
@@ -5089,7 +5089,7 @@
       "size": 4159866,
       "permissions": [],
       "features": {},
-      "stars": 52,
+      "stars": 53,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
