@@ -1,7 +1,7 @@
 **English** |
-  [Français](https://github.com/Infiniti151/acc-with-webui/blob/a3acafe9df6e386ca8a45b3a14a12603f8e18f4e/install/translations/fr/README.md) |
-  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/a3acafe9df6e386ca8a45b3a14a12603f8e18f4e/install/translations/ru/README.md) |
-  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/a3acafe9df6e386ca8a45b3a14a12603f8e18f4e/install/translations/tr/README.md)
+  [Français](https://github.com/Infiniti151/acc-with-webui/blob/f6e459efc2594fca860b6f689ddb7f65fc83fca0/install/translations/fr/README.md) |
+  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/f6e459efc2594fca860b6f689ddb7f65fc83fca0/install/translations/ru/README.md) |
+  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/f6e459efc2594fca860b6f689ddb7f65fc83fca0/install/translations/tr/README.md)
 
 # Advanced Charging Controller (ACC) with WebUI
 
@@ -117,9 +117,9 @@ Translations are synchronized continuously to Crowdin. A language is included in
 
 - [Google Pixel Devices](#user-content-google-pixel-devices)
 
-- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/a3acafe9df6e386ca8a45b3a14a12603f8e18f4e/override_battery_mah_capacity)
+- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/f6e459efc2594fca860b6f689ddb7f65fc83fca0/override_battery_mah_capacity)
 
-- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/a3acafe9df6e386ca8a45b3a14a12603f8e18f4e/override_broken_temperature_sensor)
+- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/f6e459efc2594fca860b6f689ddb7f65fc83fca0/override_broken_temperature_sensor)
 
 - [FREQUENTLY ASKED QUESTIONS (FAQ)](#user-content-frequently-asked-questions-faq)
 
@@ -1375,7 +1375,7 @@ Important
 
 These translations are not for backend ACC CLI.
 
-[![](/assets/c0405c49db6d13f8.svg)](https://crowdin.com/project/acc-with-webui)
+[![](/assets/9de3d39f364aa93c.svg)](https://crowdin.com/project/acc-with-webui)
 
 ![](/assets/a9d1670e56550a4c.svg)
 

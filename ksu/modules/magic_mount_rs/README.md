@@ -4,8 +4,8 @@
 
 ### 为 KernelSU / APatch 提供 Systemless 挂载
 
-[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/edb5d4b0c9ced0c66b8d3dadefa0702e72a3c917/docs/README_en.md)
-[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/edb5d4b0c9ced0c66b8d3dadefa0702e72a3c917/docs/README_ru.md)
+[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_en.md)
+[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_ru.md)
 [![](/assets/e427a07101ce61d4.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
 [![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
 [![](/assets/cae660dfbbc46007.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
@@ -37,6 +37,12 @@ Magic Mount Metamodule（mmrs）是使用 Rust 实现的 Magic Mount 元模块�
 安装器支持 `arm64`、`arm`、`x64` 和 `riscv64` 架构标识，不支持 Magisk。实际挂载需要 Android Root 环境。
 
 配置保存在 `/data/adb/magic_mount/config.toml`。更新安装会保留已有配置；卸载元模块会删除整个 `/data/adb/magic_mount/`，包括配置和 Lua 脚本。
+
+### **启动循环保护**
+
+如果连续 3 次启动都进入了挂载阶段，但未执行 `boot-completed.sh`，mmrs 会从第 4 次启动起暂停挂载。充电模式和同一次启动中的重复调用不计数，正常启动完成后计数清零。
+
+保护触发后，mmrs 会跳过所有自动挂载（包括 Lua 绑定挂载），不会禁用其他模块。排查并处理有问题的模块或脚本后，以 Root 权限删除 `/data/adb/magic_mount/disable` 并重启，即可恢复挂载。
 
 ## **自定义配置**
 
@@ -185,6 +191,8 @@ end
 
 - Magic Mount 成功后，按文件名调用全部 `after()`；所有回调成功后才执行 after bind。
 
+模块文件绑定或只读重挂载失败时，Magic Mount 返回错误，不执行 `after()`。已完成的其他挂载不会自动回滚。
+
 before bind 的目标可能被后续 Magic Mount 覆盖。脚本加载、before、模块规则或挂载树准备错误会在挂载前终止。after 回调错误会取消该阶段的 bind 队列，不回滚已经完成的 Magic Mount；实际 bind 执行中途失败也不保证回滚整批操作。
 
 ### **API 2：指定模块的规则**
@@ -298,7 +306,7 @@ end
 以 JSON 输出版本。
 
 `emulated-soft-reboot`
-为模拟软重启卸载已记录的挂载，供生命周期脚本调用。
+模拟软重启时逐层卸载同一路径的挂载，保留卸载失败的记录以便重试。
 
 无子命令
 执行完整挂载流程，由元模块启动脚本调用。
@@ -313,7 +321,7 @@ end
 
 - Android NDK r29 与 `cargo-ndk`。
 
-- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/edb5d4b0c9ced0c66b8d3dadefa0702e72a3c917/webui/package.json) 中的 `packageManager` 固定值。
+- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/webui/package.json) 中的 `packageManager` 固定值。
 
 以下示例使用 Linux；RISC-V 构建路径目前固定使用 NDK 的 `linux-x86_64` 工具链目录。
 
@@ -415,11 +423,13 @@ logcat -d -s MagicMount
 
 - [YuzakiKokuban](https://github.com/YuzakiKokuban)：WebUI 改进。
 
+- [maxsteeel/NoMount](https://github.com/maxsteeel/nomount/blob/master/module/common.sh)：启动循环检测与保护机制参考。
+
 - [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs)：配置与 Lua 扩展的模块结构参考，以及本文档的排版参考。
 
 ## **许可证**
 
-本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/edb5d4b0c9ced0c66b8d3dadefa0702e72a3c917/LICENSE) 许可证。
+本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/LICENSE) 许可证。
 
 ## **Star History**
 

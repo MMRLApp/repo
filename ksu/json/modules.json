@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797734292.225
+    "timestamp": 1797765485.364
   },
   "modules": [
     {
@@ -85,11 +85,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/26ef13138d9c44b8.png",
       "added": 1793897102,
-      "timestamp": 1796329716.41,
+      "timestamp": 1797739658.798,
       "size": 391550,
       "permissions": [],
       "features": {},
-      "stars": 23,
+      "stars": 24,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -605,7 +605,7 @@
       "size": 233445,
       "permissions": [],
       "features": {},
-      "stars": 5,
+      "stars": 6,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795702172,
@@ -1046,7 +1046,7 @@
       "size": 3533818,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1294,7 +1294,7 @@
       "size": 12276455,
       "permissions": [],
       "features": {},
-      "stars": 454,
+      "stars": 455,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1388,7 +1388,7 @@
       "size": 919533,
       "permissions": [],
       "features": {},
-      "stars": 209,
+      "stars": 210,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1628,7 +1628,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 968,
+      "stars": 969,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -2859,13 +2859,13 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/d03aff7290c7f834.png",
       "added": 1792146836,
-      "timestamp": 1797083767,
+      "timestamp": 1797754527.785,
       "size": 5877622,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 679,
+      "stars": 681,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3036,7 +3036,7 @@
       "size": 52943227,
       "permissions": [],
       "features": {},
-      "stars": 254,
+      "stars": 255,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796310301,
@@ -3130,8 +3130,8 @@
     {
       "id": "magisk-netbird",
       "name": "Magisk NetBird",
-      "version": "v1.5.6-0.85.2",
-      "versionCode": 10506,
+      "version": "v1.5.8-0.85.2",
+      "versionCode": 10508,
       "author": "ahsaboy",
       "description": "NetBird mesh VPN client for rooted Android devices",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/README.md",
@@ -3142,36 +3142,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/f02f1e5d4edd4fbe.png",
-      "added": 1793062548,
-      "timestamp": 1797707759.245,
-      "size": 3792392,
+      "added": 1794411049,
+      "timestamp": 1797754505,
+      "size": 3795377,
       "permissions": [],
       "features": {},
       "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1793062548,
+        "added": 1794411049,
         "source": "https://github.com/ahsaboy/magisk-netbird",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1793062548,
-          "version": "v1.4.11-0.81.5",
-          "versionCode": 10411,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.11/magisk-netbird-10411-v1.4.11-0.81.5.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.4.11-0.81.5.md",
-          "size": 45129474
-        },
-        {
-          "timestamp": 1793527020,
-          "version": "v1.4.12-0.82.0",
-          "versionCode": 10412,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.4.12/magisk-netbird-10412-v1.4.12-0.82.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.4.12-0.82.0.md",
-          "size": 45222893
-        },
         {
           "timestamp": 1794411049,
           "version": "v1.4.13-0.82.1",
@@ -3235,6 +3219,22 @@
           "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.6/magisk-netbird-10506-v1.5.6-0.85.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.6-0.85.2.md",
           "size": 3792392
+        },
+        {
+          "timestamp": 1797749509,
+          "version": "v1.5.7-0.85.2",
+          "versionCode": 10507,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.7/magisk-netbird-10507-v1.5.7-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.7-0.85.2.md",
+          "size": 3793570
+        },
+        {
+          "timestamp": 1797754505,
+          "version": "v1.5.8-0.85.2",
+          "versionCode": 10508,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.8/magisk-netbird-10508-v1.5.8-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.8-0.85.2.md",
+          "size": 3795377
         }
       ]
     },
@@ -3635,7 +3635,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 904,
+      "stars": 906,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4108,7 +4108,7 @@
       "size": 13610975,
       "permissions": [],
       "features": {},
-      "stars": 67,
+      "stars": 68,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793627484,
@@ -4732,7 +4732,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 27,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
