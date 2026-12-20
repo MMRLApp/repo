@@ -6,7 +6,7 @@
   [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/b9a4ddb6d42428bb26877cd40af161796c7ef2ff/LICENSE)
   ![](/assets/7fa420c24aa87d73.svg)
 
-  [![](/assets/037ef0bcef0a8dfb.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
+  [![](/assets/392be3b462527209.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
 
 [English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/b9a4ddb6d42428bb26877cd40af161796c7ef2ff/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/b9a4ddb6d42428bb26877cd40af161796c7ef2ff/README.zh-CN.md)
 

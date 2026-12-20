@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797712787.139
+    "timestamp": 1797734292.225
   },
   "modules": [
     {
@@ -289,8 +289,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.23",
-      "versionCode": 24,
+      "version": "v0.1.24",
+      "versionCode": 25,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -303,8 +303,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1797706600.82,
-      "size": 24071518,
+      "timestamp": 1797714736,
+      "size": 24416106,
       "permissions": [],
       "features": {},
       "stars": 62,
@@ -379,6 +379,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.23/adblocker-v0.1.23.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.23.md",
           "size": 24071518
+        },
+        {
+          "timestamp": 1797714736,
+          "version": "v0.1.24",
+          "versionCode": 25,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.24.md",
+          "size": 24416106
         }
       ]
     },
@@ -400,7 +408,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 120,
+      "stars": 122,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -2135,7 +2143,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1966,
+      "stars": 1969,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2801,7 +2809,7 @@
       "size": 668508,
       "permissions": [],
       "features": {},
-      "stars": 37,
+      "stars": 38,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -3454,7 +3462,7 @@
       "size": 18428833,
       "permissions": [],
       "features": {},
-      "stars": 1562,
+      "stars": 1564,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795322457,
@@ -3569,7 +3577,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 862,
+      "stars": 868,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3691,7 +3699,7 @@
       "size": 171816,
       "permissions": [],
       "features": {},
-      "stars": 13,
+      "stars": 14,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -3761,7 +3769,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4344,
+      "stars": 4347,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3949,7 +3957,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 216,
+      "stars": 219,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3989,7 +3997,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 96,
+      "stars": 112,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4972,7 +4980,7 @@
       "size": 4991563,
       "permissions": [],
       "features": {},
-      "stars": 178,
+      "stars": 180,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -5252,7 +5260,7 @@
       "size": 4613785,
       "permissions": [],
       "features": {},
-      "stars": 218,
+      "stars": 223,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796782375,
@@ -5628,7 +5636,7 @@
       "size": 7985606,
       "permissions": [],
       "features": {},
-      "stars": 138,
+      "stars": 139,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,

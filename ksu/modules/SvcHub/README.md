@@ -24,13 +24,13 @@
       ![](/assets/ac0c2431c7f05b4d.svg)
     ](https://github.com/LimpidMo/SvcHub/blob/master/LICENSE)
     [
-      ![](/assets/8295833cedab7f9a.svg)
+      ![](/assets/5d43d9b130d71382.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
       ![](/assets/418b4fe7d82c8ed9.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/0e019c157900a6fb.svg)
+      ![](/assets/672380470cfb38d4.svg)
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 

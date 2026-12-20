@@ -5,7 +5,7 @@
   [![](/assets/6c45009483dee55b.svg)](https://github.com/VD171/VD-Google/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/75bd51841bd53eab1685f4178b82224edbf70042/LICENSE)
   [![](/assets/f3235d51ef47acad.svg)](https://github.com/VD171/VD-Google/releases)
-  [![](/assets/313304fd2261cefb.svg)](https://github.com/VD171/VD-Google/stargazers)
+  [![](/assets/b89760794b900d2a.svg)](https://github.com/VD171/VD-Google/stargazers)
 
   **Your Google services, read on your device. Nothing you see ever leaves it.**
 
@@ -143,7 +143,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#c7b1a3e9b7b5aeb1ff87b7aae9aaa2)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f58391db85879c83cdb58598db9890)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
