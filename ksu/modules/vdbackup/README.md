@@ -2,7 +2,7 @@
 
   ![](/assets/76fb192988a24bc5.png)
 
-  [![](/assets/b4c56c947ba9df2c.svg)](https://github.com/VD171/VD-Backup/releases/latest)
+  [![](/assets/b8864621e51aa006.svg)](https://github.com/VD171/VD-Backup/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Backup/blob/6e4daba171a43cbf3b7859c90a436492f7743a1c/LICENSE)
   [![](/assets/cdc1cee5cb9c91b2.svg)](https://github.com/VD171/VD-Backup/releases)
   [![](/assets/478b254dbd5b0061.svg)](https://github.com/VD171/VD-Backup/stargazers)
@@ -226,7 +226,7 @@ no feed is reachable.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#a0d6c48ed0d2c9d698e0d0cd8ecdc5)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#cbbdafe5bbb9a2bdf38bbba6e5a6ae)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
