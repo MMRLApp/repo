@@ -7,10 +7,10 @@
   After installing the module, add one subscription URL to get started.
 
 [![](/assets/43c7d20dad239865.svg)](https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.17)
-[![](/assets/13ac73bbb11024f9.svg)](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/BUILD_PROMPT.md)
-[![](/assets/47d376a103861b54.svg)](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/LICENSE)
+[![](/assets/334fd7857fcc9faa.svg)](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/BUILD_PROMPT.md)
+[![](/assets/47d376a103861b54.svg)](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/LICENSE)
 
-[简体中文](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/README.zh-CN.md) · [English](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/README.en.md) · [Русский](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/README.ru.md) · [Download](https://github.com/LIghtJUNction/MagicNet/releases) · [Evidence](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/VERIFICATION.md)
+[简体中文](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/README.zh-CN.md) · [English](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/README.en.md) · [Русский](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/README.ru.md) · [Download](https://github.com/LIghtJUNction/MagicNet/releases) · [Evidence](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/VERIFICATION.md)
 
 MagicNet uses its own configuration by default. For advanced setups, you can choose a provider’s complete sing-box configuration and apply [configuration overrides](https://github.com/LIghtJUNction/magicnet-android/blob/main/docs/config-overrides.md).
 
@@ -19,6 +19,12 @@ The default imports subscription nodes into the module’s bundled policy templa
 Overrides use JSON Merge Patch: objects merge, arrays replace, and `null` removes a field. For example, `{"log":{"level":"info"}}` changes only the log level. Saving a draft does not activate it; use **Save and apply**. Reset removes override effects while keeping the current base. Use dedicated controls for managed inbounds and APIs. Provider mode restricts MagicNet policy controls for apps, DNS, Wi-Fi and hotspots; use overrides or return to the default mode. See [configuration sources](https://github.com/LIghtJUNction/magicnet-android/blob/3192a0f6b03e64a6fc1b0811e9d0c3d5ebce269e/docs/configuration-sources.md).
 
 Saved source choice, committed configuration, running core and working connectivity are separate states. Connectivity checks probe specific HTTPS endpoints through the selected proxy path. Success does not establish connectivity for every app, domain or network; failure does not establish a complete traffic outage. Node latency tests do not replace actual application traffic checks.
+
+## Also by the MagicNet maintainer: SSMCP
+
+Want your AI assistant to work across devices? **[SSMCP (Secure Sharing MCP)](https://github.com/LIghtJUNction/ssmcp)** is a self-hostable MCP gateway and CLI. Connect selected files, commands and local MCP services to AI clients through explicitly authorized mounts. It is a separate, optional project.
+
+[Explore SSMCP on GitHub](https://github.com/LIghtJUNction/ssmcp) · [Quickstart](https://ssmcp.lmm.best/guide/en)
 
 ## Install on your phone
 
@@ -79,7 +85,7 @@ These loops illustrate the controls and routing choices. [Open the full user gui
 
 An illustration of the default setup after module installation: one subscription URL, **Add and enable**, then automatic configuration. The example URL and timing are illustrative.
 
-[Download the film · 14 s, silent MP4](https://github.com/LIghtJUNction/MagicNet/releases/download/promo-2026-12-11-one-link-v1/magicnet-one-link.mp4) · [Animation source](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/docs/promo/one-link/)
+[Download the film · 14 s, silent MP4](https://github.com/LIghtJUNction/MagicNet/releases/download/promo-2026-12-11-one-link-v1/magicnet-one-link.mp4) · [Animation source](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/docs/promo/one-link/)
 
 ## 作者推荐 · Author’s recommendation
 
@@ -94,16 +100,16 @@ Goal
 Entry point
 
 Install and use MagicNet
-[Releases](https://github.com/LIghtJUNction/MagicNet/releases) and [v1.9.17 installation notes](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/docs/releases/v1.9.17.md)
+[Releases](https://github.com/LIghtJUNction/MagicNet/releases) and [v1.9.17 installation notes](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/docs/releases/v1.9.17.md)
 
 Build the maintained implementation
-[Source repository](https://github.com/LIghtJUNction/magicnet-android) and [build guide](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/generated/magicnet-android/docs/build.md)
+[Source repository](https://github.com/LIghtJUNction/magicnet-android) and [build guide](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/generated/magicnet-android/docs/build.md)
 
 Rebuild from requirements
-[Product recipe](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/BUILD_PROMPT.md) and [acceptance](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/ACCEPTANCE.md)
+[Product recipe](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/BUILD_PROMPT.md) and [acceptance](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/ACCEPTANCE.md)
 
 Publish a version
-[Release guide](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/docs/releasing.md)
+[Release guide](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/docs/releasing.md)
 
 ## Current state
 
@@ -114,19 +120,19 @@ Published Android package
 [`v1.9.17 / 10635`](https://github.com/LIghtJUNction/MagicNet/releases/tag/v1.9.17)
 
 Recipe
-`0.3.57`
+`0.3.58`
 
 Fixed implementation commit
-`c7ca3d9aa897b511732f92ac237bc0bbad3be845`
+`a0d2bbfd5282e8024fec707eabf647ae8e3d211a`
 
 Fixed sing-box core
 `4899fb136d3932a4bdc92a6a93bd628424e8067f` / `1.15.0-alpha.13`
 
-The recipe defines required behavior; the pinned source provides the maintained implementation; Releases provide installable artifacts. [Verification](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/VERIFICATION.md) records source tests, package checks, Android emulator results and physical-device observations separately.
+The recipe defines required behavior; the pinned source provides the maintained implementation; Releases provide installable artifacts. [Verification](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/VERIFICATION.md) records source tests, package checks, Android emulator results and physical-device observations separately.
 
 A locally built `v1.9.1 / 10619` candidate from source [`5169e071`](https://github.com/LIghtJUNction/magicnet-android/commit/5169e07155a47d16f3c5e610a8aa368cc2d08b02) has been checked on one ARM64 phone: upgrade with configuration retention, HTTPS from an ordinary app UID with a real subscription, navigation across 14 pages, a physical tap opening Zashboard with local node data, and a 10-second cellular interruption followed by 180 seconds of observation. Application HTTPS recovered after the interruption, while the strict upstream connectivity check retained an endpoint-specific degraded result. This device evidence belongs to that candidate; the newer implementation pinned above has separate CI evidence.
 
-Broader OEM coverage, minimum Android/WebView versions and sustained mobile performance remain open; see [verification](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/VERIFICATION.md), [performance](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/PERFORMANCE.md) and [Issue tracking](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/ISSUE_TRIAGE_2026-11-06.md).
+Broader OEM coverage, minimum Android/WebView versions and sustained mobile performance remain open; see [verification](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/VERIFICATION.md), [performance](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/PERFORMANCE.md) and [Issue tracking](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/ISSUE_TRIAGE_2026-11-06.md).
 
 ## Build the maintained implementation
 
@@ -139,7 +145,7 @@ kam build -j 2
 
 ```
 
-Follow the [build guide](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/generated/magicnet-android/docs/build.md) for the pinned Rust, Go, Node, Java and Android toolchains. The complete local package is `generated/magicnet-android/dist/MagicNet.zip` relative to the primary repository.
+Follow the [build guide](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/generated/magicnet-android/docs/build.md) for the pinned Rust, Go, Node, Java and Android toolchains. The complete local package is `generated/magicnet-android/dist/MagicNet.zip` relative to the primary repository.
 
 ## Rebuild from the recipe
 
@@ -156,13 +162,13 @@ recipkg build "$recipe_tmp/magicnet.recipe.tar.gz" --lang zh-CN
 
 ```
 
-`recipkg build` renders a prompt. The agent must implement the product and execute [ACCEPTANCE.md](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/ACCEPTANCE.md). Independent reconstruction starts with an empty implementation directory and the complete Markdown dependency closure; its permitted external assets are defined in the recipe. Keep `.env`, subscriptions, credentials and private device data outside source, archives and prompts.
+`recipkg build` renders a prompt. The agent must implement the product and execute [ACCEPTANCE.md](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/ACCEPTANCE.md). Independent reconstruction starts with an empty implementation directory and the complete Markdown dependency closure; its permitted external assets are defined in the recipe. Keep `.env`, subscriptions, credentials and private device data outside source, archives and prompts.
 
-The eight packages cover the product, control plane, network runtime, packet engine, routing policy, web console, module delivery and shared quality requirements. [DEPENDENCIES.md](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/DEPENDENCIES.md) maps their responsibilities.
+The eight packages cover the product, control plane, network runtime, packet engine, routing policy, web console, module delivery and shared quality requirements. [DEPENDENCIES.md](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/DEPENDENCIES.md) maps their responsibilities.
 
 ## Development and release
 
-Update affected recipes, interfaces and acceptance cases with behavior changes. Verify and push source changes before updating the primary repository's gitlink. [Build and release MagicNet](https://github.com/LIghtJUNction/MagicNet/actions/workflows/release.yml) supports `build`, `verify` and `publish`, version bumping and exact versions; [releasing.md](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/docs/releasing.md) owns the inputs and recovery procedure.
+Update affected recipes, interfaces and acceptance cases with behavior changes. Verify and push source changes before updating the primary repository's gitlink. [Build and release MagicNet](https://github.com/LIghtJUNction/MagicNet/actions/workflows/release.yml) supports `build`, `verify` and `publish`, version bumping and exact versions; [releasing.md](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/docs/releasing.md) owns the inputs and recovery procedure.
 
 Local checks:
 
@@ -176,4 +182,4 @@ python3 scripts/test-check-recipes.py
 
 ## Sources and license
 
-[SOURCE_AUDIT.md](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/SOURCE_AUDIT.md) records inspected source; [PROVENANCE.md](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/recipes/magicnet/PROVENANCE.md) retains attribution and historical anchors, including the v1.8.0 import. MagicNet uses the [MIT License](https://github.com/LIghtJUNction/MagicNet/blob/f0804e5523f6a6440c5f9d17ec89211fc554f1e1/LICENSE); third-party components retain their own licenses.
+[SOURCE_AUDIT.md](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/SOURCE_AUDIT.md) records inspected source; [PROVENANCE.md](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/recipes/magicnet/PROVENANCE.md) retains attribution and historical anchors, including the v1.8.0 import. MagicNet uses the [MIT License](https://github.com/LIghtJUNction/MagicNet/blob/83f23c8a8d1b82c8b3f787ce386a1b09368bf19a/LICENSE); third-party components retain their own licenses.

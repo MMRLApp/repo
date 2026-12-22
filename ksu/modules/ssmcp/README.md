@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/cf367a9fed4684925a194faeb0fb2f61d8464fa5/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/cf367a9fed4684925a194faeb0fb2f61d8464fa5/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -141,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/cf367a9fed4684925a194faeb0fb2f61d8464fa5/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -222,4 +222,29 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/cf367a9fed4684925a194faeb0fb2f61d8464fa5/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/device-login.md)。
+
+## Plugins in Action / 操作菜单中的插件
+
+Open the local authenticated Action browser menu and expand **Plugins**. Refresh
+the two bundled presets, inspect the actual command or endpoint, install disabled,
+and explicitly confirm activation or updating. Enable only accepts an installed
+manifest exactly matching the reviewed bundled preset. Disable and remove modify
+configuration, not the external program. Custom manifests are managed separately
+with the local privileged CLI and reviewed by their owner.
+
+Plugins use the existing configuration under `/data/adb/ssmcp/config.d`. No
+third-party software is installed by this menu. Desktop Commander needs its
+local executable on the publisher's PATH; p2mcp needs the already-running
+local endpoint. Configuration enabled is not a runtime health check. Since
+the Magisk publisher runs with privileged system permissions, a stdio plugin
+can inherit those permissions and environment; this is **not** a sandbox.
+Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/plugins.md).
+
+在模块「操作」的本地认证网页展开「插件」：刷新内置 p2mcp 和
+Desktop Commander 预设，检查实际命令或端点，先安装为禁用配置，再明确
+确认启用或更新。启用只接受与已审核预设相同的现有清单。禁用或移除仅修改
+`/data/adb/ssmcp/config.d` 中的配置，不卸载外部程序。自定义清单由所有者
+在本地特权 CLI 中独立审核管理。不会自动安装依赖；配置启用不代表服务
+就绪。Magisk 发布端具有特权，stdio 进程可能继承发布端权限和环境，
+并非沙箱。请独立验证依赖来源，只启用可信程序。

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797944686.237
+    "timestamp": 1797978891.523
   },
   "modules": [
     {
@@ -307,7 +307,7 @@
       "size": 24416106,
       "permissions": [],
       "features": {},
-      "stars": 69,
+      "stars": 72,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796055085,
@@ -695,7 +695,7 @@
       "size": 11526520,
       "permissions": [],
       "features": {},
-      "stars": 31,
+      "stars": 34,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -1699,7 +1699,7 @@
       "size": 11455471,
       "permissions": [],
       "features": {},
-      "stars": 561,
+      "stars": 562,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793433107,
@@ -2955,7 +2955,7 @@
       "size": 3450,
       "permissions": [],
       "features": {},
-      "stars": 104,
+      "stars": 108,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241,
@@ -3056,11 +3056,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
       "added": 1796936372,
-      "timestamp": 1797879117.06,
+      "timestamp": 1797975729.272,
       "size": 52954953,
       "permissions": [],
       "features": {},
-      "stars": 257,
+      "stars": 258,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796936372,
@@ -3284,7 +3284,7 @@
       "size": 975589,
       "permissions": [],
       "features": {},
-      "stars": 82,
+      "stars": 81,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791779976,
@@ -3325,7 +3325,7 @@
       "size": 3384620,
       "permissions": [],
       "features": {},
-      "stars": 18,
+      "stars": 19,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -4407,7 +4407,7 @@
         "tools"
       ],
       "added": 1797181463,
-      "timestamp": 1797933094.78,
+      "timestamp": 1797975729.272,
       "size": 6421920,
       "permissions": [],
       "features": {},
@@ -4574,7 +4574,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791709999,
-      "timestamp": 1797698657.217,
+      "timestamp": 1797945178.208,
       "size": 175529,
       "permissions": [],
       "features": {},
@@ -4778,8 +4778,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.28.1",
-      "versionCode": 102801,
+      "version": "v1.29",
+      "versionCode": 102900,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -4796,28 +4796,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
-      "added": 1796306317,
-      "timestamp": 1797904334.645,
-      "size": 66835836,
+      "added": 1796657281,
+      "timestamp": 1797975729.272,
+      "size": 66838805,
       "permissions": [],
       "features": {},
-      "stars": 140,
+      "stars": 141,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796306317,
+        "added": 1796657281,
         "source": "https://github.com/VD171/VD-Backup",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796306317,
-          "version": "v1.22",
-          "versionCode": 102200,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-lite.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.22.md",
-          "size": 65582704
-        },
         {
           "timestamp": 1796657281,
           "version": "v1.22.1",
@@ -4889,6 +4881,14 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.28.1.md",
           "size": 66835836
+        },
+        {
+          "timestamp": 1797975709,
+          "version": "v1.29",
+          "versionCode": 102900,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.29.md",
+          "size": 66838805
         }
       ]
     },
@@ -5210,7 +5210,7 @@
       "size": 45450,
       "permissions": [],
       "features": {},
-      "stars": 2,
+      "stars": 3,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796123930,
@@ -5566,7 +5566,7 @@
       "size": 1632309,
       "permissions": [],
       "features": {},
-      "stars": 30,
+      "stars": 31,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797071909,
@@ -5676,7 +5676,7 @@
       "size": 7985606,
       "permissions": [],
       "features": {},
-      "stars": 139,
+      "stars": 140,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
@@ -5729,7 +5729,7 @@
       "size": 6638473,
       "permissions": [],
       "features": {},
-      "stars": 11674,
+      "stars": 11680,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -5747,12 +5747,12 @@
           "size": 6638473
         },
         {
-          "timestamp": 1797940126,
-          "version": "1.5.3 (895-52818d9-release)",
-          "versionCode": 895,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-895/Zygisk-Next-1.5.3-895-52818d9-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__895-52818d9-release_.md",
-          "size": 7141712
+          "timestamp": 1797947731,
+          "version": "1.5.3 (897-3b2ff17-release)",
+          "versionCode": 897,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-897/Zygisk-Next-1.5.3-897-3b2ff17-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__897-3b2ff17-release_.md",
+          "size": 7146709
         }
       ]
     }
