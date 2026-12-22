@@ -2,7 +2,7 @@
   
 # MagicNet
 
-![](/assets/3014dc2b90f62eca.gif)![](/assets/c1d899200f734245.svg)
+![](/assets/3014dc2b90f62eca.gif)![](/assets/001dda7cd409b2e7.svg)
 
   After installing the module, add one subscription URL to get started.
 
