@@ -265,7 +265,7 @@ whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downg
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#0274662c72706b743a42726f2c6f67)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#afd9cb81dfddc6d997efdfc281c2ca)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
