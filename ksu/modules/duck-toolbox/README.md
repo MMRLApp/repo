@@ -29,7 +29,7 @@ diagnostics in the WebUI. It is disabled by default and requires explicit enabli
 saved enable settings are retained. Injection requires Zygisk and a saved nonempty
 configuration. Full-mode global scripts also wait for configuration; explicitly
 selected scripts-only mode can run without a fingerprint. A separate stop control works
-during tasks, invalid configuration and pending recovery; configuration is retained. The management code remains MIT; see [licensing boundaries](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/THIRD_PARTY_NOTICES.md).
+during tasks, invalid configuration and pending recovery; configuration is retained. The management code remains MIT; see [licensing boundaries](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/THIRD_PARTY_NOTICES.md).
 
 - 
 **Device Faker**: per-app device profiles and reusable templates from
@@ -39,12 +39,18 @@ imports, reports conflicting assignments and restores the previous configuration
 An offline library includes 207 community device presets from [Issue #48](https://github.com/eltavine/Duck-ToolBox/issues/48),
 with searchable identities, editable source fields and fingerprint mismatch notices.
 Configuration and power controls are independent; empty defaults target no apps.
+New profiles start from a built-in Pixel 7 identity, and each profile can opt
+into a stable random device identity (`[identity] seed`) that replaces SSAID,
+DRM, serial, telephony, MAC, sensor, storage and MediaStore directory metadata,
+WebView UA and AndroidX UA-CH metadata, Google Play/AdServices ID, Firebase
+installation ID and Vulkan identifiers inside the selected app only. KeyMint
+attestation IDs are written only on devices that support OhMyKeymint.
 Its GPLv3 engine shares the toolbox’s single Zygisk library with PI,
 with explicit callback ordering and parent disable/removal gates. Reboot after installation.
 Requires Zygisk and ARM64 apps. Global property/DPI options require acknowledgement;
 process-local changes require an app restart, and failed global cleanup needs reboot.
 Online template downloads are not embedded. Actual injection needs device validation.
-See [build, lifecycle and protocol](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/components/device-faker/README.md).
+See [build, lifecycle and protocol](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/device-faker/README.md).
 
 - 
 **Miscellaneous → Language spoofing**: per-app, per-Android-user language rules
@@ -52,7 +58,7 @@ for Java locale APIs, app/system resources and common native property reads.
 Requires working Zygisk; configuration and activation are separate. It leaves the
 device language unchanged. Restart target apps after changes. Native/custom language
 logic may bypass it and advertisement removal is not guaranteed. See the
-[component, build requirements and device validation procedure](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/components/language-spoof/README.md).
+[component, build requirements and device validation procedure](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/language-spoof/README.md).
 
 - 
 **Tricky Store manager**: a complete port of KOWX712's
@@ -106,7 +112,7 @@ explicit device and issuance configuration and never falls back to experimental 
 - Private output uses owner-only permissions, atomic publication and readback checks;
 installation through the Tricky Store manager remains a separate action.
 
-- See [input formats, supported combinations and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/rkp-materials.md).
+- See [input formats, supported combinations and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/rkp-materials.md).
 Synthetic server tests cover the local flow; real-material server acceptance and a
 successful production keybox export have **not** been verified for the import path.
 
@@ -200,7 +206,7 @@ the device's `libkphproxy.so`. Both paths auto-fill identifiers and support dry 
 TrustKernel prepares and writes `rkp_flag` and `attestation_ids`, with private request
 files, isolated vendor calls, timeouts and partial-write reports. Its existence check does not
 verify payload equality; MEID entries are explicitly reported as omitted on this path.
-See [backend contracts, ABI evidence and compatibility limits](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/trustkernel-provisioning.md).
+See [backend contracts, ABI evidence and compatibility limits](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/trustkernel-provisioning.md).
 
 - 
 **Kernel modules**: Linux kernel module inventory and runtime management.
@@ -230,7 +236,7 @@ A 30-second worker timeout reports an unknown outcome: terminating userspace can
 or reliably cancel a kernel init/exit routine. Missing or abnormal worker results also
 report an unknown outcome. Refresh before further action.
 
-- See [source contracts, interface guidance and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/kernel-modules.md).
+- See [source contracts, interface guidance and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/kernel-modules.md).
 
 - 
 **Linux environments**: import trusted ARM64 `.tar` / `.tar.gz` root filesystems,
@@ -238,14 +244,14 @@ start and stop them, copy a terminal entry command, configure foreground service
 read bounded logs and opt into boot startup. Private mounts use PID namespaces when
 available, with cgroup v2 cleanup on kernels without them. Commands run as ROOT and
 share Android's kernel and network; chroot is not a security sandbox. See
-[requirements, lifecycle and verification](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/linux-env.md).
+[requirements, lifecycle and verification](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/linux-env.md).
 
 - 
 **ZRAM & swap**: existing ZRAM swap devices, compression and physical-memory statistics,
 capacity/algorithm/priority changes, same-boot parameter restoration and opt-in boot plans.
 Runtime changes require confirmation and Android ARM64 root. Devices managed by mmd,
 using writeback/secondary compression, mounted or held by another block device are protected.
-Other swap areas are read-only. See [source contracts and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/zram.md).
+Other swap areas are read-only. See [source contracts and verification limits](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/zram.md).
 
 - 
 **Module & updates**: version and device summary, stable and canary updates with
@@ -364,7 +370,7 @@ together as a GitHub prerelease. Tags use `nightly-<8-character commit hash>-<UT
 (for example, `nightly-1234abcd-20261011T120000123456Z`). These releases do not replace
 the latest stable release; Telegram uploads continue on push builds.
 Published module ZIPs include GitHub build-provenance and SBOM attestations, an SPDX
-inventory and checksums. See [release verification and inventory coverage](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/docs/supply-chain.md).
+inventory and checksums. See [release verification and inventory coverage](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/docs/supply-chain.md).
 The `*-verified` Actions artifact contains the exact ZIP for each edition. The legacy
 nightly.link directory archive is packaged separately and has a different digest.
 The **Stable** workflow runs when the `version` field changes in
@@ -427,9 +433,14 @@ WebUI asks for confirmation before submitting either operation.
 `rkp-device status` identifies the SoC from manufacturer aliases, SoC part numbers,
 hardware properties and the kernel's [SoC family/machine attributes](https://www.kernel.org/doc/rustdoc/latest/kernel/soc/struct.Attributes.html). It reports the raw
 evidence and distinguishes Qualcomm, MediaTek, another vendor, unknown and conflicting information.
-Unknown or conflicting information blocks issuance rather than guessing. These local
-checks do not establish firmware ABI compatibility or server acceptance. The status format
-uses feature contract 6; update the backend and WebUI together.
+Unknown or conflicting information blocks issuance. On supported Android hosts the status
+also reads AIDL `getHardwareInfo` from the default and StrongBox services when accessible.
+HAL versions 3 and newer report the legacy CSR entry as removed and the V2 entry as
+supported. Older versions leave V2 support unknown. The native issuer prerequisites
+are reported separately from AIDL capabilities. The probe reads metadata without
+generating a CSR or contacting the provisioning server. The status uses feature
+contract 7 with optional AIDL capability fields.
+[AOSP RKP AIDL](https://android.googlesource.com/platform/hardware/interfaces/+/1a56e38edc2f2f6189ef405ee1edce554e15cbc0/security/rkp/aidl/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl)
 
 For offline identity checks, raw input must contain exactly 32 bytes unless `--offset`
 selects a 32-byte slice of a larger capture. Hex input must contain exactly 64 hexadecimal
@@ -515,7 +526,7 @@ build records its exact Git commit, and packaging rejects a dirty or mismatched
 source checkout or WebUI source link. Both feature footers link to the source at
 the exact build commit, including the build scripts and dependency lockfiles.
 The pinned build/dependency script is `scripts/build-play-integrity.py`.
-See [the rule review](https://github.com/eltavine/Duck-ToolBox/blob/3e872632382357c91e0f94b5de6f028f0a6984b8/components/play-integrity/RULES.md) for original sources
+See [the rule review](https://github.com/eltavine/Duck-ToolBox/blob/7b298b0d0a6952d6e603d3c3a96ff4dcc908537c/components/play-integrity/RULES.md) for original sources
 and required device validation.
 
 To build Lite using the Android backend prerequisites above:

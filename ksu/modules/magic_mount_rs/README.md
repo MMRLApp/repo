@@ -6,10 +6,10 @@
 
 [![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_en.md)
 [![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_ru.md)
-[![](/assets/218260b62be75b93.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
+[![](/assets/1399dbb02c21d6f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
 [![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
 [![](/assets/cae660dfbbc46007.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
-[![](/assets/9b55e26579f52d7a.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
+[![](/assets/b5136144699e8a83.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
 [![](/assets/f12b379cf93f7c50.svg)](https://t.me/mmrs_ci)
 
 ## **简介**

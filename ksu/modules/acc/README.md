@@ -1,11 +1,11 @@
 **English** |
-  [Français](https://github.com/Infiniti151/acc-with-webui/blob/061576eb8f47137e070c0b6301a703198b4102ac/install/translations/fr/README.md) |
-  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/061576eb8f47137e070c0b6301a703198b4102ac/install/translations/ru/README.md) |
-  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/061576eb8f47137e070c0b6301a703198b4102ac/install/translations/tr/README.md)
+  [Français](https://github.com/Infiniti151/acc-with-webui/blob/9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f/install/translations/fr/README.md) |
+  [Русский](https://github.com/Infiniti151/acc-with-webui/blob/9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f/install/translations/ru/README.md) |
+  [Türkçe](https://github.com/Infiniti151/acc-with-webui/blob/9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f/install/translations/tr/README.md)
 
 # Advanced Charging Controller (ACC) with WebUI
 
-[![](/assets/ef759488250a47dc.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/8374bc1a5e7d7e0e.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/4bb954e4fad43439.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/7ec80e230e37c17e.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/7ae04b1139760a87.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/9566eb9cb432ba5a.svg)](https://crowdin.com/project/acc-with-webui)
+[![](/assets/ef759488250a47dc.svg)](https://github.com/Infiniti151/acc-with-webui/actions/workflows/build.yml) [![](/assets/8374bc1a5e7d7e0e.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/4bb954e4fad43439.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/webui/package.json) [![](/assets/fdb311b4798095f2.svg)](https://biomejs.dev/) [![](/assets/7ec80e230e37c17e.svg)](https://github.com/Infiniti151/acc-with-webui/blob/dev/License.md) [![](/assets/7ae04b1139760a87.svg)](https://github.com/Infiniti151/acc-with-webui/releases) [![](/assets/9566eb9cb432ba5a.svg)](https://crowdin.com/project/acc-with-webui)
 
 Important
 
@@ -117,9 +117,9 @@ Translations are synchronized continuously to Crowdin. A language is included in
 
 - [Google Pixel Devices](#user-content-google-pixel-devices)
 
-- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/061576eb8f47137e070c0b6301a703198b4102ac/override_battery_mah_capacity)
+- [Override Battery mAh Capacity](https://github.com/Infiniti151/acc-with-webui/blob/9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f/override_battery_mah_capacity)
 
-- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/061576eb8f47137e070c0b6301a703198b4102ac/override_broken_temperature_sensor)
+- [Override Broken Temperature Sensor](https://github.com/Infiniti151/acc-with-webui/blob/9a5a101039ec6abbbcd21a7eb77aa09fdf54f73f/override_broken_temperature_sensor)
 
 - [FREQUENTLY ASKED QUESTIONS (FAQ)](#user-content-frequently-asked-questions-faq)
 

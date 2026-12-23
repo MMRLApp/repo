@@ -2,10 +2,10 @@
 
   ![](/assets/76fb192988a24bc5.png)
 
-  [![](/assets/b8864621e51aa006.svg)](https://github.com/VD171/VD-Backup/releases/latest)
+  [![](/assets/e3e51dff648a6966.svg)](https://github.com/VD171/VD-Backup/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Backup/blob/1b048813237481af187a3429eb233f4f12e317f6/LICENSE)
   [![](/assets/e5b6bc55ef56afc8.svg)](https://github.com/VD171/VD-Backup/releases)
-  [![](/assets/478b254dbd5b0061.svg)](https://github.com/VD171/VD-Backup/stargazers)
+  [![](/assets/59a2bca1b96b2fcc.svg)](https://github.com/VD171/VD-Backup/stargazers)
 
   **Full app and data backup and restore as root, driven entirely from a WebUI.**
 
@@ -226,7 +226,7 @@ no feed is reachable.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#196f7d37696b706f2159697437747c)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f98f9dd7898b908fc1b98994d7949c)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

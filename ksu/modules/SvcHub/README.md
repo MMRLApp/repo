@@ -18,11 +18,14 @@
       ![](/assets/d0f34d66cf3e6c65.svg)
     ](https://www.gnu.org/software/bash/)
     [
-      ![](/assets/6db2fa65122ef0d4.svg)
+      ![](/assets/0bc427bf611c7a51.svg)
     ](https://kernelsu.org/)
     [
       ![](/assets/ac0c2431c7f05b4d.svg)
     ](https://github.com/LimpidMo/SvcHub/blob/master/LICENSE)
+    [
+      ![](/assets/f54f2e8e64fd9c75.svg)
+    ](https://t.me/mkbkhouse)
     [
       ![](/assets/9792169e3622112d.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
@@ -34,7 +37,7 @@
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
-     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/8e2df34975f690965410342757dfd35be4910f47/README.en.md) 
+     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/6c84e3d751e2857a0679dbc92cc695f9ee05512c/README.en.md) 
   
     在线文档：[limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)
   
@@ -51,11 +54,11 @@
 
 启停策略
 二进制更新
-配置编辑
+资源下载
 
 ![](/assets/62bff8faf5dd4caa.png)
 ![](/assets/8726f39af5ab0c0d.png)
-![](/assets/c442147f64844298.png)
+![](/assets/f83f3b79abdab315.png)
 
 ## 核心功能
 
@@ -97,17 +100,23 @@ Note
 
 - [简介](https://limpidmo.github.io/SvcHub/guide/) — 模块定位与基本概念
 
+- [服务配置示例](https://limpidmo.github.io/SvcHub/guide/examples) — Termux 服务与二进制服务配置范例
+
+- [注意事项](https://limpidmo.github.io/SvcHub/guide/notes) · [常见问题](https://limpidmo.github.io/SvcHub/guide/faq) — 使用须知与排错
+
+**功能介绍**
+
 - [启停功能](https://limpidmo.github.io/SvcHub/guide/features) — 定时 / 亮屏 / Wi-Fi 启停与优先级
 
 - [巡检保活](https://limpidmo.github.io/SvcHub/guide/keepalive) — 巡检间隔与服务保活机制
 
-- [服务配置示例](https://limpidmo.github.io/SvcHub/guide/examples) — Termux 服务与二进制服务配置范例
+**服务配置参考**
 
 - [Termux 服务](https://limpidmo.github.io/SvcHub/guide/termux) · [二进制服务](https://limpidmo.github.io/SvcHub/guide/binary) — 两类服务的配置参考
 
 - [更新配置](https://limpidmo.github.io/SvcHub/guide/update) — 二进制服务更新 JSON 配置
 
-- [注意事项](https://limpidmo.github.io/SvcHub/guide/notes) · [常见问题](https://limpidmo.github.io/SvcHub/guide/faq) — 使用须知与排错
+**其他**
 
 - [更新日志](https://limpidmo.github.io/SvcHub/guide/changelog) — 各版本变更记录
 
@@ -132,10 +141,10 @@ Note
 若你觉得好用，欢迎给仓库来个 Star ⭐，你的支持是更新维护的最大动力~
 
 ![](/assets/94a630eb99d82ea9.gif)
-[![](/assets/e8284af2950952b9.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
+[![](/assets/08e1e5806e40cd31.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
 
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/8e2df34975f690965410342757dfd35be4910f47/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/6c84e3d751e2857a0679dbc92cc695f9ee05512c/LICENSE)
 
 Copyright (C) 2026 LimpidMo
