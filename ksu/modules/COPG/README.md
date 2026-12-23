@@ -8,7 +8,7 @@
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
 [![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
 [![](/assets/96f5ba25e8bdb8f0.svg)](https://github.com/AlirezaParsi/COPG/releases)
-[![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/b0d19e65c59041d0edbcb011a8c958bd4a5ce070/LICENSE)
+[![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/b3fd7ae3c6a02020fcb60aeb1bb7356395355d09/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
 [![](/assets/9fd0b1577341be05.svg)](#user-content--webui)
@@ -19,7 +19,7 @@
 
 **🌐 Official website — download COPG free & buy COPG PRO: [vendors.copg.my](https://vendors.copg.my/)**
 
-🌐 Languages / 语言：**English** · [简体中文](https://github.com/AlirezaParsi/COPG/blob/b0d19e65c59041d0edbcb011a8c958bd4a5ce070/README.zh.md)
+🌐 Languages / 语言：**English** · [简体中文](https://github.com/AlirezaParsi/COPG/blob/b3fd7ae3c6a02020fcb60aeb1bb7356395355d09/README.zh.md)
 
 ## ✨ Why COPG?
 
@@ -43,7 +43,9 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **CPU Spoofing** `FREE` — report flagship-class silicon for apps that gate features on the chipset.
 
-- **GPU Spoofing** `PRO` ⚠️ — OpenGL renderer/vendor + Vulkan device name, per app.
+- **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the OpenGL and Vulkan GPU name, then unloads. **Full** ⚠️ also fakes the vendor, versions and other GPU values, but stays resident.
+
+- **/sys CPU + GPU** `PRO` ⚠️ — makes the raw `/sys` core count and GPU model match your CPU and GPU spoofs, for apps that skip the normal APIs.
 
 - **Refresh-Rate Spoof** `FREE` ⚠️ — a custom panel refresh rate (120 / 144 / 165 Hz) plus the full supported-modes list.
 
@@ -55,7 +57,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app — runs in a separate process, no risk gate).
 
-- **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address.
+- **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
 
 - **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
 
@@ -83,7 +85,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **Cell Tower** `PRO` ⚠️ — a fake serving cell: area code (LAC/TAC), cell ID (CID/CI/NCI) + optional MCC/MNC, consistent across `getAllCellInfo`.
 
-- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); covers the normal location APIs and Google's Fused/GMS provider.
+- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); covers the normal location APIs and Google's Fused/GMS provider. Also hides the nearby Wi-Fi and cell scans (and blocks raw GNSS) that map services use to work out your real position, so the fake location can't be triangulated around — your own Wi-Fi and data keep working.
 
 - **Per-App Proxy** `PRO` — route one app through your own SOCKS5 / HTTP / SOCKS4 proxy (kernel-level, no interface the app can see, ban-safe). Pair with a matching SIM/region so device, SIM and IP agree.
 
@@ -107,13 +109,19 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **Screenshot + Storage** `FREE` — disable **FLAG_SECURE** device-wide to capture apps that block it (banking, chat, wallets); **No Storage Restrict** re-enables picking Android/data, obb, the SD-card root and Download in the file picker.
 
+- **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open (the `HIDE_OVERLAY_WINDOWS` API), and hide the overlay from apps that detect a covering window through obscured touch events (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
+
 - **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(system_server — this lowers a real security boundary; only install APKs you trust.)*
 
 - **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(out-of-process, audio server, no reboot)*
 
+- **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(out-of-process, audio server, no reboot)*
+
 **🎛️ Comfort Tweaks**
 
 - **Per-App Comfort Tweaks** `FREE` — auto Do-Not-Disturb, disable auto-brightness, keep screen on, stop logging, and a per-app screen DPI — applied only while a tagged game is active, then restored.
+
+- **Spoof Templates** — save an app's spoof settings under a name and apply them to any other apps in one go; each app still gets its own IDs.
 
 🔁 Add or remove devices, games & apps **without a reboot** · 🌍 10-language WebUI · 🎨 Light / Dark / AMOLED themes.
 

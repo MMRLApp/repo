@@ -1,18 +1,18 @@
 # altdb
 
-A standalone, TLS-only ADB daemon for KernelSU over local-network TCP or guest-to-host `vsock`.
+A standalone, TLS-only ADB daemon for KernelSU over local-network TCP, guest-to-host `vsock`, or a controlled Unix domain socket.
 
 Connect with the standard `adb` client and manage pairing, ports, interfaces, and permissions from the KernelSU WebUI. System `adbd` and its existing keys are left untouched.
 
 ## Highlights
 
-- **TLS 1.3 only**: TCP connections use 6-digit SPAKE2 pairing and per-host key authorization with no plaintext fallback. `vsock` authenticates the VM host (CID 2) directly via TLS without pairing.
+- **TLS 1.3 only**: TCP connections use 6-digit SPAKE2 pairing and per-host key authorization with no plaintext fallback. `vsock` and `unix` authenticate verified host peers directly via TLS without pairing.
 
 - **Privilege separation**: Network parsing runs in an unprivileged `altdb_net` worker (UID 2000, root escalation blocked via KernelSU), while each ADB service runs in its own isolated child process.
 
 - **Everyday ADB support**: Interactive and non-interactive shell, `push`/`pull` file sync, app install/uninstall, `logcat`, `reboot`, and `forward`/`reverse` port forwarding.
 
-- **Flexible networking**: Auto-binds active Wi-Fi IPv4 interfaces with mDNS discovery by default, or bind specific interfaces (Ethernet, VPN, cellular) with per-interface socket binding and ingress filtering.
+- **Flexible networking**: Auto-binds active Wi-Fi IPv4 interfaces with mDNS discovery by default, or bind specific interfaces (Ethernet, VPN, cellular) with per-interface socket binding and ingress filtering. `vsock` and `unix` operate independently of network interfaces and IP addresses.
 
 - **Clean lifecycle**: Starts early during `post-fs-data`, yields automatically whenever system debugging is enabled, supports KernelSU hot install, and preserves active sessions across framework-only soft restarts.
 
@@ -29,6 +29,8 @@ Connect with the standard `adb` client and manage pairing, ports, interfaces, an
 - **TCP**: reachable IPv4 network
 
 - **vsock**: VM environment with `AF_VSOCK` transport
+
+- **Unix**: local or container host able to reach `/data/adb/altdb/transport.sock`
 
 ## Quick Start (TCP)
 
@@ -56,7 +58,7 @@ Pairing and connection use different ports. A pairing window stays open for 5 mi
 
 - **Enable / disable**: Toggle altdb using the WebUI master switch, the KernelSU module **Action** button, or `altdb ctl toggle`. Turning it off persists the state and disconnects active sessions.
 
-- **System debugging coexistence**: Both TCP and `vsock` backends automatically pause while system USB or wireless debugging is enabled (or system `adbd` is running), closing listeners and sessions. Once debugging is turned off and `adbd` has stopped, altdb resumes automatically in `shell` mode.
+- **System debugging coexistence**: All backends automatically pause while system USB or wireless debugging is enabled (or system `adbd` is running), closing listeners and sessions. Once debugging is turned off and `adbd` has stopped, altdb resumes automatically in `shell` mode.
 
 ## Settings
 
@@ -68,7 +70,7 @@ Description
 
 **Transport backend**
 `TCP`
-Choose between `TCP` and `vsock`. Switching disconnects sessions and closes pairing; TCP settings are saved while hidden in `vsock` mode.
+Choose between `TCP`, `vsock`, and `Unix`. Switching disconnects sessions and closes pairing; TCP settings are saved while hidden in non-TCP modes.
 
 **Connection port** *(TCP)*
 `Random`
@@ -81,6 +83,14 @@ Advertises connection and pairing services on bound LAN interfaces (`Wi-Fi` / Et
 **Network interfaces** *(TCP)*
 `Auto (Wi-Fi)`
 Automatically binds active Wi-Fi IPv4 interfaces when none are selected, or binds only selected interfaces (Ethernet, VPN, cellular, etc.) with per-interface socket binding and ingress filtering.
+
+**Require host PID namespace** *(Unix)*
+`Off`
+Connections always require `SO_PEERCRED` `uid == 0`. When enabled, `SO_PEERCRED` also requires `pid == 0` (a root peer outside the container's PID namespace).
+
+**Peer SELinux context** *(Unix)*
+*(empty)*
+Optional. When set, verifies the peer's exact SELinux context via `SO_PEERSEC`.
 
 **Allow adb root**
 `Off`
@@ -122,6 +132,20 @@ adb connect 127.0.0.1:15555
 
 ```
 
+## Unix Socket Backend
+
+Select **Unix** in the WebUI (or set `"backend": "unix"` in the configuration). This backend listens on `/data/adb/altdb/transport.sock` (`0600`) inside altdb's private state directory with no extra mounts required, and operates independently of Wi-Fi, Ethernet, and IP addresses.
+
+Every accepted connection is verified in the kernel before TLS starts:
+
+- `SO_PEERCRED` always requires `uid == 0`.
+
+- When `"unix_require_ancestor_pidns": true` is enabled (off by default), `SO_PEERCRED` also requires `pid == 0`, which Linux reports only for peers in an ancestor PID namespace outside the container.
+
+- When `"unix_peer_context"` is set (for example `"u:r:host_daemon:s0"`), `SO_PEERSEC` must match that exact SELinux context.
+
+Peers prove possession of their ADB key over TLS 1.3 without TCP pairing records. A host bridge running in the parent namespace can connect via `/proc/<container_init_pid>/root/data/adb/altdb/transport.sock` and forward a loopback TCP port to `adb connect`.
+
 ## CLI
 
 The binary is installed at `/data/adb/modules/altdb/bin/altdb` (CLI output is always in English):
@@ -144,8 +168,8 @@ altdb doctor           # Check KernelSU version, UAPI, and escalation isolation
 
 ## Documentation
 
-- [Architecture & Security Boundaries](https://github.com/Dr-TSNG/altdb/blob/c0f861c5b41b220653eb920417ddb37dae65251e/docs/ARCHITECTURE.md)
+- [Architecture & Security Boundaries](https://github.com/Dr-TSNG/altdb/blob/41f609c4dd0ba4f7b136dbcab632ba2208e23024/docs/ARCHITECTURE.md)
 
-- [Building & Development](https://github.com/Dr-TSNG/altdb/blob/c0f861c5b41b220653eb920417ddb37dae65251e/docs/BUILD.md)
+- [Building & Development](https://github.com/Dr-TSNG/altdb/blob/41f609c4dd0ba4f7b136dbcab632ba2208e23024/docs/BUILD.md)
 
-- [Validation Notes](https://github.com/Dr-TSNG/altdb/blob/c0f861c5b41b220653eb920417ddb37dae65251e/docs/VALIDATION.md)
+- [Validation Notes](https://github.com/Dr-TSNG/altdb/blob/41f609c4dd0ba4f7b136dbcab632ba2208e23024/docs/VALIDATION.md)

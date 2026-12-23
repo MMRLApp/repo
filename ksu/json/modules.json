@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797997860.055
+    "timestamp": 1798030082.925
   },
   "modules": [
     {
@@ -89,7 +89,7 @@
       "size": 391550,
       "permissions": [],
       "features": {},
-      "stars": 27,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -195,7 +195,7 @@
       "size": 188065,
       "permissions": [],
       "features": {},
-      "stars": 4,
+      "stars": 5,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794060061,
@@ -404,11 +404,11 @@
         "tools"
       ],
       "added": 1792068909,
-      "timestamp": 1796531683,
+      "timestamp": 1798010315.446,
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 142,
+      "stars": 143,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -660,7 +660,7 @@
       "size": 9981861,
       "permissions": [],
       "features": {},
-      "stars": 160,
+      "stars": 161,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -1054,7 +1054,7 @@
       "size": 3543445,
       "permissions": [],
       "features": {},
-      "stars": 40,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795296234,
@@ -1298,8 +1298,8 @@
     {
       "id": "COPG",
       "name": "COPG",
-      "version": "7.8.3",
-      "versionCode": 783,
+      "version": "7.9.5",
+      "versionCode": 795,
       "author": "AlirezaParsi",
       "description": "Advanced Android customization & spoofing — per-app device, CPU, GPU, Build, SIM, DRM and ID control with a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/README.md",
@@ -1314,8 +1314,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4b6804c0f27f12f5.png",
       "added": 1792694429,
-      "timestamp": 1796981989,
-      "size": 12276455,
+      "timestamp": 1798027834.035,
+      "size": 12398456,
       "permissions": [],
       "features": {},
       "stars": 458,
@@ -1382,14 +1382,22 @@
           "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.3/COPG-v7.8.3.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/changelogs/7.8.3.md",
           "size": 12276455
+        },
+        {
+          "timestamp": 1798027783,
+          "version": "7.9.5",
+          "versionCode": 795,
+          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/changelogs/7.9.5.md",
+          "size": 12398456
         }
       ]
     },
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.25-vd",
-      "versionCode": 602500,
+      "version": "v6.26.1-vd",
+      "versionCode": 602601,
       "author": "VD171",
       "description": "Globally spoof your device fingerprint and build properties so that even system apps and the whole device see the forged values.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/README.md",
@@ -1408,11 +1416,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
       "added": 1796168420,
-      "timestamp": 1797900095.186,
-      "size": 919533,
+      "timestamp": 1798018288,
+      "size": 927299,
       "permissions": [],
       "features": {},
-      "stars": 212,
+      "stars": 211,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1476,6 +1484,22 @@
           "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.25-vd.md",
           "size": 919533
+        },
+        {
+          "timestamp": 1798017200,
+          "version": "v6.26-vd",
+          "versionCode": 602600,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.26-vd.md",
+          "size": 927290
+        },
+        {
+          "timestamp": 1798018288,
+          "version": "v6.26.1-vd",
+          "versionCode": 602601,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.26.1-vd.md",
+          "size": 927299
         }
       ]
     },
@@ -1652,7 +1676,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 970,
+      "stars": 972,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -2244,7 +2268,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796087692,
-      "timestamp": 1797940219.921,
+      "timestamp": 1798002230.382,
       "size": 950499,
       "permissions": [],
       "features": {},
@@ -2790,7 +2814,7 @@
       "size": 27300879,
       "permissions": [],
       "features": {},
-      "stars": 54,
+      "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792255814,
@@ -2889,7 +2913,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 682,
+      "stars": 683,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -2951,7 +2975,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795337241,
-      "timestamp": 1797773216,
+      "timestamp": 1798018421.364,
       "size": 3450,
       "permissions": [],
       "features": {},
@@ -3041,8 +3065,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.17",
-      "versionCode": 10635,
+      "version": "v1.9.19",
+      "versionCode": 10637,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3055,36 +3079,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1796936372,
-      "timestamp": 1797975729.272,
-      "size": 52954953,
+      "added": 1796970796,
+      "timestamp": 1798023976.96,
+      "size": 53119212,
       "permissions": [],
       "features": {},
-      "stars": 258,
+      "stars": 257,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796936372,
+        "added": 1796970796,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796936372,
-          "version": "v1.9.8",
-          "versionCode": 10626,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.8/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.8.md",
-          "size": 61604516
-        },
-        {
-          "timestamp": 1796963390,
-          "version": "v1.9.9",
-          "versionCode": 10627,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.9/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.9.md",
-          "size": 61608024
-        },
         {
           "timestamp": 1796970796,
           "version": "v1.9.10",
@@ -3148,6 +3156,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.17/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.17.md",
           "size": 52954953
+        },
+        {
+          "timestamp": 1798006483,
+          "version": "v1.9.18",
+          "versionCode": 10636,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.18/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.18.md",
+          "size": 53119356
+        },
+        {
+          "timestamp": 1798023878,
+          "version": "v1.9.19",
+          "versionCode": 10637,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.19/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.19.md",
+          "size": 53119212
         }
       ]
     },
@@ -3470,110 +3494,38 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v8.9.4",
-      "versionCode": 1214,
+      "version": "v9.0.0",
+      "versionCode": 1234,
       "author": "Fanju",
-      "description": "Android sing-box 透明代理模块，支持 eBPF、TUN、节点订阅和应用代理。",
+      "description": "基于 sing-box 的跨平台透明代理工具；Android 模块支持 eBPF、TUN、订阅与应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
-      "support": "https://github.com/Fanju6/NetProxy-Magisk/issues",
+      "support": "https://github.com/NetProxy-Project/NetProxy/issues",
       "categories": [
         "network",
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1795738554,
-      "timestamp": 1797826906,
-      "size": 18584573,
+      "added": 1797946853,
+      "timestamp": 1798007806.988,
+      "size": 24250772,
       "permissions": [],
       "features": {},
-      "stars": 1566,
+      "stars": 1575,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795738554,
+        "added": 1797946853,
         "source": "https://github.com/NetProxy-Project/NetProxy-KernelSU",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
         {
-          "timestamp": 1795738554,
-          "version": "v8.7.4",
-          "versionCode": 1134,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.4/netproxy-1134-v8.7.4.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.4.md",
-          "size": 28085826
-        },
-        {
-          "timestamp": 1797206851,
-          "version": "v8.7.5",
-          "versionCode": 1144,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.5/netproxy-1144-v8.7.5.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.5.md",
-          "size": 28815930
-        },
-        {
-          "timestamp": 1797290810,
-          "version": "v8.7.6",
-          "versionCode": 1158,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.6/netproxy-1158-v8.7.6.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.6.md",
-          "size": 28835399
-        },
-        {
-          "timestamp": 1797318000,
-          "version": "v8.7.7",
-          "versionCode": 1166,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.7.7/netproxy-1166-v8.7.7.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.7.7.md",
-          "size": 28829121
-        },
-        {
-          "timestamp": 1797420878,
-          "version": "v8.8.0",
-          "versionCode": 1175,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.8.0/netproxy-1175-v8.8.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.8.0.md",
-          "size": 18554531
-        },
-        {
-          "timestamp": 1797488409,
-          "version": "v8.9.0",
-          "versionCode": 1192,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.0/netproxy-1192-v8.9.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.0.md",
-          "size": 18427369
-        },
-        {
-          "timestamp": 1797526658,
-          "version": "v8.9.1",
-          "versionCode": 1199,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.1/netproxy-1199-v8.9.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.1.md",
-          "size": 18431465
-        },
-        {
-          "timestamp": 1797553614,
-          "version": "v8.9.2",
-          "versionCode": 1205,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.2/netproxy-1205-v8.9.2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.2.md",
-          "size": 18428833
-        },
-        {
-          "timestamp": 1797778199,
-          "version": "v8.9.3",
-          "versionCode": 1212,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.3/netproxy-1212-v8.9.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.3.md",
-          "size": 18585477
-        },
-        {
-          "timestamp": 1797826906,
-          "version": "v8.9.4",
-          "versionCode": 1214,
-          "zipUrl": "https://github.com/Fanju6/NetProxy-Releases/releases/download/v8.9.4/netproxy-1214-v8.9.4.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v8.9.4.md",
-          "size": 18584573
+          "timestamp": 1797946853,
+          "version": "v9.0.0",
+          "versionCode": 1234,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.0.0/netproxy-1234-v9.0.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.0.0.md",
+          "size": 24250772
         }
       ]
     },
@@ -3659,7 +3611,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 921,
+      "stars": 928,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4395,8 +4347,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.6",
-      "versionCode": 3006,
+      "version": "v0.30.8",
+      "versionCode": 3008,
       "author": "LIghtJUNction",
       "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4407,36 +4359,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1797232114,
-      "timestamp": 1797991834.222,
-      "size": 6560390,
+      "added": 1797448521,
+      "timestamp": 1798011456,
+      "size": 6589268,
       "permissions": [],
       "features": {},
-      "stars": 21,
+      "stars": 22,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797232114,
+        "added": 1797448521,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797232114,
-          "version": "v0.27.2",
-          "versionCode": 2702,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.2/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.27.2.md",
-          "size": 6310672
-        },
-        {
-          "timestamp": 1797447445,
-          "version": "v0.28.0",
-          "versionCode": 2800,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.28.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.28.0.md",
-          "size": 6310878
-        },
         {
           "timestamp": 1797448521,
           "version": "v0.28.1",
@@ -4500,6 +4436,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.6.md",
           "size": 6560390
+        },
+        {
+          "timestamp": 1798007669,
+          "version": "v0.30.7",
+          "versionCode": 3007,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.7/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.7.md",
+          "size": 6577864
+        },
+        {
+          "timestamp": 1798011456,
+          "version": "v0.30.8",
+          "versionCode": 3008,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.8.md",
+          "size": 6589268
         }
       ]
     },
@@ -4579,7 +4531,7 @@
       "size": 175529,
       "permissions": [],
       "features": {},
-      "stars": 54,
+      "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4757,7 +4709,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 29,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -4919,7 +4871,7 @@
       "size": 2908660,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -5107,8 +5059,8 @@
     {
       "id": "vdinstaller",
       "name": "VD Installer",
-      "version": "v1.11",
-      "versionCode": 101100,
+      "version": "v1.12",
+      "versionCode": 101200,
       "author": "VD171",
       "description": "Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, driven from a KernelSU/APatch/Magisk WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/README.md",
@@ -5126,8 +5078,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0575cd154727829d.png",
       "added": 1796105853,
-      "timestamp": 1797617688,
-      "size": 4159866,
+      "timestamp": 1798010509.672,
+      "size": 4165333,
       "permissions": [],
       "features": {},
       "stars": 55,
@@ -5202,6 +5154,14 @@
           "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.11/VD-Installer-v1.11-universal.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.11.md",
           "size": 4159866
+        },
+        {
+          "timestamp": 1798010487,
+          "version": "v1.12",
+          "versionCode": 101200,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.12.md",
+          "size": 4165333
         }
       ]
     },
@@ -5309,7 +5269,7 @@
       "size": 4865206,
       "permissions": [],
       "features": {},
-      "stars": 230,
+      "stars": 231,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796802180,
@@ -5533,7 +5493,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26249,
+      "stars": 26279,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -5746,7 +5706,7 @@
       "size": 6638473,
       "permissions": [],
       "features": {},
-      "stars": 11680,
+      "stars": 11702,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -5764,12 +5724,12 @@
           "size": 6638473
         },
         {
-          "timestamp": 1797947731,
-          "version": "1.5.3 (897-3b2ff17-release)",
-          "versionCode": 897,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-897/Zygisk-Next-1.5.3-897-3b2ff17-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__897-3b2ff17-release_.md",
-          "size": 7146709
+          "timestamp": 1798009153,
+          "version": "1.5.3 (898-bbb1fe4-release)",
+          "versionCode": 898,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-898/Zygisk-Next-1.5.3-898-bbb1fe4-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__898-bbb1fe4-release_.md",
+          "size": 7139310
         }
       ]
     }

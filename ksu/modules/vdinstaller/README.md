@@ -1,9 +1,9 @@
-**Languages:** English · [العربية](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.ar.md) · [Čeština](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.de.md) · [Español](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.es.md) · [فارسی](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.fa.md) · [Français](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.id.md) · [Italiano](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.it.md) · [日本語](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.ja.md) · [한국어](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.nl.md) · [Polski](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.pl.md) · [Português](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.pt.md) · [Русский](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.ru.md) · [Svenska](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.sv.md) · [ไทย](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.th.md) · [Türkçe](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.tr.md) · [Українська](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.vi.md) · [中文](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.ar.md) · [Čeština](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.cs.md) · [Deutsch](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.de.md) · [Español](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.es.md) · [فارسی](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.fa.md) · [Français](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.fr.md) · [हिन्दी](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.id.md) · [Italiano](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.it.md) · [日本語](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.ja.md) · [한국어](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.ko.md) · [Nederlands](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.nl.md) · [Polski](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.pl.md) · [Português](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.pt.md) · [Русский](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.ru.md) · [Svenska](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.sv.md) · [ไทย](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.th.md) · [Türkçe](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.tr.md) · [Українська](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.uk.md) · [Tiếng Việt](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.vi.md) · [中文](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/README.zh.md)
 
   ![](/assets/c1050c02f03eaf5f.png)
 
   [![](/assets/8856ac880dd63854.svg)](https://github.com/VD171/VD-Installer/releases/latest)
-  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/LICENSE)
+  [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/LICENSE)
   [![](/assets/2cfd7f498f190274.svg)](https://github.com/VD171/VD-Installer/releases)
   [![](/assets/7ca6fb7fa1d656ff.svg)](https://github.com/VD171/VD-Installer/stargazers)
 
@@ -14,7 +14,7 @@
   [Architecture](https://github.com/VD171/VD-Installer/wiki/ARCHITECTURE) ·
   [File structure](https://github.com/VD171/VD-Installer/wiki/FILE-STRUCTURE) ·
   [Binaries](https://github.com/VD171/VD-Installer/wiki/BINARIES) ·
-  [Changelog](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/CHANGELOG.md) ·
+  [Changelog](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/CHANGELOG.md) ·
   [XDA thread](https://xdaforums.com/t/VD-Installer.4809504/)
 
 # VD Installer
@@ -47,6 +47,12 @@ Developer Verification, the toggle is best-effort and says so, never a fake swit
 - **Not "sideloaded":** optionally presents the install source as the Play Store, both the
 installer (at install time) and the initiator (via an ABX-aware `packages.xml` edit).
 
+- **Install as a system app:** optionally mount an app into a systemless system or priv-app
+overlay (with a generated privileged-permission allowlist), instead of a normal user install.
+
+- **Fix an already-installed app too:** spoof the install source of an app you already have, or
+restore it from a saved snapshot.
+
 - **Detached and resumable:** installs run as a detached root process, closing the WebUI never
 interrupts them, and the UI reattaches by operation id.
 
@@ -60,7 +66,7 @@ moment it is flashed.
 
 This project welcomes AI and agent contributors. The engine speaks JSON over a small headless
 contract (`scripts/helper.sh <verb> <base64(JSON)>`), documented in
-[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/docs/AI-AGENTS.md), so an agent can drive every action the WebUI can, do not
+[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/docs/AI-AGENTS.md), so an agent can drive every action the WebUI can, do not
 scrape the WebUI. Patches from AI are held to the same review bar as any other.
 
 ## Install
@@ -74,7 +80,7 @@ The installer keeps only your device's ABI and runs the mandatory `.sha256` inte
 VDInstaller runs as root and installs APKs you choose, turning the package verifier off for an
 install disables a malware scan, so install only APKs you trust. It never weakens device security
 silently: the verifier is restored to its exact prior state by default, and it never touches your
-HMA-OSS setup. Report issues per [SECURITY.md](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/SECURITY.md).
+HMA-OSS setup. Report issues per [SECURITY.md](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/SECURITY.md).
 
 ## Build
 
@@ -99,8 +105,8 @@ no feed is reachable.
 
 ## Documentation
 
-Guides live in [docs/](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/docs/) and mirror to the GitHub wiki. See
-[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/docs/AI-AGENTS.md) for the headless contract.
+Guides live in [docs/](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/docs/) and mirror to the GitHub wiki. See
+[docs/AI-AGENTS.md](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/docs/AI-AGENTS.md) for the headless contract.
 
 ## See also
 
@@ -146,7 +152,7 @@ Guides live in [docs/](https://github.com/VD171/VD-Installer/blob/64d196874fb596
 
 ## License
 
-VDInstaller is licensed under the GNU AGPL-3.0-or-later. See [LICENSE](https://github.com/VD171/VD-Installer/blob/64d196874fb596da9dc7a00559aa960db6c2a9e9/LICENSE). NETWORK COPYLEFT:
+VDInstaller is licensed under the GNU AGPL-3.0-or-later. See [LICENSE](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/LICENSE). NETWORK COPYLEFT:
 run a modified version, even as a service, and you must offer its source.
 
 ## Trademarks

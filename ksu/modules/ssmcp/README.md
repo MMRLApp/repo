@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -38,7 +38,7 @@ Open **Action → Install or check app** in Magisk or KernelSU. The interactive 
 
 ### Bash and sudo
 
-Open **Action → Bash & sudo** to view or edit `/data/adb/ssmcp/shell.toml`. The next command receives the saved PATH. Each sudo request reads the latest policy.
+Open **Action → Plugins → Unix command-line environment → Configuration** to view or edit `/data/adb/ssmcp/shell.toml`. The next command receives the saved PATH. Each sudo request reads the latest policy.
 
 Both `/bash` and the compatibility path `/bin/sh` start the bundled Bash. To check the identities, replace `my-phone` in this command with the published device name.
 
@@ -103,10 +103,10 @@ For a manual update spanning a publisher restart, run `/data/adb/modules/ssmcp/c
 
 ### Device name and multiple receivers
 
-The module derives the initial device name from Android's model properties, converts it to a path-safe name, and saves it as a top-level `publisher_name`. It never publishes the phone under the placeholder `default`. Set `publisher_name = "my-phone"` before `[background]` to choose your own name; upgrades and reconnects keep that value. Give two phones of the same model different names when publishing to the same account.
+New configurations use `publisher_name = "${HOSTNAME}"`. SSMCP resolves the actual hostname at publish time, not during installation. Generic or invalid hostnames (common on Android, including `localhost`) use a random, stable name stored privately in SSMCP's state directory. No hardware serial or model is used. Explicit names such as `my-phone` remain unchanged on upgrade. If another publisher already uses the name on the same account, choose a distinct explicit name. The fallback is stored in `/data/adb/ssmcp/.local/state/ssmcp/device-identity/publisher-name`; preserve it during upgrades. Before rolling back to a binary without placeholder support, replace only the placeholder with the real device name reported on the relay.
 
 ```
-publisher_name = "my-phone"
+publisher_name = "${HOSTNAME}"
 
 [background]
 targets = ["[[email&#160;protected]](/cdn-cgi/l/email-protection)", "[[email&#160;protected]](/cdn-cgi/l/email-protection)", "[[email&#160;protected]](/cdn-cgi/l/email-protection)"]
@@ -141,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -179,7 +179,7 @@ Receivers with HTTP connection reuse keep completed requests on existing WSS cha
 
 Install the new ZIP for your chosen variant over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
 
-The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
+The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
 
 Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this ZIP once to enable future update checks in the module manager. The feed points to the exact release ZIP and changelog for each version.
 
@@ -208,7 +208,7 @@ On a Linux development host, `make test-magisk` checks installation and upgrade 
 
 每条 sudo 命令都有独立的临时目录。请在提权后的命令中使用 `$TMPDIR`，命令结束后目录会自动清理。手动更新需要跨服务重启时，用 root 执行 `/data/adb/modules/ssmcp/control.sh update-begin`，将返回的完整路径记作 `work`。把候选程序和回滚文件放在该目录中。确认更新或恢复成功后，执行 `/data/adb/modules/ssmcp/control.sh update-finish "$work"`。更新中断时先检查 `/data/adb/ssmcp/run/update`，未处理完前不能开启下一次手动更新。正常刷入模块无需手动执行这些命令。
 
-打开模块的「操作」→「Bash 与 sudo」，可直接编辑 `/data/adb/ssmcp/shell.toml`。默认挂载 `/bash`，旧入口 `/bin/sh` 也使用 Bash。普通命令以 UID 9999 运行。默认配置 `auth = "none"` 允许能执行 Shell 的用户通过 `sudo` 免验证运行任意 root 命令。
+打开模块的「操作」→「插件」→「Unix 命令行环境」→「配置」，可直接编辑 `/data/adb/ssmcp/shell.toml`。默认挂载 `/bash`，旧入口 `/bin/sh` 也使用 Bash。普通命令以 UID 9999 运行。默认配置 `auth = "none"` 允许能执行 Shell 的用户通过 `sudo` 免验证运行任意 root 命令。
 
 使用 `none` 或 `deny` 时，只装模块即可。启用验证后，打开或保存「Bash 与 sudo」配置会检查本机应用。若提示未安装，请点「安装或检查应用」，再打开应用选择 Root 模式。下载源版本过旧时会跳过下载。没有可用的应用时，要求验证的命令会被拒绝。
 
@@ -226,7 +226,7 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/device-login.md)。
 
 ## Plugins in Action / 操作菜单中的插件
 
@@ -243,7 +243,7 @@ local executable on the publisher's PATH; p2mcp needs the already-running
 local endpoint. Configuration enabled is not a runtime health check. Since
 the Magisk publisher runs with privileged system permissions, a stdio plugin
 can inherit those permissions and environment; this is **not** a sandbox.
-Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/plugins.md).
+Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/plugins.md).
 
 在模块「操作」的本地认证网页展开「插件」：刷新内置 p2mcp 和
 Desktop Commander 预设，检查实际命令或端点，先安装为禁用配置，再明确
@@ -284,10 +284,22 @@ review the ZIP and its checksum, then use Magisk/KernelSU's module manager.
 There is no privileged download/installation action in the local web menu.
 The card also checks the core-owned sudo and doctor helpers against the
 main module, not the companion; it never changes authentication or mount policy.
+Select **Configuration** on the Unix card to edit the existing
+`/data/adb/ssmcp/shell.toml` directly, with the same parser, private atomic
+save and verifier checks as before. No migration or duplicate policy file is
+needed. Installed MCP plugins also expose a Configuration entry. The menu
+can edit the disabled, reviewed p2mcp preset's literal loopback port; save it,
+then review and enable separately. Other manifests require local CLI review
+and editing; the privileged menu does not expose arbitrary executable arguments
+or credentials.
 
 「插件」面板单列 Unix 命令行环境与 MCP 预设，刷新时比较实际部署的四个
 工具文件、内置备用环境及兼容独立插件。安装版本不代表已启用，两份软件包
 文件完全相同时也不会猜测活动来源。自定义、缺失或不安全的环境单独显示。
 独立插件发布页用于人工审核 ZIP 和校验值，通过 Magisk/KernelSU 模块管理器
 安装或更新；网页不下载、不自动安装。卡片独立核对核心 sudo 及 doctor
-文件，不更改授权、挂载或权限策略。
+文件，不更改授权、挂载或权限策略。Unix 卡片内的「配置」直接打开原有
+`/data/adb/ssmcp/shell.toml`，保留原有解析、私有原子保存和验证器检查，
+无需迁移或创建重复策略文件。已安装 MCP 插件也有「配置」入口。网页支持修改
+已禁用且符合审核规范的 p2mcp 预设本地端口，保存后另行审核启用。其他清单
+由本地 CLI 审核和编辑，特权网页不展示任意程序参数或凭证。
