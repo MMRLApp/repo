@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -141,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -163,7 +163,7 @@ Replace both placeholders with the existing record you verified. The same enviro
 
 The menu recovers automatically after a temporary connection failure and preserves unsaved configuration text. **Refresh** stays available during startup and recovery. If its private authorization has expired, reopen Action. Starting an unconfigured module shows the configuration step before launching a service.
 
-Action opens a local browser menu with the GitHub guide, service controls, and **重新初始化** (Reinitialize). Run `action.sh` in an interactive root terminal for the same choices without a browser. The module description shows the connected receiver when its tunnel is online, the connecting state while it retries, and a red ❌ when stopped.
+Action opens a local browser menu with the GitHub guide, service controls, and **重新初始化** (Reinitialize). Run `action.sh` in an interactive root terminal for the same choices without a browser. The module description shows a short Chinese-first bilingual connection status and a project URL. Connection counts appear when known; receiver details remain in the local manager. The URL can be copied in module managers that do not make links clickable.
 
 The action menu supports English and Simplified Chinese. The browser follows its preferred language and has a language selector. The terminal menu and setup guide follow Android's language. Set `SSMCP_LANG=en` or `SSMCP_LANG=zh-CN` to override the language when running `action.sh` from a terminal.
 
@@ -178,6 +178,8 @@ The background publisher retries both initial connection failures and interrupti
 Receivers with HTTP connection reuse keep completed requests on existing WSS channels, reducing repeated TLS handshakes. Each device has a bounded connection pool; a disconnected TCP connection still needs to be replaced. A complete request can finish its sending direction while continuing to receive the response. A fully interrupted request fails and is not replayed automatically, because the remote action may already have run. Check the result before manually repeating an action with side effects.
 
 Install the new ZIP for your chosen variant over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
+
+The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
 
 Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this ZIP once to enable future update checks in the module manager. The feed points to the exact release ZIP and changelog for each version.
 
@@ -220,9 +222,11 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 ## 设备码登录
 
-在「操作」菜单中，每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
+在「操作」菜单中，每个待登录的中继会单独显示设备码、手机 App 审批、浏览器 OAuth 三种方式，按已验证的中继 OAuth discovery 能力启用。手机审批只适用于已绑定连接名的发布账户（publish scope），需要在此前已授权的 SSMCP Android App 中核对请求；系统通知取决于通知权限与后台轮询，不能保证实时。浏览器 OAuth 使用本地 PKCE 回调，须在本机浏览器打开。已有有效授权的中继继续在线，切换方式仅重试本行，其他连接不受影响。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/device-login.md)。
+每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
+
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/device-login.md)。
 
 ## Plugins in Action / 操作菜单中的插件
 
@@ -239,7 +243,7 @@ local executable on the publisher's PATH; p2mcp needs the already-running
 local endpoint. Configuration enabled is not a runtime health check. Since
 the Magisk publisher runs with privileged system permissions, a stdio plugin
 can inherit those permissions and environment; this is **not** a sandbox.
-Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/c2b64060ccc2e6cac4afe1a3141bcccb0e5aa58e/docs/plugins.md).
+Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/8e362ff8c6b40c7cdba0d6a486b207eae1f6f01b/docs/plugins.md).
 
 在模块「操作」的本地认证网页展开「插件」：刷新内置 p2mcp 和
 Desktop Commander 预设，检查实际命令或端点，先安装为禁用配置，再明确
@@ -248,3 +252,42 @@ Desktop Commander 预设，检查实际命令或端点，先安装为禁用配�
 在本地特权 CLI 中独立审核管理。不会自动安装依赖；配置启用不代表服务
 就绪。Magisk 发布端具有特权，stdio 进程可能继承发布端权限和环境，
 并非沙箱。请独立验证依赖来源，只启用可信程序。
+
+## Optional SSMCP Unix Runtime companion / 独立 Unix 环境插件
+
+Bash, BusyBox, jq and ripgrep can also be installed and updated independently
+as the [SSMCP Unix Runtime](https://github.com/LIghtJUNction/ssmcp-android-unix)
+Magisk companion. Install its reviewed release ZIP in Magisk and reboot.
+The main module keeps a complete bundled fallback and selects the companion
+only if enabled, runtime API 1, root-owned, and all four regular binaries pass
+permission and link checks. Disabling/removing the companion and rebooting
+restores the bundled tools. The companion has no root execution service or
+policy; this is independent of schema-1 MCP plugins. HOME, TMPDIR, sudo,
+authentication, relay configuration and mount authorization remain the main
+module's responsibility.
+
+Bash、BusyBox、jq 和 ripgrep 可通过独立的
+[SSMCP Unix Runtime](https://github.com/LIghtJUNction/ssmcp-android-unix)
+Magisk 环境插件更新。主模块保留完整的内置环境，仅使用显式安装、未禁用、
+ABI 版本兼容、属主与文件权限检查通过的插件。禁用或卸载环境插件后重启，
+主模块即恢复使用自身内置工具。环境插件不包含 sudo 包装器、发布端服务、
+凭据和授权配置；原有主目录、登录、挂载与 sudo 策略保持不动。这套环境插件
+与 schema-1 MCP 插件清单是两种独立机制。
+
+The **Plugins** panel shows the independent Unix command-line environment
+separately from MCP presets. Refresh to compare the four installed tool files
+against the bundled and compatible companion payloads. An installed
+companion version does not by itself indicate activation, and equal payloads
+cannot prove which package was selected. Custom or incomplete environments
+are shown explicitly. The release link opens the independent package's page;
+review the ZIP and its checksum, then use Magisk/KernelSU's module manager.
+There is no privileged download/installation action in the local web menu.
+The card also checks the core-owned sudo and doctor helpers against the
+main module, not the companion; it never changes authentication or mount policy.
+
+「插件」面板单列 Unix 命令行环境与 MCP 预设，刷新时比较实际部署的四个
+工具文件、内置备用环境及兼容独立插件。安装版本不代表已启用，两份软件包
+文件完全相同时也不会猜测活动来源。自定义、缺失或不安全的环境单独显示。
+独立插件发布页用于人工审核 ZIP 和校验值，通过 Magisk/KernelSU 模块管理器
+安装或更新；网页不下载、不自动安装。卡片独立核对核心 sudo 及 doctor
+文件，不更改授权、挂载或权限策略。

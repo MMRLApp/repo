@@ -3,7 +3,7 @@
 # Magisk NetBird
 
   ![](/assets/39b6d563ff459128.svg)
-  ![](/assets/e062bf9fd370a9ca.svg)
+  ![](/assets/6ee7107cda9a271f.svg)
   ![](/assets/84aec804439343ad.svg)
   ![](/assets/5ff0bf7bd2110a0c.svg)
   ![](/assets/395bf05a1447717a.svg)

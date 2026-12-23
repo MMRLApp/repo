@@ -24,10 +24,10 @@
       ![](/assets/ac0c2431c7f05b4d.svg)
     ](https://github.com/LimpidMo/SvcHub/blob/master/LICENSE)
     [
-      ![](/assets/5d43d9b130d71382.svg)
+      ![](/assets/9792169e3622112d.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/418b4fe7d82c8ed9.svg)
+      ![](/assets/65d474482475d39a.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
       ![](/assets/a97a6cc1823ca610.svg)

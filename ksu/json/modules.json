@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797978891.523
+    "timestamp": 1797997860.055
   },
   "modules": [
     {
@@ -408,7 +408,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 122,
+      "stars": 142,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -546,7 +546,7 @@
       "size": 4673703,
       "permissions": [],
       "features": {},
-      "stars": 60,
+      "stars": 61,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -691,11 +691,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1796073623,
-      "timestamp": 1797896959,
+      "timestamp": 1797979378.523,
       "size": 11526520,
       "permissions": [],
       "features": {},
-      "stars": 34,
+      "stars": 35,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796073623,
@@ -2167,7 +2167,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1985,
+      "stars": 1989,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2479,7 +2479,7 @@
       "size": 37819482,
       "permissions": [],
       "features": {},
-      "stars": 22,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792659288,
@@ -2833,7 +2833,7 @@
       "size": 668508,
       "permissions": [],
       "features": {},
-      "stars": 38,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -3601,7 +3601,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 874,
+      "stars": 876,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3793,7 +3793,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4356,
+      "stars": 4357,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3981,7 +3981,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 224,
+      "stars": 225,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -4021,7 +4021,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 121,
+      "stars": 123,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4395,10 +4395,10 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.1",
-      "versionCode": 3001,
+      "version": "v0.30.6",
+      "versionCode": 3006,
       "author": "LIghtJUNction",
-      "description": "Publish configured MCP mounts from arm64 Android at boot. Set the startup command and mount configuration in plain text files.",
+      "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
       "support": "https://github.com/LIghtJUNction/ssmcp/issues",
       "license": "MIT",
@@ -4406,36 +4406,21 @@
         "mcp",
         "tools"
       ],
-      "added": 1797181463,
-      "timestamp": 1797975729.272,
-      "size": 6421920,
+      "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
+      "added": 1797232114,
+      "timestamp": 1797991834.222,
+      "size": 6560390,
       "permissions": [],
       "features": {},
       "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797181463,
+        "added": 1797232114,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797181463,
-          "version": "v0.26.0",
-          "versionCode": 2600,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.26.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.26.0.md",
-          "size": 6304777
-        },
-        {
-          "timestamp": 1797198468,
-          "version": "v0.27.0",
-          "versionCode": 2700,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.27.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.27.0.md",
-          "size": 6306590
-        },
         {
           "timestamp": 1797232114,
           "version": "v0.27.2",
@@ -4499,6 +4484,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.1/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.1.md",
           "size": 6421920
+        },
+        {
+          "timestamp": 1797979364,
+          "version": "v0.30.4",
+          "versionCode": 3004,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.4/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.4.md",
+          "size": 6505260
+        },
+        {
+          "timestamp": 1797987896,
+          "version": "v0.30.6",
+          "versionCode": 3006,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.6/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.6.md",
+          "size": 6560390
         }
       ]
     },
@@ -4895,8 +4896,8 @@
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.20",
-      "versionCode": 102000,
+      "version": "v1.21",
+      "versionCode": 102100,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk, with port, keys, passwords and start behaviour all set from its WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/README.md",
@@ -4914,8 +4915,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1797915503.581,
-      "size": 2856979,
+      "timestamp": 1797993352.279,
+      "size": 2908660,
       "permissions": [],
       "features": {},
       "stars": 38,
@@ -4974,14 +4975,22 @@
           "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.20/VD-dropbear-v1.20.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.20.md",
           "size": 2856979
+        },
+        {
+          "timestamp": 1797993326,
+          "version": "v1.21",
+          "versionCode": 102100,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.21.md",
+          "size": 2908660
         }
       ]
     },
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.20",
-      "versionCode": 102000,
+      "version": "v1.21",
+      "versionCode": 102100,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
@@ -5000,8 +5009,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1797511370,
-      "size": 4991563,
+      "timestamp": 1797991809,
+      "size": 4995345,
       "permissions": [],
       "features": {},
       "stars": 181,
@@ -5084,6 +5093,14 @@
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.20/VDGoogle-WebUI-v1.20.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.20.md",
           "size": 4991563
+        },
+        {
+          "timestamp": 1797991809,
+          "version": "v1.21",
+          "versionCode": 102100,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.21.md",
+          "size": 4995345
         }
       ]
     },
@@ -5113,7 +5130,7 @@
       "size": 4159866,
       "permissions": [],
       "features": {},
-      "stars": 54,
+      "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
