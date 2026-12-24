@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp-android/blob/main/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp-android/blob/main/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -141,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/e8f3d10e99799978d101045396073a4b51cdbd6c/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -179,7 +179,7 @@ Receivers with HTTP connection reuse keep completed requests on existing WSS cha
 
 Install the new ZIP for your chosen variant over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
 
-The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
+The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/e8f3d10e99799978d101045396073a4b51cdbd6c/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
 
 Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this ZIP once to enable future update checks in the module manager. The feed points to the exact release ZIP and changelog for each version.
 
@@ -226,7 +226,7 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/e8f3d10e99799978d101045396073a4b51cdbd6c/docs/device-login.md)。
 
 ## Plugins in Action / 操作菜单中的插件
 
@@ -243,7 +243,7 @@ local executable on the publisher's PATH; p2mcp needs the already-running
 local endpoint. Configuration enabled is not a runtime health check. Since
 the Magisk publisher runs with privileged system permissions, a stdio plugin
 can inherit those permissions and environment; this is **not** a sandbox.
-Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/plugins.md).
+Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/e8f3d10e99799978d101045396073a4b51cdbd6c/docs/plugins.md).
 
 在模块「操作」的本地认证网页展开「插件」：刷新内置 p2mcp 和
 Desktop Commander 预设，检查实际命令或端点，先安装为禁用配置，再明确
