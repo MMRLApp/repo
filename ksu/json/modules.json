@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798064527.22
+    "timestamp": 1798084473.167
   },
   "modules": [
     {
@@ -289,8 +289,8 @@
     {
       "id": "adblocker",
       "name": "ADBlocker",
-      "version": "v0.1.24",
-      "versionCode": 25,
+      "version": "v0.1.25",
+      "versionCode": 26,
       "author": "Mercury Li",
       "description": "Blocks ads and trackers in the apps you choose with browser ad-blocking lists (EasyList, uBlock Origin, AdGuard), including inside HTTPS.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/README.md",
@@ -303,8 +303,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796055085,
-      "timestamp": 1798060676.793,
-      "size": 24416106,
+      "timestamp": 1798078870,
+      "size": 24500174,
       "permissions": [],
       "features": {},
       "stars": 75,
@@ -387,6 +387,14 @@
           "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.24/adblocker-v0.1.24.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.24.md",
           "size": 24416106
+        },
+        {
+          "timestamp": 1798078870,
+          "version": "v0.1.25",
+          "versionCode": 26,
+          "zipUrl": "https://github.com/lihenggui/ADBlocker/releases/download/v0.1.25/adblocker-v0.1.25.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adblocker/changelogs/v0.1.25.md",
+          "size": 24500174
         }
       ]
     },
@@ -887,7 +895,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 92,
+      "stars": 93,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -1042,8 +1050,8 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "v5.1.0",
-      "versionCode": 5006,
+      "version": "v5.1.1",
+      "versionCode": 5007,
       "author": "liancan",
       "description": "Android ARM64 Root 清理与存储管理模块，提供一键清理、基础与深度分档清理、微信 QQ 专项清理、名单预览、定时与熄屏自动清理、存储分析和 WebUI 管理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
@@ -1057,28 +1065,20 @@
         "webui",
         "kernelsu"
       ],
-      "added": 1796295989,
-      "timestamp": 1798054480.521,
-      "size": 3605012,
+      "added": 1796297209,
+      "timestamp": 1798079277,
+      "size": 3606338,
       "permissions": [],
       "features": {},
-      "stars": 41,
+      "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796295989,
+        "added": 1796297209,
         "source": "https://github.com/yunyu614/AutoPurge-Pro",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796295989,
-          "version": "v4.5.1",
-          "versionCode": 451,
-          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.1/Clear_Rubbish-451-4.5.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v4.5.1.md",
-          "size": 3796458
-        },
         {
           "timestamp": 1796297209,
           "version": "v4.5.2",
@@ -1150,6 +1150,14 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.1.0/Clear_Rubbish-5006-v5.1.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.1.0.md",
           "size": 3605012
+        },
+        {
+          "timestamp": 1798079277,
+          "version": "v5.1.1",
+          "versionCode": 5007,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.1.1/Clear_Rubbish-5007-v5.1.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.1.1.md",
+          "size": 3606338
         }
       ]
     },
@@ -1326,7 +1334,7 @@
       "size": 12389592,
       "permissions": [],
       "features": {},
-      "stars": 458,
+      "stars": 459,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -2187,8 +2195,8 @@
     {
       "id": "hybrid_mount",
       "name": "Hybrid Mount",
-      "version": "6.2.6",
-      "versionCode": 602006999,
+      "version": "6.3.0",
+      "versionCode": 603000999,
       "author": "Hybrid Mount Developers",
       "description": "Mix OverlayFS, Magic Mount, and VFS per module and path on KernelSU and APatch.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hybrid_mount/README.md",
@@ -2201,13 +2209,13 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b3a933b89393bb5f.png",
       "added": 1791694187,
-      "timestamp": 1794656396.348,
-      "size": 5453903,
+      "timestamp": 1798069900.052,
+      "size": 6750144,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 1989,
+      "stars": 1990,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2263,6 +2271,14 @@
           "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hybrid_mount/changelogs/6.2.6.md",
           "size": 5453903
+        },
+        {
+          "timestamp": 1798069876,
+          "version": "6.3.0",
+          "versionCode": 603000999,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.3.0/Hybrid-Mount-6.3.0-2209.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hybrid_mount/changelogs/6.3.0.md",
+          "size": 6750144
         }
       ]
     },
@@ -2975,8 +2991,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v8.0",
-      "versionCode": 253,
+      "version": "v8.0.1",
+      "versionCode": 255,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -2990,28 +3006,20 @@
         "tproxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
-      "added": 1795337241,
-      "timestamp": 1798035209,
-      "size": 3446,
+      "added": 1795590794,
+      "timestamp": 1798084230,
+      "size": 3448,
       "permissions": [],
       "features": {},
       "stars": 110,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795337241,
+        "added": 1795590794,
         "source": "https://github.com/vincentng295/Magic_V2Ray",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795337241,
-          "version": "v3.4",
-          "versionCode": 211,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v3.4/magic_v2ray-v3.4-stub.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v3.4.md",
-          "size": 3291
-        },
         {
           "timestamp": 1795590794,
           "version": "v4.0",
@@ -3083,14 +3091,22 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0/magic_v2ray-v8.0-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.0.md",
           "size": 3446
+        },
+        {
+          "timestamp": 1798084230,
+          "version": "v8.0.1",
+          "versionCode": 255,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.0.1.md",
+          "size": 3448
         }
       ]
     },
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.20",
-      "versionCode": 10638,
+      "version": "v1.9.22",
+      "versionCode": 10640,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3103,36 +3119,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1796974618,
-      "timestamp": 1798045591.543,
-      "size": 53120325,
+      "added": 1797036156,
+      "timestamp": 1798068996.773,
+      "size": 53162277,
       "permissions": [],
       "features": {},
       "stars": 257,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796974618,
+        "added": 1797036156,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796974618,
-          "version": "v1.9.11",
-          "versionCode": 10629,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.11/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.11.md",
-          "size": 52930453
-        },
-        {
-          "timestamp": 1797023882,
-          "version": "v1.9.12",
-          "versionCode": 10630,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.12/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.12.md",
-          "size": 52936579
-        },
         {
           "timestamp": 1797036156,
           "version": "v1.9.13",
@@ -3196,6 +3196,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.20/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.20.md",
           "size": 53120325
+        },
+        {
+          "timestamp": 1798067088,
+          "version": "v1.9.21",
+          "versionCode": 10639,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.21/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.21.md",
+          "size": 53120365
+        },
+        {
+          "timestamp": 1798068991,
+          "version": "v1.9.22",
+          "versionCode": 10640,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.22/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.22.md",
+          "size": 53162277
         }
       ]
     },
@@ -3219,7 +3235,7 @@
       "size": 3795377,
       "permissions": [],
       "features": {},
-      "stars": 13,
+      "stars": 14,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794411049,
@@ -3577,7 +3593,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 876,
+      "stars": 880,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3769,7 +3785,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4357,
+      "stars": 4365,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3957,7 +3973,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 225,
+      "stars": 228,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -3997,7 +4013,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 123,
+      "stars": 126,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4108,7 +4124,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 70,
+      "stars": 71,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
@@ -4371,8 +4387,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.9",
-      "versionCode": 3009,
+      "version": "v0.30.13",
+      "versionCode": 3013,
       "author": "LIghtJUNction",
       "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4383,44 +4399,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1797791881,
-      "timestamp": 1798064003,
-      "size": 6621988,
+      "added": 1797869263,
+      "timestamp": 1798081231,
+      "size": 6661485,
       "permissions": [],
       "features": {},
-      "stars": 22,
+      "stars": 23,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797791881,
+        "added": 1797869263,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797791881,
-          "version": "v0.29.0",
-          "versionCode": 2900,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.0/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.29.0.md",
-          "size": 6358534
-        },
-        {
-          "timestamp": 1797817481,
-          "version": "v0.29.1",
-          "versionCode": 2901,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.1/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.29.1.md",
-          "size": 6358466
-        },
-        {
-          "timestamp": 1797818297,
-          "version": "v0.29.2",
-          "versionCode": 2902,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.29.2/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.29.2.md",
-          "size": 6358318
-        },
         {
           "timestamp": 1797869263,
           "version": "v0.30.0",
@@ -4476,6 +4468,30 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.9.md",
           "size": 6621988
+        },
+        {
+          "timestamp": 1798070950,
+          "version": "v0.30.11",
+          "versionCode": 3011,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.11/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.11.md",
+          "size": 6633461
+        },
+        {
+          "timestamp": 1798077672,
+          "version": "v0.30.12",
+          "versionCode": 3012,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.12/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.12.md",
+          "size": 6651204
+        },
+        {
+          "timestamp": 1798081231,
+          "version": "v0.30.13",
+          "versionCode": 3013,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.13/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.13.md",
+          "size": 6661485
         }
       ]
     },
@@ -4891,7 +4907,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1797993352.279,
+      "timestamp": 1798068996.773,
       "size": 2908660,
       "permissions": [],
       "features": {},
@@ -5106,7 +5122,7 @@
       "size": 4165333,
       "permissions": [],
       "features": {},
-      "stars": 55,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -5517,7 +5533,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26279,
+      "stars": 26307,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -5535,12 +5551,12 @@
           "size": 6155062
         },
         {
-          "timestamp": 1797842540,
-          "version": "v2.2.3 (7984)",
-          "versionCode": 7984,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7984/LSPosed-v2.2.3-7984-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7984_.md",
-          "size": 6162964
+          "timestamp": 1798081169,
+          "version": "v2.2.3 (7985)",
+          "versionCode": 7985,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7985/LSPosed-v2.2.3-7985-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7985_.md",
+          "size": 6161327
         }
       ]
     },
@@ -5677,7 +5693,7 @@
       "size": 7985606,
       "permissions": [],
       "features": {},
-      "stars": 140,
+      "stars": 139,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,

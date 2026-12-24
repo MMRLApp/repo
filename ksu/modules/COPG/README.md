@@ -4,10 +4,10 @@
 
 **A powerful platform for device & app spoofing, system-level control, and advanced ROM capabilities.**
 
-[![](/assets/635d0663c1430feb.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/0746ed547da36313.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
 [![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
-[![](/assets/96f5ba25e8bdb8f0.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/db466f85c2406a52.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)

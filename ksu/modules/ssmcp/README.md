@@ -12,7 +12,7 @@ Installs the core only. No APK is included.
 
 `ssmcp-magisk-arm64-with-app.zip`
 9+
-Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/apps/ssmcp-android/README.md) for the device owner. No network is needed.
+Also installs the [SSMCP app](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/apps/ssmcp-android/README.md) for the device owner. No network is needed.
 
 The companion ZIP asks Android to install the APK while flashing. If Android is offline in recovery, installation waits for the next boot. An equal or newer app stays in place. Android rejects incompatible signatures. The installer never uninstalls an app to resolve a conflict. A failed app install leaves the core usable.
 
@@ -22,7 +22,7 @@ Each variant has its own module update feed. Flash the other ZIP to switch. Swit
 
 Open **Action → Install or check app** in Magisk or KernelSU. The interactive terminal menu offers the same action as option 7. Opening the menu does not check for updates.
 
-- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
+- If `app.ssmcp.relay` is installed for the device owner, the button reads the [published release metadata](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/apps/ssmcp-android/update.json) and compares Android version codes. It skips the APK even when an update is available. To install an update, open **App updates** in SSMCP.
 
 - If the app is missing, the button downloads the listed GitHub release, verifies its size and SHA-256, then asks Android to install it for user 0. The action checks the installed version before reporting success. It never replaces an existing app or stores an APK on disk.
 
@@ -141,7 +141,7 @@ Check the saved configuration from a root terminal:
 
 ```
 
-This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/configuration.d.md) for the complete rules.
+This checks structure and lists source files without starting resources or signing in. See [modular configuration](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/configuration.d.md) for the complete rules.
 
 ## Server identity
 
@@ -179,7 +179,7 @@ Receivers with HTTP connection reuse keep completed requests on existing WSS cha
 
 Install the new ZIP for your chosen variant over the existing module to preserve configuration and sign-in. Reboot after installation to activate the new module files, then open Action to check its status. Use **Reinitialize** only when you intend to erase the module's configuration, sign-in, trust records, and logs.
 
-The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
+The [Android no-reboot update guide](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/android-no-reboot-update.md) separates manager APK and publisher updates, and provides a read-only preflight to detect custom runtime files that the previous official ZIP cannot restore. It does not activate a staged module.
 
 Version 0.12.20 adds the update feed used by Magisk and KernelSU. Install this ZIP once to enable future update checks in the module manager. The feed points to the exact release ZIP and changelog for each version.
 
@@ -226,7 +226,7 @@ Bash 默认使用 `umask 077`，在主目录下为配置、缓存、数据和状
 
 每个待登录的中继会单独显示设备码、有效时间和登录链接。点该行的登录链接，核对设备名和短码后确认。如果网页要求手动输入，请回到原标签页点「复制设备码」。只支持网页登录的中继会直接显示入口。
 
-点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/device-login.md)。
+点「换一个码」或「重试」只影响当前中继。重新打开菜单后，可点「检查登录」继续配置离线的中继。保存配置会取消待确认的授权和服务器指纹。修改中继列表后，请停止并重新启动服务。参见[设备码登录](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/device-login.md)。
 
 ## Plugins in Action / 操作菜单中的插件
 
@@ -243,7 +243,7 @@ local executable on the publisher's PATH; p2mcp needs the already-running
 local endpoint. Configuration enabled is not a runtime health check. Since
 the Magisk publisher runs with privileged system permissions, a stdio plugin
 can inherit those permissions and environment; this is **not** a sandbox.
-Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/8d391c51f0e44f9b435b9f0e8ed5a5dad5376fa2/docs/plugins.md).
+Only enable software you independently trust. See [plugin guide](https://github.com/LIghtJUNction/ssmcp/blob/7f9be7ee8a354decc3a29115bc13e36f832fee2e/docs/plugins.md).
 
 在模块「操作」的本地认证网页展开「插件」：刷新内置 p2mcp 和
 Desktop Commander 预设，检查实际命令或端点，先安装为禁用配置，再明确
@@ -303,3 +303,13 @@ or credentials.
 无需迁移或创建重复策略文件。已安装 MCP 插件也有「配置」入口。网页支持修改
 已禁用且符合审核规范的 p2mcp 预设本地端口，保存后另行审核启用。其他清单
 由本地 CLI 审核和编辑，特权网页不展示任意程序参数或凭证。
+
+### Optional device-local downloads
+
+The independently installed and reviewed [SSMCP Unix runtime companion](https://github.com/LIghtJUNction/ssmcp-android-unix) may supply `curl`, `aria2c` and its pinned CA bundle on ARM64. The main module consumes the complete optional trio only when the module manager enables the companion and all files pass ownership/type/mode/link checks. Older/incomplete/disabled companions leave the original runtime unchanged. The installer serializes generation changes using the system file lock and publishes all three managed links together through one atomic generation pointer (Android Toybox rename-exchange for updates), removes them on disable, and never replaces a conflicting user file. A failed update retains the last complete generation; systems lacking the required file-lock or atomic rename-exchange primitive leave the base runtime unchanged.
+
+Use the existing non-root shell and a user-authorized destination writable by that shell, e.g. `curl --disable --fail --location --proto '=https' --proto-redir '=https' --output "$HOME/file" https://example.org/file` or `aria2c --no-conf=true --enable-rpc=false --dir="$HOME" --out=file https://example.org/file`. Validate file provenance and hash before using it. HTTPS verification uses the runtime's pinned CA bundle. Network access remains subject to current shell permissions. Device-local transfers use the device's Wi-Fi or mobile data, not relay bandwidth; later reading the file over a relay still costs relay traffic. Nothing is fetched automatically or granted root access.
+
+### 可选手机本地下载
+
+独立安装并审核的 ARM64 Unix 运行环境可提供 `curl`、`aria2c` 与固定 CA 证书集合。主模块仅在运行环境启用并完整通过文件所有者、类型、权限和链接检查后提供这三个文件；旧版、缺失或禁用的运行环境保持基础工具不变。安装器保留用户文件，并在禁用时移除自身创建的链接。请使用现有的普通 shell、已经授权的下载来源和可写目标路径，下载后核对文件来源和哈希值。本地下载消耗手机 Wi-Fi 或移动网络流量，节省中继流量；之后跨中继读取文件仍计入中继流量。网络权限、挂载和 sudo 策略保持不变。

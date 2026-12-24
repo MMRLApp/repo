@@ -2,10 +2,10 @@
 
   ![](/assets/c1050c02f03eaf5f.png)
 
-  [![](/assets/8856ac880dd63854.svg)](https://github.com/VD171/VD-Installer/releases/latest)
+  [![](/assets/c52c816095e3387f.svg)](https://github.com/VD171/VD-Installer/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Installer/blob/95d12f07f412010c83ae5d92cebe37078584bd45/LICENSE)
-  [![](/assets/2cfd7f498f190274.svg)](https://github.com/VD171/VD-Installer/releases)
-  [![](/assets/7ca6fb7fa1d656ff.svg)](https://github.com/VD171/VD-Installer/stargazers)
+  [![](/assets/64d7b1c26e60fa0f.svg)](https://github.com/VD171/VD-Installer/releases)
+  [![](/assets/f62aded54b797680.svg)](https://github.com/VD171/VD-Installer/stargazers)
 
   [Releases](https://github.com/VD171/VD-Installer/releases) ·
   [Wiki](https://github.com/VD171/VD-Installer/wiki) ·
