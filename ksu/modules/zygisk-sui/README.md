@@ -69,7 +69,7 @@ The top-right menu is also the preferred place to configure Sui. Besides search/
 
 - **Block Shell root (KSU)**: on supported KernelSU versions, mark the Sui shell process before it drops to UID 2000 so Rish, shell-mode Shizuku API calls, UserService processes, and their descendants cannot use KernelSU to escalate back to root. A reboot is required. If the running KernelSU does not support the required UAPI, Sui automatically disables this option instead of preventing the shell backend from starting.
 
-- **ADB Root**: choose **Off**, **Enable for next boot once**, or **Always enable**. A reboot is required for the selected mode to take effect.
+- **[ADB Root](#user-content-adb-root)**: choose **Off** or **Always enable**.
 
 These options are persisted by the Sui service. Some boot-time options still use files under `/data/adb/sui/` internally, but normal users should change them from the management UI instead of creating or deleting marker files manually.
 
@@ -105,13 +105,11 @@ When enabled, Sui uses the APEX wrapper and preload hook or optional ZN injectio
 
 This feature is disabled by default. Open the Sui management UI, tap the top-right menu, choose **ADB Root**, then select one of the following modes:
 
-- **Off**: keep `adb root` support disabled.
+- **Off**: Sui revokes ZN support or detaches its APEX Bind Mount and restores stock adbd. The ADB connection may briefly drop; a device reboot is not needed for supported APEX mounts.
 
-- **Enable for next boot once**: enable the setup for the next boot only. The one-shot state is consumed by the Supervisor during preparation, so the UI falls back to **Off** after that boot.
+- **Always enable**: apply the selected backend while the device is running and keep it enabled across reboots until you select **Off**.
 
-- **Always enable**: enable the setup on every boot until you change the mode back to **Off**.
-
-Reboot after changing the mode. After the device boots with ADB Root enabled, use `adb root` normally.
+Enabling this option takes effect at runtime. Sui restarts adbd if needed, which can briefly disconnect ADB. The **ZN injection** checkbox selects the backend; changing it while enabled switches to the new backend with one adbd restart.
 
 This feature depends on your root implementation and SELinux policy. Sui checks the required `setcurrent`, `dyntransition`, and `setsockcreate` permissions before enabling it.
 Existing app behavior does not change. This only affects the device `adbd` path.
@@ -283,7 +281,7 @@ If the issue cannot be reproduced on the debug build and only happens on release
 
 ### Optional features do not work as expected
 
-- For **ADB Root** and **Block Shell root (KSU)**, change the option from the Sui management UI and reboot once so the boot-time configuration can take effect.
+- See [ADB Root](#user-content-adb-root) for backend-specific notes. Changes to **Block Shell root (KSU)** require a reboot.
 
 - If needed, export logs from KernelSU / APatch and [capture Sui logs](#user-content-capture-sui-logs).
 
@@ -347,7 +345,7 @@ When **Block Shell root (KSU)** is enabled, the native launcher asks a supported
 - 
 **adbd wrapper / preload (optional)**
 
-- When Bind Mount ADB Root is enabled, the native Supervisor prepares the wrapper and preload library for the dynamically linked `/apex/com.android.adbd/bin/adbd` at service startup; the legacy non-APEX fallback is retained outside the supported range
+- When Bind Mount ADB Root is enabled, the native Supervisor prepares the wrapper and preload library for the dynamically linked `/apex/com.android.adbd/bin/adbd` at service startup or after enabling the option at runtime; the legacy non-APEX fallback is retained outside the supported range
 
 - The wrapper rewrites `--root_seclabel=...` to the current root implementation's SELinux domain and injects `LD_PRELOAD`
 
