@@ -7,7 +7,7 @@
 [![](/assets/0746ed547da36313.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
 [![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
-[![](/assets/db466f85c2406a52.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/ada06a47551e7071.svg)](https://github.com/AlirezaParsi/COPG/releases)
 [![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
@@ -356,7 +356,7 @@ Address
 
 ## 📈 Activity
 
-![](/assets/f90bf06b5b3a812b.svg)
+![](/assets/a7d05b16bbc4c12d.svg)
 
 **If COPG leveled up your games or apps, drop a ⭐ — it really helps!**
 

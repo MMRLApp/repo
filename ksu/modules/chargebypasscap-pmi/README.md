@@ -2,7 +2,7 @@
 
 # ChargeBypassCap PMI
 
-[![](/assets/ccdf7c8c419b98f0.svg)](https://github.com/9M2PJU/ChargeBypassCap-PMI/releases)
+[![](/assets/7d7013ed89363faf.svg)](https://github.com/9M2PJU/ChargeBypassCap-PMI/releases)
 [![](/assets/7f7b1348c38854a3.svg)](https://github.com/9M2PJU/ChargeBypassCap-PMI/blob/01d0a20984ab7e11c0f47ac9012b90e302af4065/LICENSE)
 [![](/assets/d898029aff8e4c6a.svg)](https://kernelsu.org/)
 [![](/assets/3e7558b3e2febf81.svg)](https://github.com/9M2PJU/ChargeBypassCap-PMI)

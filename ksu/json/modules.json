@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798150641.317
+    "timestamp": 1798170011.2
   },
   "modules": [
     {
@@ -895,7 +895,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 93,
+      "stars": 95,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -1066,11 +1066,11 @@
         "kernelsu"
       ],
       "added": 1796297209,
-      "timestamp": 1798079277,
+      "timestamp": 1798165720.492,
       "size": 3606338,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 42,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796297209,
@@ -1747,7 +1747,7 @@
       "size": 12302337,
       "permissions": [],
       "features": {},
-      "stars": 563,
+      "stars": 565,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793515909,
@@ -2215,7 +2215,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 1990,
+      "stars": 1996,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2805,7 +2805,7 @@
       "size": 80961,
       "permissions": [],
       "features": {},
-      "stars": 3,
+      "stars": 4,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795540514,
@@ -3593,7 +3593,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 880,
+      "stars": 887,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3785,7 +3785,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4365,
+      "stars": 4367,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -3973,7 +3973,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 228,
+      "stars": 230,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -4013,7 +4013,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 126,
+      "stars": 130,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4124,7 +4124,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 71,
+      "stars": 72,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
@@ -4387,8 +4387,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.25",
-      "versionCode": 3025,
+      "version": "v0.30.29",
+      "versionCode": 3029,
       "author": "LIghtJUNction",
       "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4399,36 +4399,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1798011456,
-      "timestamp": 1798145812,
-      "size": 6656352,
+      "added": 1798070950,
+      "timestamp": 1798164753,
+      "size": 6671147,
       "permissions": [],
       "features": {},
       "stars": 26,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798011456,
+        "added": 1798070950,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798011456,
-          "version": "v0.30.8",
-          "versionCode": 3008,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.8/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.8.md",
-          "size": 6589268
-        },
-        {
-          "timestamp": 1798064003,
-          "version": "v0.30.9",
-          "versionCode": 3009,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.9/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.9.md",
-          "size": 6621988
-        },
         {
           "timestamp": 1798070950,
           "version": "v0.30.11",
@@ -4492,6 +4476,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.25/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.25.md",
           "size": 6656352
+        },
+        {
+          "timestamp": 1798161415,
+          "version": "v0.30.27",
+          "versionCode": 3027,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.27/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.27.md",
+          "size": 6670945
+        },
+        {
+          "timestamp": 1798164753,
+          "version": "v0.30.29",
+          "versionCode": 3029,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.29.md",
+          "size": 6671147
         }
       ]
     },
@@ -4907,11 +4907,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1798068996.773,
+      "timestamp": 1798161421.217,
       "size": 2908660,
       "permissions": [],
       "features": {},
-      "stars": 40,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -5571,8 +5571,8 @@
     {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (619-51e13db-release)",
-      "versionCode": 619,
+      "version": "v13.5.4.3 (620-7e28ed4-release)",
+      "versionCode": 620,
       "author": "XiaoTong, RikkaW, Sui Contributors",
       "description": "Fork by XiaoTong. Modern super user interface implementation on Android.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/README.md",
@@ -5586,28 +5586,20 @@
         "sui",
         "zygisk"
       ],
-      "added": 1797182852,
-      "timestamp": 1798111085,
-      "size": 1706887,
+      "added": 1797209029,
+      "timestamp": 1798165697,
+      "size": 1712683,
       "permissions": [],
       "features": {},
       "stars": 34,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797182852,
+        "added": 1797209029,
         "source": "https://github.com/XiaoTong6666/zygisk-sui",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797182852,
-          "version": "v13.5.4.3 (606-d6fb8b5-release)",
-          "versionCode": 606,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v606-d6fb8b5/Sui-v13.5.4.3_606-d6fb8b5-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__606-d6fb8b5-release_.md",
-          "size": 1607468
-        },
         {
           "timestamp": 1797209029,
           "version": "v13.5.4.3 (607-d550a7b-release)",
@@ -5679,6 +5671,14 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v619-51e13db/Sui-v13.5.4.3_619-51e13db-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__619-51e13db-release_.md",
           "size": 1706887
+        },
+        {
+          "timestamp": 1798165697,
+          "version": "v13.5.4.3 (620-7e28ed4-release)",
+          "versionCode": 620,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v620-7e28ed4/Sui-v13.5.4.3_620-7e28ed4-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__620-7e28ed4-release_.md",
+          "size": 1712683
         }
       ]
     },
