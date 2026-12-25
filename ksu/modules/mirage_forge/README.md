@@ -6,9 +6,9 @@
 
 [![](/assets/da95353f003d9859.svg)](https://github.com/jjh138792/MirageForge/releases)
 [![](/assets/783410204390b7d7.svg)](https://github.com/topjohnwu/zygisk-module-sample)
-[![](/assets/aa88e61953f732fc.svg)](https://github.com/jjh138792/MirageForge/blob/cf1d683fb7920bc62481ddccc1ece7c51fd94d44/LICENSE)
+[![](/assets/aa88e61953f732fc.svg)](https://github.com/jjh138792/MirageForge/blob/c46aeb272a2e743f7db737e21c11c84fb421a2a6/LICENSE)
 
-**简体中文** | **[English](https://github.com/jjh138792/MirageForge/blob/cf1d683fb7920bc62481ddccc1ece7c51fd94d44/docs/en_README.md)** | **[配置与命令行文档](https://github.com/jjh138792/MirageForge/blob/cf1d683fb7920bc62481ddccc1ece7c51fd94d44/docs/CONFIG.md)**
+**简体中文** | **[English](https://github.com/jjh138792/MirageForge/blob/c46aeb272a2e743f7db737e21c11c84fb421a2a6/docs/en_README.md)** | **[配置与命令行文档](https://github.com/jjh138792/MirageForge/blob/c46aeb272a2e743f7db737e21c11c84fb421a2a6/docs/CONFIG.md)**
 
 ## 📖 写在前面
 
@@ -88,7 +88,7 @@
 
 如果你习惯用终端、脚本批量管理，或者想了解配置文件的具体格式与各引擎模式的区别，请查阅专门的配置文档：
 
-- 👉 **[配置与命令行参考手册 (docs/CONFIG.md)](https://github.com/jjh138792/MirageForge/blob/cf1d683fb7920bc62481ddccc1ece7c51fd94d44/docs/CONFIG.md)**
+- 👉 **[配置与命令行参考手册 (docs/CONFIG.md)](https://github.com/jjh138792/MirageForge/blob/c46aeb272a2e743f7db737e21c11c84fb421a2a6/docs/CONFIG.md)**
 
 ## 🤖 坦白局 & 致谢
 
@@ -100,6 +100,6 @@
 
 ## 📄 开源协议
 
-本项目基于 **[GPL-3.0-only](https://github.com/jjh138792/MirageForge/blob/cf1d683fb7920bc62481ddccc1ece7c51fd94d44/LICENSE)** 协议开源。欢迎自由使用、修改与分享，衍生作品请同样保持开源。
+本项目基于 **[GPL-3.0-only](https://github.com/jjh138792/MirageForge/blob/c46aeb272a2e743f7db737e21c11c84fb421a2a6/LICENSE)** 协议开源。欢迎自由使用、修改与分享，衍生作品请同样保持开源。
 
 **最后**：如果这个模块帮到了你，不妨顺手点一颗 **✨ Star**！

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798170011.2
+    "timestamp": 1798202714.344
   },
   "modules": [
     {
@@ -89,7 +89,7 @@
       "size": 391550,
       "permissions": [],
       "features": {},
-      "stars": 29,
+      "stars": 30,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793897102,
@@ -416,7 +416,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 148,
+      "stars": 154,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -1314,8 +1314,8 @@
     {
       "id": "COPG",
       "name": "COPG",
-      "version": "7.9.6",
-      "versionCode": 796,
+      "version": "7.9.7",
+      "versionCode": 797,
       "author": "AlirezaParsi",
       "description": "Advanced Android customization & spoofing — per-app device, CPU, GPU, Build, SIM, DRM and ID control with a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/README.md",
@@ -1330,11 +1330,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4b6804c0f27f12f5.png",
       "added": 1792694429,
-      "timestamp": 1798060676.793,
-      "size": 12389592,
+      "timestamp": 1798200529.839,
+      "size": 12133128,
       "permissions": [],
       "features": {},
-      "stars": 459,
+      "stars": 460,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1414,6 +1414,14 @@
           "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/changelogs/7.9.6.md",
           "size": 12389592
+        },
+        {
+          "timestamp": 1798200507,
+          "version": "7.9.7",
+          "versionCode": 797,
+          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG/changelogs/7.9.7.md",
+          "size": 12133128
         }
       ]
     },
@@ -1700,7 +1708,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 973,
+      "stars": 974,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1861,7 +1869,7 @@
       "size": 2208,
       "permissions": [],
       "features": {},
-      "stars": 134,
+      "stars": 135,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792015008,
@@ -2300,11 +2308,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796087692,
-      "timestamp": 1798002230.382,
+      "timestamp": 1798200193.827,
       "size": 950499,
       "permissions": [],
       "features": {},
-      "stars": 86,
+      "stars": 87,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796087692,
@@ -2945,7 +2953,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 684,
+      "stars": 687,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3105,8 +3113,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.26",
-      "versionCode": 10644,
+      "version": "v1.9.29",
+      "versionCode": 10647,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3119,44 +3127,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1797879030,
-      "timestamp": 1798132231.249,
-      "size": 53163329,
+      "added": 1798045472,
+      "timestamp": 1798193438.282,
+      "size": 53164881,
       "permissions": [],
       "features": {},
-      "stars": 258,
+      "stars": 259,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797879030,
+        "added": 1798045472,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797879030,
-          "version": "v1.9.17",
-          "versionCode": 10635,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.17/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.17.md",
-          "size": 52954953
-        },
-        {
-          "timestamp": 1798006483,
-          "version": "v1.9.18",
-          "versionCode": 10636,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.18/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.18.md",
-          "size": 53119356
-        },
-        {
-          "timestamp": 1798023878,
-          "version": "v1.9.19",
-          "versionCode": 10637,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.19/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.19.md",
-          "size": 53119212
-        },
         {
           "timestamp": 1798045472,
           "version": "v1.9.20",
@@ -3212,6 +3196,30 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.26/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.26.md",
           "size": 53163329
+        },
+        {
+          "timestamp": 1798183289,
+          "version": "v1.9.27",
+          "versionCode": 10645,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.27/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.27.md",
+          "size": 53164410
+        },
+        {
+          "timestamp": 1798187946,
+          "version": "v1.9.28",
+          "versionCode": 10646,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.28/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.28.md",
+          "size": 53164652
+        },
+        {
+          "timestamp": 1798193346,
+          "version": "v1.9.29",
+          "versionCode": 10647,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.29/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.29.md",
+          "size": 53164881
         }
       ]
     },
@@ -3385,7 +3393,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/bf87da9eba197fa7.png",
       "added": 1794460579,
-      "timestamp": 1796524747.862,
+      "timestamp": 1798196194.731,
       "size": 3384620,
       "permissions": [],
       "features": {},
@@ -3550,7 +3558,7 @@
       "size": 24250772,
       "permissions": [],
       "features": {},
-      "stars": 1579,
+      "stars": 1586,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797946853,
@@ -3651,7 +3659,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 931,
+      "stars": 935,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -3879,7 +3887,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4f63d92c815e1177.png",
       "added": 1791776363,
-      "timestamp": 1796970532.165,
+      "timestamp": 1798200193.827,
       "size": 4852672,
       "permissions": [],
       "features": {},
@@ -4553,8 +4561,8 @@
     {
       "id": "SvcHub",
       "name": "SvcHub",
-      "version": "1.5.2",
-      "versionCode": 15,
+      "version": "1.6.1",
+      "versionCode": 17,
       "author": "LimpidMo",
       "description": "Termux and binary service launcher with boot auto-start, keep-alive, start/stop strategies, binary updates, and a unified WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/README.md",
@@ -4567,8 +4575,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791709999,
-      "timestamp": 1798031467.656,
-      "size": 175529,
+      "timestamp": 1798186721.016,
+      "size": 200013,
       "permissions": [],
       "features": {},
       "stars": 57,
@@ -4643,6 +4651,14 @@
           "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.5.2/SvcHub-15-1.5.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.5.2.md",
           "size": 175529
+        },
+        {
+          "timestamp": 1798186695,
+          "version": "1.6.1",
+          "versionCode": 17,
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.6.1.md",
+          "size": 200013
         }
       ]
     },
@@ -4794,7 +4810,7 @@
       "size": 66838805,
       "permissions": [],
       "features": {},
-      "stars": 144,
+      "stars": 145,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796657281,
@@ -5005,7 +5021,7 @@
       "size": 4995345,
       "permissions": [],
       "features": {},
-      "stars": 181,
+      "stars": 182,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795971578,
@@ -5208,8 +5224,8 @@
     {
       "id": "vivo-xfold-frame-interpolation",
       "name": "vivo X Fold 游戏插帧",
-      "version": "v3.0.0",
-      "versionCode": 29,
+      "version": "v3.0.1",
+      "versionCode": 30,
       "author": "ZiRCON",
       "description": "X Fold2 / X Fold3 Pro 游戏插帧；匹配的 X Fold3 Pro 可逐应用调档、设置插帧温控和普通超分资格。X Fold6 实验性适配",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vivo-xfold-frame-interpolation/README.md",
@@ -5223,8 +5239,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a743ed3ed289f9f.png",
       "added": 1796123930,
-      "timestamp": 1798140637.273,
-      "size": 83944,
+      "timestamp": 1798200193.827,
+      "size": 84248,
       "permissions": [],
       "features": {},
       "stars": 3,
@@ -5259,6 +5275,14 @@
           "zipUrl": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/download/v3.0.0/vivo-xfold-frame-interpolation-29-v3.0.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vivo-xfold-frame-interpolation/changelogs/v3.0.0.md",
           "size": 83944
+        },
+        {
+          "timestamp": 1798200157,
+          "version": "v3.0.1",
+          "versionCode": 30,
+          "zipUrl": "https://github.com/Zircon10086/vivo-xfold-frame-interpolation/releases/download/v3.0.1/vivo-xfold-frame-interpolation-30-v3.0.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vivo-xfold-frame-interpolation/changelogs/v3.0.1.md",
+          "size": 84248
         }
       ]
     },
@@ -5430,7 +5454,7 @@
       "size": 6460785,
       "permissions": [],
       "features": {},
-      "stars": 54,
+      "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796231966,
@@ -5541,7 +5565,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26313,
+      "stars": 26345,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -5762,7 +5786,7 @@
       "size": 6638473,
       "permissions": [],
       "features": {},
-      "stars": 11741,
+      "stars": 11758,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -5780,12 +5804,12 @@
           "size": 6638473
         },
         {
-          "timestamp": 1798117194,
-          "version": "1.5.3 (900-e83c35c-release)",
-          "versionCode": 900,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-900/Zygisk-Next-1.5.3-900-e83c35c-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__900-e83c35c-release_.md",
-          "size": 7175631
+          "timestamp": 1798189178,
+          "version": "1.5.3 (903-ee759c9-release)",
+          "versionCode": 903,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-903/Zygisk-Next-1.5.3-903-ee759c9-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__903-ee759c9-release_.md",
+          "size": 7172397
         }
       ]
     }

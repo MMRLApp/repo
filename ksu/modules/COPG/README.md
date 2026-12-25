@@ -8,7 +8,7 @@
 [![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
 [![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
 [![](/assets/ada06a47551e7071.svg)](https://github.com/AlirezaParsi/COPG/releases)
-[![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f/LICENSE)
+[![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/d4c28d9c226dcca55b69b576d6c8b5119e73aa73/LICENSE)
 
 [![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
 [![](/assets/9fd0b1577341be05.svg)](#user-content--webui)
@@ -19,7 +19,7 @@
 
 **🌐 Official website — download COPG free & buy COPG PRO: [vendors.copg.my](https://vendors.copg.my/)**
 
-🌐 Languages / 语言：**English** · [简体中文](https://github.com/AlirezaParsi/COPG/blob/84770b6b79bbe4bc5a32ecbc509d4d0e0dd49c1f/README.zh.md)
+🌐 Languages / 语言：**English** · [简体中文](https://github.com/AlirezaParsi/COPG/blob/d4c28d9c226dcca55b69b576d6c8b5119e73aa73/README.zh.md)
 
 ## ✨ Why COPG?
 
@@ -60,6 +60,8 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
 
 - **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
+
+- **File Dates** `PRO` ⚠️ — different dates for the system files an app can see, for apps that recognise your phone by them even after a reinstall.
 
 - **Randomize IDs Each Launch** `PRO` — re-roll every derived ID (Android ID, serial, Advertising ID, App Set ID, GSF ID, OAID, IMEI, boot ID, MAC) on every cold launch; pair with the Random device profile for a brand-new identity each time.
 
@@ -112,6 +114,8 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open, and in apps that warn about or block overlays (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
 
 - **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(This lowers a real security boundary; only install APKs you trust.)*
+
+- **Installer Details** `FREE` — the system install window shows the package name, both versions, upgrade / downgrade / reinstall, signature match, the app that started the install, SDK versions, size and file path. You choose the lines.
 
 - **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(no reboot)*
 
