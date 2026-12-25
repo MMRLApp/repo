@@ -4,7 +4,7 @@
 
   [![](/assets/6c66c7b7fa867de1.svg)](https://github.com/VD171/COPG-VD/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/COPG-VD/blob/b14eb4d27537eacb49f746a8bad80e7b7e4401f8/LICENSE)
-  [![](/assets/cdc1cee5cb9c91b2.svg)](https://github.com/VD171/COPG-VD/releases)
+  [![](/assets/e5b6bc55ef56afc8.svg)](https://github.com/VD171/COPG-VD/releases)
   [![](/assets/ef8e918c82edc206.svg)](https://github.com/VD171/COPG-VD/stargazers)
 
   **A device spoofer: it rewrites the device fingerprint and build so apps see the device you choose instead of the real one.**
@@ -264,7 +264,7 @@ whole `.zip`. **Hardened** profile: the ed25519 signature is mandatory and downg
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#cfb9abe1bfbda6b9f78fbfa2e1a2aa)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#d2a4b6fca2a0bba4ea92a2bffcbfb7)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

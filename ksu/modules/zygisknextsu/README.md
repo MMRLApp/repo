@@ -4,7 +4,7 @@
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
 [![](/assets/72e530aedb3f73a8.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
-[![](/assets/360eea1edf7a2921.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
+[![](/assets/a1e3733837cab913.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
 [![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE)
 [![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE-DCLPL)
 

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798202714.344
+    "timestamp": 1798236939.416
   },
   "modules": [
     {
@@ -136,7 +136,7 @@
       "size": 828351,
       "permissions": [],
       "features": {},
-      "stars": 21,
+      "stars": 22,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -307,7 +307,7 @@
       "size": 24509490,
       "permissions": [],
       "features": {},
-      "stars": 78,
+      "stars": 82,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796194817,
@@ -448,6 +448,43 @@
           "zipUrl": "https://github.com/Dr-TSNG/altdb/releases/download/0.4.0/altdb-v0.4.0-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdb/changelogs/v0.4.0.md",
           "size": 1465923
+        }
+      ]
+    },
+    {
+      "id": "altdusb",
+      "name": "AltDusB",
+      "version": "v0.4.1",
+      "versionCode": 39,
+      "author": "Nullptr, yujincheng08",
+      "description": "ADB over TCP, vsock, or Unix sockets with optional USB rescue",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdusb/README.md",
+      "support": "https://github.com/LSPosed/AltDusB#scope--troubleshooting",
+      "license": "Apache-2.0",
+      "categories": [
+        "tools"
+      ],
+      "added": 1798208295,
+      "timestamp": 1798208320.678,
+      "size": 1569983,
+      "permissions": [],
+      "features": {},
+      "stars": 215,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798208295,
+        "source": "https://github.com/LSPosed/AltDusB",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798208295,
+          "version": "v0.4.1",
+          "versionCode": 39,
+          "zipUrl": "https://github.com/LSPosed/AltDusB/releases/download/v0.4.1/AltDusB-v0.4.1-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/altdusb/changelogs/v0.4.1.md",
+          "size": 1569983
         }
       ]
     },
@@ -703,7 +740,7 @@
       "size": 12167900,
       "permissions": [],
       "features": {},
-      "stars": 39,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796175940,
@@ -1050,8 +1087,8 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "v5.1.1",
-      "versionCode": 5007,
+      "version": "v5.1.2",
+      "versionCode": 5008,
       "author": "liancan",
       "description": "Android ARM64 Root 清理与存储管理模块，提供一键清理、基础与深度分档清理、微信 QQ 专项清理、名单预览、定时与熄屏自动清理、存储分析和 WebUI 管理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
@@ -1065,28 +1102,20 @@
         "webui",
         "kernelsu"
       ],
-      "added": 1796297209,
-      "timestamp": 1798165720.492,
-      "size": 3606338,
+      "added": 1796328240,
+      "timestamp": 1798211106,
+      "size": 3607838,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796297209,
+        "added": 1796328240,
         "source": "https://github.com/yunyu614/AutoPurge-Pro",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796297209,
-          "version": "v4.5.2",
-          "versionCode": 452,
-          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v4.5.2/Clear_Rubbish-452-4.5.2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v4.5.2.md",
-          "size": 3796544
-        },
         {
           "timestamp": 1796328240,
           "version": "v4.5.3",
@@ -1158,6 +1187,14 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.1.1/Clear_Rubbish-5007-v5.1.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.1.1.md",
           "size": 3606338
+        },
+        {
+          "timestamp": 1798211106,
+          "version": "v5.1.2",
+          "versionCode": 5008,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.1.2/Clear_Rubbish-5008-v5.1.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.1.2.md",
+          "size": 3607838
         }
       ]
     },
@@ -1182,7 +1219,7 @@
       "size": 1504829,
       "permissions": [],
       "features": {},
-      "stars": 11,
+      "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791910273,
@@ -1452,7 +1489,7 @@
       "size": 927299,
       "permissions": [],
       "features": {},
-      "stars": 212,
+      "stars": 213,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796168420,
@@ -1558,7 +1595,7 @@
       "size": 3455977,
       "permissions": [],
       "features": {},
-      "stars": 48,
+      "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1988,7 +2025,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 335,
+      "stars": 336,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -2067,7 +2104,7 @@
       "size": 27351,
       "permissions": [],
       "features": {},
-      "stars": 1,
+      "stars": 2,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794669522,
@@ -2114,7 +2151,7 @@
       "size": 8877025,
       "permissions": [],
       "features": {},
-      "stars": 3,
+      "stars": 4,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793671130,
@@ -2897,7 +2934,7 @@
       "size": 668508,
       "permissions": [],
       "features": {},
-      "stars": 39,
+      "stars": 40,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -3019,7 +3056,7 @@
       "size": 3448,
       "permissions": [],
       "features": {},
-      "stars": 111,
+      "stars": 112,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795590794,
@@ -3226,8 +3263,8 @@
     {
       "id": "magisk-netbird",
       "name": "Magisk NetBird",
-      "version": "v1.5.9-0.85.2",
-      "versionCode": 10509,
+      "version": "v1.5.10-0.85.2",
+      "versionCode": 10510,
       "author": "ahsaboy",
       "description": "NetBird mesh VPN client for rooted Android devices",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/README.md",
@@ -3238,28 +3275,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/f02f1e5d4edd4fbe.png",
-      "added": 1795143256,
-      "timestamp": 1798131715,
-      "size": 3799982,
+      "added": 1795758055,
+      "timestamp": 1798222624,
+      "size": 3801132,
       "permissions": [],
       "features": {},
       "stars": 14,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795143256,
+        "added": 1795758055,
         "source": "https://github.com/ahsaboy/magisk-netbird",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795143256,
-          "version": "v1.5.0-0.83.1",
-          "versionCode": 10500,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.0/magisk-netbird-10500-v1.5.0-0.83.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.0-0.83.1.md",
-          "size": 49143265
-        },
         {
           "timestamp": 1795758055,
           "version": "v1.5.1-0.83.2",
@@ -3331,6 +3360,14 @@
           "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.9/magisk-netbird-10509-v1.5.9-0.85.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.9-0.85.2.md",
           "size": 3799982
+        },
+        {
+          "timestamp": 1798222624,
+          "version": "v1.5.10-0.85.2",
+          "versionCode": 10510,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.10/magisk-netbird-10510-v1.5.10-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.10-0.85.2.md",
+          "size": 3801132
         }
       ]
     },
@@ -3542,8 +3579,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v9.0.0",
-      "versionCode": 1234,
+      "version": "v9.1.2",
+      "versionCode": 1297,
       "author": "Fanju",
       "description": "基于 sing-box 的跨平台透明代理工具；Android 模块支持 eBPF、TUN、订阅与应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3554,11 +3591,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
       "added": 1797946853,
-      "timestamp": 1798007806.988,
-      "size": 24250772,
+      "timestamp": 1798218363,
+      "size": 25387789,
       "permissions": [],
       "features": {},
-      "stars": 1586,
+      "stars": 1587,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797946853,
@@ -3574,6 +3611,30 @@
           "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.0.0/netproxy-1234-v9.0.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.0.0.md",
           "size": 24250772
+        },
+        {
+          "timestamp": 1798204842,
+          "version": "v9.1.0",
+          "versionCode": 1286,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.0/netproxy-1286-v9.1.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.1.0.md",
+          "size": 25390495
+        },
+        {
+          "timestamp": 1798213690,
+          "version": "v9.1.1",
+          "versionCode": 1294,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.1/netproxy-1294-v9.1.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.1.1.md",
+          "size": 25386829
+        },
+        {
+          "timestamp": 1798218363,
+          "version": "v9.1.2",
+          "versionCode": 1297,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.2/netproxy-1297-v9.1.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.1.2.md",
+          "size": 25387789
         }
       ]
     },
@@ -4412,7 +4473,7 @@
       "size": 6671147,
       "permissions": [],
       "features": {},
-      "stars": 26,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798070950,
@@ -5138,7 +5199,7 @@
       "size": 4165333,
       "permissions": [],
       "features": {},
-      "stars": 56,
+      "stars": 57,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -5341,7 +5402,7 @@
       "size": 4895479,
       "permissions": [],
       "features": {},
-      "stars": 233,
+      "stars": 236,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796876954,
@@ -5435,8 +5496,8 @@
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.246 (246-b067b7a-release)",
-      "versionCode": 246,
+      "version": "1.248 (248-e0af212-release)",
+      "versionCode": 248,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -5449,36 +5510,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796231966,
-      "timestamp": 1798121867,
-      "size": 6460785,
+      "added": 1796644098,
+      "timestamp": 1798234732,
+      "size": 9307505,
       "permissions": [],
       "features": {},
       "stars": 55,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796231966,
+        "added": 1796644098,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796231966,
-          "version": "1.236 (236-cfdb52a-release)",
-          "versionCode": 236,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v236-cfdb52a/FuseHide-1.236_236-cfdb52a-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.236__236-cfdb52a-release_.md",
-          "size": 7948826
-        },
-        {
-          "timestamp": 1796235112,
-          "version": "1.237 (237-98610d4-release)",
-          "versionCode": 237,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v237-98610d4/FuseHide-1.237_237-98610d4-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.237__237-98610d4-release_.md",
-          "size": 7432730
-        },
         {
           "timestamp": 1796644098,
           "version": "1.238 (238-349f5c6-release)",
@@ -5542,6 +5587,22 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v246-b067b7a/FuseHide-1.246_246-b067b7a-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.246__246-b067b7a-release_.md",
           "size": 6460785
+        },
+        {
+          "timestamp": 1798211337,
+          "version": "1.247 (247-723efed-release)",
+          "versionCode": 247,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v247-723efed/FuseHide-1.247_247-723efed-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.247__247-723efed-release_.md",
+          "size": 9274737
+        },
+        {
+          "timestamp": 1798234732,
+          "version": "1.248 (248-e0af212-release)",
+          "versionCode": 248,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v248-e0af212/FuseHide-1.248_248-e0af212-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.248__248-e0af212-release_.md",
+          "size": 9307505
         }
       ]
     },
@@ -5615,7 +5676,7 @@
       "size": 1712683,
       "permissions": [],
       "features": {},
-      "stars": 34,
+      "stars": 35,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797209029,
