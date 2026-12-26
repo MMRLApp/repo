@@ -73,7 +73,7 @@
 ## 恢复与排错
 
 ```
-配置  /data/adb/coloros_optimize/config.json   # 模块外目录，升级不覆盖
+配置  /data/adb/coloros_optimize/config.json   # 模块外目录，升级不覆盖；只由 WebUI 写入，勿手改
 日志  /data/adb/logd_disabler/service.log             # 界面「日志」页可直接看
       /data/adb/logd_disabler/post-fs-data.log
 
@@ -87,6 +87,9 @@
 
 改了没生效
 改完开关要**重启**才生效
+
+想重置配置
+界面里全关；或**删掉** `config.json` 后重启（脚本会生成全关闭的默认配置）。⚠️ **不要手改** `config.json`：脚本按 `"key": true` 逐键匹配，写错一处即被当成关；若把文件改坏（丢掉 `version` 键或格式无法解析），下次开机会走「全部关闭」兜底分支，**已禁用的包会被全量恢复**
 
 出问题了
 先看界面「日志」页，再提 [Issue](https://github.com/starlifezzz/Logd_Disabler_ColorOS16/issues)
@@ -169,7 +172,7 @@ cpuss-3 峰值
 
 ## 许可
 
-本项目采用 **CC BY-NC-ND 4.0**（署名-非商业-禁止演绎 4.0 国际协议，全文见 [LICENSE](https://github.com/starlifezzz/Logd_Disabler_ColorOS16/blob/68055989764fb30d63a1a5d6d3ea293ba1664a75/LICENSE)），CC 家族最严格的一档：
+本项目采用 **CC BY-NC-ND 4.0**（署名-非商业-禁止演绎 4.0 国际协议，全文见 [LICENSE](https://github.com/starlifezzz/Logd_Disabler_ColorOS16/blob/48879d2083a069c960405130b2685ccdfe43fcf9/LICENSE)），CC 家族最严格的一档：
 
 - ❌ **禁止二次修改**：任何魔改、衍生、改造都需事先获得作者授权（获准时也必须署名并声明改动）
 

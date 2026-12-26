@@ -4,8 +4,8 @@
 
 ### 为 KernelSU / APatch 提供 Systemless 挂载
 
-[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_en.md)
-[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/docs/README_ru.md)
+[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/docs/README_en.md)
+[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/docs/README_ru.md)
 [![](/assets/9d5104d9b3a24b69.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
 [![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
 [![](/assets/cae660dfbbc46007.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
@@ -270,6 +270,60 @@ end
 
 `skip()` 不会主动结束当前 Lua 回调，用 `return` 提前退出。它仅影响本次启动，模块仍保留在查询列表中，状态为未挂载。
 
+### **环境查询（API 1 和 API 2）**
+
+脚本顶层和回调均可查询本次启动的环境。各脚本共用挂载前的扫描结果，每次查询返回独立的表，修改它不会改变配置、挂载计划或其他脚本。查询不提供文件、进程或属性写入权限。
+
+函数
+返回值
+
+`sdk()`、`arch()`、`kernel()`
+Android SDK 整数、当前程序架构（如 `aarch64`）、内核发行版本。SDK 或内核版本不可用时返回 `nil`。
+
+`framework()`、`version()`
+Root 框架（`KernelSU`、`APatch` 或未知时 `nil`）和 Magic Mount 版本字符串。框架不由 `mountsource` 推断。
+
+`getprop(key)`
+允许读取的 Android 属性字符串，缺失或不在允许列表时为 `nil`。首次读取后缓存，包括缺失结果。
+
+`modules()`、`installed(id)`、`enabled(id)`
+按 ID 升序排列的已安装模块 ID 数组、是否已安装、是否已启用。未安装时两个判断均为 `false`。
+
+`module_info(id)`、`module_path(id)`
+按 `module.prop` ID 查询模块信息表和实际目录，未安装时返回 `nil`。
+
+`current_module()`
+API 2 的 `module_info(MODULE)`；API 1 返回 `nil`。
+
+`partitions()`、`extra_mounts()`、`has_partition(name)`
+`system` 和可从 `system/` 重定位的传统分区数组、有效的顶层额外分区数组、名称是否属于任一数组。传统分区的规则路径仍从 `system/` 开始。
+
+`mountsource()`、`config()`
+挂载来源字符串和原始配置表（`mountsource`、`partitions`、`extra_mount`、`umount`），包含未通过分区检查的配置项。
+
+`getprop` 仅允许 `ro.build.version.sdk`、`ro.build.version.release`、`ro.build.version.security_patch`、`ro.product.brand`、`ro.product.manufacturer`、`ro.product.model`、`ro.product.device`、`ro.product.cpu.abi`、`ro.product.cpu.abilist` 和 `ro.hardware`。
+
+模块信息包含 `id`、`name`、`version`、`author`、`description`、`source_path` 及布尔字段 `disabled`、`remove`、`skip_mount`、`blocklisted`、`enabled`、`mountable`。`enabled` 表示未禁用且未标记删除；`mountable` 还要求没有 `skip_mount` 且不在黑名单中。它表示允许扫描，不保证最终挂载，也不会随 Lua `skip()` 改变。
+
+```
+API = 2
+MODULE = "example"
+
+function load()
+    local other = module_info("other_module")
+    if other and other.mountable then
+        block("system/etc/shared.conf")
+    end
+end
+
+```
+
+### **脚本日志**
+
+API 1 和 API 2 均可在脚本顶层及回调内调用 `log.debug(message)`、`log.info(message)`、`log.warn(message)` 和 `log.error(message)`。每次传入一个字符串；`log.error()` 只记录错误，不中断脚本。`print(...)` 将参数转换为字符串，以制表符分隔，按 Info 级别记录，不再写入标准输出。
+
+使用 `adb logcat -s MagicMount:D` 查看日志。每条 Lua 日志包含脚本文件名、API 版本、模块 ID（API 1 为 `-`）和执行阶段（`loading` 表示脚本顶层，回调为 `before`、`load` 或 `after`）。例如，`log.info("ready")` 可输出 `[Lua script=rules.lua api=2 module=example phase=load] ready`。
+
 ### **运行环境与迁移**
 
 全局变量 `moduledir` 指向模块根目录 `/data/adb/modules`，不是当前脚本对应模块的目录。Lua 提供基础库以及 `table`、`string`、`math`、`utf8`，不提供 `os`、`io`、`package`、`debug`、文件加载器、`rawset` 和 `setmetatable`。本地脚本没有执行时间或内存配额。
@@ -321,7 +375,7 @@ end
 
 - Android NDK r29 与 `cargo-ndk`。
 
-- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/webui/package.json) 中的 `packageManager` 固定值。
+- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/webui/package.json) 中的 `packageManager` 固定值。
 
 以下示例使用 Linux；RISC-V 构建路径目前固定使用 NDK 的 `linux-x86_64` 工具链目录。
 
@@ -425,11 +479,13 @@ logcat -d -s MagicMount
 
 - [maxsteeel/NoMount](https://github.com/maxsteeel/nomount/blob/master/module/common.sh)：启动循环检测与保护机制参考。
 
+- [KernelSU2/ksu_props](https://github.com/KernelSU2/ksu_props)：为 Lua 的 `getprop()` 和 `sdk()` 提供 Android 系统属性读取支持。
+
 - [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs)：配置与 Lua 扩展的模块结构参考，以及本文档的排版参考。
 
 ## **许可证**
 
-本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/f2e54bda9222b0b402be36702e52d9222474c769/LICENSE) 许可证。
+本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/LICENSE) 许可证。
 
 ## **Star History**
 

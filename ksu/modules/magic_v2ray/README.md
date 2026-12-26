@@ -1,6 +1,6 @@
 # Magic V2Ray
 
-[English](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/README.md) | [Tiếng Việt](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/vi/README.md) | [Русский](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/ru/README.md) | [简体中文](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/zh-CN/README.md) | [繁體中文（台灣）](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/zh-TW/README.md) | [繁體中文（香港）](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/zh-HK/README.md)
+[English](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/README.md) | [Tiếng Việt](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/vi/README.md) | [Русский](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/ru/README.md) | [简体中文](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/zh-CN/README.md) | [繁體中文（台灣）](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/zh-TW/README.md) | [繁體中文（香港）](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/zh-HK/README.md)
 
 ![](/assets/5dcc076b0ad0fda2.jpg)
 
@@ -60,7 +60,7 @@ Starting with **v2.0**, devices without root access can run Magic V2Ray seamless
 
 - **Hotspot Sharing:** Share your proxied connection with laptops, consoles, or other phones via IPv4/IPv6 Wi-Fi Hotspot.
 
-- **Provider Websites:** Add a VPN seller's website as a category, open it in a built-in mini browser, tap its Sync button to import nodes, and pin a home-screen shortcut to it. See [Deep Links](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#deep-links-for-providers).
+- **Provider Websites:** Add a VPN seller's website as a category, open it in a built-in mini browser, tap its Sync button to import nodes, and pin a home-screen shortcut to it. See [Deep Links](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#deep-links-for-providers).
 
 ## Installation & Usage
 
@@ -94,21 +94,83 @@ The `.zip` downloaded from [modules.kernelsu.org](https://modules.kernelsu.org/)
 
 *Note: The module's **Action** button (Magisk 27+ / KernelSU / APatch) launches the app directly, installing `app.apk` automatically if it is not present.*
 
+## Windows & Linux (experimental)
+
+Magic V2Ray also has an experimental desktop version with the same WebUI.
+
+### Windows
+
+Requires 64-bit Windows, Administrator rights and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Xray and `wintun.dll` are included in the installer.
+
+- Download the installer:
+
+- Stable: [GitHub Releases](https://github.com/vincentng295/Magic_V2Ray/releases) (`magic_v2ray-*-windows-x64-setup.exe`)
+
+- Alpha: [magic_v2ray-alpha-windows-x64-setup.exe](https://github.com/vincentng295/Magic_V2Ray/raw/alpha-build/magic_v2ray-alpha-windows-x64-setup.exe)
+
+- Run it and follow the wizard. If SmartScreen shows a warning, check that the file came from the links above, then choose **More info → Run anyway**.
+
+- Open **Magic V2Ray**, add a node or subscription and start it. Closing the window keeps the app in the tray; the tray menu has **Start/Stop**, **Start with Windows** and **Exit**.
+
+To uninstall, use **Settings → Apps**. Your data in `%APPDATA%\magic_v2ray` is kept unless you choose to delete it.
+
+### Linux
+
+Requires an x86_64 or arm64 machine with systemd, `/dev/net/tun`, root access, `ip`, `curl` and `tar` (plus `openssl` for `--tls`).
+
+```
+curl -fsSL https://raw.githubusercontent.com/vincentng295/Magic_V2Ray/main/install.sh -o install.sh
+sudo sh install.sh install
+
+```
+
+The installer runs Magic V2Ray as a service and prints the panel addresses, the user `admin` and a random password (**shown only once**). Open an address in your browser and sign in.
+
+Warning
+
+By default the panel listens on all interfaces over plain HTTP, so the password is sent unencrypted. On a server or an untrusted network, use `--tls`, `--local` or a VPN.
+
+Install options (they can be combined). Without `--port` a random port is chosen; open it in your firewall or cloud provider if needed (an active `ufw` is handled automatically).
+
+```
+# HTTPS with a self-signed certificate (the browser warns once)
+sudo sh install.sh install --tls
+# local access only
+sudo sh install.sh install --local
+ssh -L PORT:127.0.0.1:PORT user@SERVER   # for a remote server, run on your own computer
+# fixed port
+sudo sh install.sh install --port 8443
+
+```
+
+Manage the installation:
+
+```
+sudo mv2 status           # status and panel addresses
+mv2 help                  # list all commands
+sudo mv2 reset-password   # custom user name and password
+sudo mv2 update           # update
+sudo mv2 uninstall        # remove (data stays in /etc/magicv2ray)
+
+```
+
+**Not available on desktop:** per-device traffic limits, hotspot setup, mobile network tools, importing a local geo file, and running as a Windows service.
+
 ## API & Integration
 
-Everything for websites, VPN sellers and other apps that integrate with Magic V2Ray (deep links, connect / disconnect, node access, temporary settings) is documented in [API.md](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md):
+Everything for websites, VPN sellers and other apps that integrate with Magic V2Ray (deep links, connect / disconnect, node access, temporary settings) is documented in [API.md](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md):
 
-- [Deep Links for Providers](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#deep-links-for-providers)
+- [Deep Links for Providers](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#deep-links-for-providers)
 
-- [Connect from other apps and websites](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#connect-from-other-apps-and-websites)
+- [Connect from other apps and websites](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#connect-from-other-apps-and-websites)
 
-- [Info and state events (API level 1)](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#info-and-state-events-api-level-1)
+- [Info and state events (API level 1)](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#info-and-state-events-api-level-1)
 
-- [Nodes and special connect uris (API level 2, apps only)](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#nodes-and-special-connect-uris-api-level-2-apps-only)
+- [Nodes and special connect uris (API level 2, apps only)](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#nodes-and-special-connect-uris-api-level-2-apps-only)
 
-- [Using it from Termux (or any shell)](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#using-it-from-termux-or-any-shell)
+- [Using it from Termux (or any shell)](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#using-it-from-termux-or-any-shell)
 
-- [Temporary settings (`overrides`)](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/docs/API.md#temporary-settings-overrides)
+- [Temporary settings (`overrides`)](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/docs/API.md#temporary-settings-overrides)
 
 ## Building from Source
 
@@ -145,6 +207,6 @@ Magic V2Ray is free. If you find it useful, you can support its development via 
 
 ## License
 
-By using this project, you agree to the terms and conditions set forth in the license. For more details, please refer to the [LICENSE](https://github.com/vincentng295/Magic_V2Ray/blob/932da0d979f028dc7ddc8185046f3afa2ce7b0b6/LICENSE) file in this repository.
+By using this project, you agree to the terms and conditions set forth in the license. For more details, please refer to the [LICENSE](https://github.com/vincentng295/Magic_V2Ray/blob/3d473d46ac12489d8df7d8e9963ef25be2e939e0/LICENSE) file in this repository.
 
 Essentially, you are free to use, modify, and distribute this software, provided that you include the same license and source code availability in your own project. Moreover, using its source code or replicating its features within closed-source software may constitute a violation of the license terms.
