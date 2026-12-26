@@ -30,7 +30,7 @@
       ![](/assets/4551dbaf78a392cb.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/65d474482475d39a.svg)
+      ![](/assets/4357bf62eba3a93a.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
       ![](/assets/c03fe58869e2f0af.svg)

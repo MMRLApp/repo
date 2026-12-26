@@ -347,7 +347,7 @@ Join the discussion, get support, and stay up to date on ReSuSFS and other proje
 
 Want to see ReSuSFS in your language? Head over to [Weblate](https://hosted.weblate.org/engage/ReSuSFS) to contribute a translation.
 
-[![](/assets/85c6d106484f4a32.svg)](https://hosted.weblate.org/engage/ReSuSFS/)
+[![](/assets/bef1293e471389f9.svg)](https://hosted.weblate.org/engage/ReSuSFS/)
 
 ## Credits
 
