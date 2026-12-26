@@ -4,12 +4,12 @@
 
 ### 为 KernelSU / APatch 提供 Systemless 挂载
 
-[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/docs/README_en.md)
-[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/docs/README_ru.md)
-[![](/assets/9d5104d9b3a24b69.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
+[![](/assets/181476b77a6194c1.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/097dcb62a5c565666b8c84903a2adc297be1fe3b/docs/README_en.md)
+[![](/assets/c6ff551329cd84f8.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/097dcb62a5c565666b8c84903a2adc297be1fe3b/docs/README_ru.md)
+[![](/assets/4f95786cbbaf9bed.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs)
 [![](/assets/c4ae56e8bbf7e222.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/actions/workflows/ci.yml)
-[![](/assets/cae660dfbbc46007.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
-[![](/assets/3920d27d01f5fa6e.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
+[![](/assets/f15e92b71ecbb1e4.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
+[![](/assets/84a4881033f64d74.svg)](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/latest)
 [![](/assets/f12b379cf93f7c50.svg)](https://t.me/mmrs_ci)
 
 ## **简介**
@@ -24,7 +24,7 @@ Magic Mount Metamodule（mmrs）是使用 Rust 实现的 Magic Mount 元模块�
 
 - **Lua 扩展**：在 Magic Mount 前后排队执行 bind mount，或为指定模块设置跳过、排除、替换和隐藏规则。
 
-- **WebUI**：提供 MiuiX 与 MD3 两种主题，可查看模块挂载状态、编辑配置并保存。
+- **WebUI**：手机上提供 MiuiX 与 MD3 两种主题。BakaSU 在手表本机打开 WebUI 时会自动进入 Wear 界面，左右滑动切换状态、配置、模块和关于。手机远程管理手表或管理器不支持检测时，仍显示手机界面。两种界面共用一个安装包。
 
 ## **安装与使用**
 
@@ -46,7 +46,7 @@ Magic Mount Metamodule（mmrs）是使用 Rust 实现的 Magic Mount 元模块�
 
 ## **自定义配置**
 
-推荐通过 WebUI 配置页修改，也可以直接编辑 TOML 文件。MiuiX 与 MD3 均支持添加和删除 `partitions`、`extra_mount` 条目；分区是否满足文件系统条件由后端检查。
+推荐通过 WebUI 配置页修改，也可以直接编辑 TOML 文件。MiuiX、MD3 和 Wear 均支持添加和删除 `partitions`、`extra_mount` 条目；分区是否满足文件系统条件由后端检查。
 
 ### **配置示例**
 
@@ -375,7 +375,7 @@ API 1 和 API 2 均可在脚本顶层及回调内调用 `log.debug(message)`、`
 
 - Android NDK r29 与 `cargo-ndk`。
 
-- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/webui/package.json) 中的 `packageManager` 固定值。
+- Node.js >= 24，pnpm 版本使用 [webui/package.json](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/097dcb62a5c565666b8c84903a2adc297be1fe3b/webui/package.json) 中的 `packageManager` 固定值。
 
 以下示例使用 Linux；RISC-V 构建路径目前固定使用 NDK 的 `linux-x86_64` 工具链目录。
 
@@ -446,6 +446,8 @@ pnpm run build
 
 ```
 
+使用 Chromium 测试手表界面时，可先运行 `pnpm exec playwright install chromium`，或将 `CHROME_PATH` 设为本机 Chrome 的可执行文件路径，再运行 `pnpm run test:wear`。测试使用模拟数据。
+
 仅调试前端可用 `pnpm run dev`，开发模式使用模拟 API。独立前端构建默认将模块 ID 设为 `test`，安装包应通过 `cargo xtask build` 构建，以注入正确 ID。
 
 Cargo 构建会生成 `module/module.prop`，前端构建直接写入 `module/webroot/`；这些文件及 `module/bin/`、`output/`、`target/` 都是生成产物，不应手工编辑或提交。主机测试不能验证实际 tmpfs、bind 或 move mount，挂载行为需要在 Android Root 设备上验证。
@@ -485,7 +487,7 @@ logcat -d -s MagicMount
 
 ## **许可证**
 
-本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/a78ec5c761e9821b91c1bb5daca837287bc2ac7b/LICENSE) 许可证。
+本项目使用 [GNU GPL v3](https://github.com/Tools-cx-app/meta-magic_mount-rs/blob/097dcb62a5c565666b8c84903a2adc297be1fe3b/LICENSE) 许可证。
 
 ## **Star History**
 

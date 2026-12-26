@@ -7,7 +7,7 @@
   "description": "A decentralized ecosystem for sharing, distributing, and discovering Magisk modules.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798286499.668
+    "timestamp": 1798319388.971
   },
   "modules": [
     {
@@ -350,7 +350,7 @@
       "timestamp": 1787529600,
       "permissions": [],
       "features": {},
-      "stars": 771,
+      "stars": 773,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1771846972.662,
@@ -477,7 +477,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 1071,
+      "stars": 1072,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1773524551.091,
@@ -667,7 +667,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 171,
+      "stars": 172,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1790193106.726,
@@ -1158,7 +1158,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 534,
+      "stars": 535,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1771491136.52,
@@ -1774,7 +1774,7 @@
       "timestamp": 1790812800,
       "permissions": [],
       "features": {},
-      "stars": 164,
+      "stars": 165,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1790213186.696,
@@ -1844,7 +1844,7 @@
       "timestamp": 1793491200,
       "permissions": [],
       "features": {},
-      "stars": 251,
+      "stars": 252,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1773659774.307,
@@ -2385,6 +2385,42 @@
           "versionCode": 205,
           "zipUrl": "https://github.com/backslashxx/mountify/releases/download/205/mountify.zip",
           "changelog": ""
+        }
+      ]
+    },
+    {
+      "id": "nextboard",
+      "name": "NextBoard",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "author": "AlirezaParsi",
+      "description": "More keyboard for your Gboard: endless clipboard, PC keys, 58 fonts, every symbol and a QR/text scanner for your screen. Zygisk module.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/0b9Ls28pYT5y/README.md",
+      "support": "https://t.me/TheAOSP",
+      "license": "Apache-2.0",
+      "categories": [
+        "ui"
+      ],
+      "verified": false,
+      "added": 1798312410.049,
+      "timestamp": 1798243200,
+      "permissions": [],
+      "features": {},
+      "stars": 1,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798312410.049,
+        "source": "https://github.com/AlirezaParsi/NextBoard",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798312410.049,
+          "version": "1.0.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.0/NextBoard-1.0.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/0b9Ls28pYT5y/changelogs/1.0.0.md"
         }
       ]
     },

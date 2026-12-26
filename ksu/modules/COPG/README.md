@@ -1,153 +1,47 @@
 ![](/assets/6071daf4c8ea0790.png)
 
-# 🎮 COPG — Advanced Android Customization & Spoofing
+### One phone. Be any phone.
 
-**A powerful platform for device & app spoofing, system-level control, and advanced ROM capabilities.**
+COPG is a Zygisk module for rooted Android. You pick an app, you pick a device, and that is the phone the app sees.
 
-[![](/assets/579a99074c86bc4f.svg)](https://github.com/AlirezaParsi/COPG/releases)
-[![](/assets/b1313ec045b74093.svg)](https://github.com/topjohnwu/Magisk)
-[![](/assets/23c14ded8c7798ed.svg)](https://www.android.com/)
-[![](/assets/2bc0917c3441ebd9.svg)](https://github.com/AlirezaParsi/COPG/releases)
-[![](/assets/645662f215fa9272.svg)](https://github.com/AlirezaParsi/COPG/blob/d4c28d9c226dcca55b69b576d6c8b5119e73aa73/LICENSE)
+More FPS in your games, your real IDs for yourself, and a few things Android never let you do.
 
-[![](/assets/0ad92c2d0b5f1b92.svg)](#user-content--installation)
-[![](/assets/9fd0b1577341be05.svg)](#user-content--webui)
-[![](/assets/1f56a437bacd5d32.svg)](#user-content--faq)
-[![](/assets/aec8f770b07c67ea.svg)](https://t.me/COPG_module)
-[![](/assets/bdabb7b4d047c2cb.svg)](https://vendors.copg.my/)
-[![](/assets/c86f2b73571d3c60.svg)](#user-content--support-copg)
+[![](/assets/057ca66250759382.svg)](https://github.com/AlirezaParsi/COPG/releases/latest)
+[![](/assets/4360465cdc87fb86.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/43f455ee20922600.svg)](https://github.com/AlirezaParsi/COPG)
+[![](/assets/36041acc6389fee2.svg)](#user-content-install)
 
-**🌐 Official website — download COPG free & buy COPG PRO: [vendors.copg.my](https://vendors.copg.my/)**
+**[Download free](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[Get PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my/)** · **[Telegram](https://t.me/COPG_module)**
 
-🌐 Languages / 语言：**English** · [简体中文](https://github.com/AlirezaParsi/COPG/blob/d4c28d9c226dcca55b69b576d6c8b5119e73aa73/README.zh.md)
+English · [简体中文](https://github.com/AlirezaParsi/COPG/blob/dfaa4484087b74e8ab5a82ce9472fc8f0f1b030a/README.zh.md)
 
-## ✨ Why COPG?
+![](/assets/3ab815d5a004dbae.png)
+Downloaded more than 127,000 times. It works with KernelSU, Magisk and APatch, everything is set on the phone itself, and giving an app a new device needs no reboot.
 
-COPG is a **Zygisk module** that makes most games and apps believe they are running on a different,
-fully‑featured flagship device — unlocking the high‑FPS modes, HD graphics and premium tiers that
-are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, a userspace
-**comfort‑tweak controller**, and a beautiful on‑device **WebUI** to manage everything — all
-**without rebooting**.
+## For your games
 
-🎙️ **A COPG exclusive — concurrent microphone.** COPG is the **only Zygisk / Magisk / KernelSU module that lets two apps use the microphone at the same time** on Android — run a game's in-game voice chat *and* a screen recorder together, or keep recording while you're on a call. No other root module does simultaneous microphone access. See **[Concurrent Mic](#user-content--features)** below.
+![](/assets/0286a5399625e984.png)
+Your screen can do 120 Hz. Your chip can do it too. The game still says 60, because your phone is not on its list. COPG puts it there.
 
-## 🧰 Features
-
-**Legend** — `FREE` no license · `PRO` license-unlocked · ⚠️ **risk-gated**: detectable, behind an in-app *use-at-your-own-risk* warning — **never for anti-cheat games**. Everything unmarked is **stealth**.
-
-**🎯 Device & Hardware**
-
-- **Device Spoofing** `FREE` — per-app Build profile: brand, model, fingerprint, SDK, baseband, serial, phone name + 12 extra Build fields, so each app sees the exact flagship it rewards.
-
-- **Per-User Spoofing** — a different device per Android user / app-clone (HyperOS, One UI, work profiles); each clone gets its own derived Android ID / serial / advertising ID / IMEI. The app picker's **Apps for** drawer finds clones automatically.
-
-- **CPU Spoofing** `FREE` — report flagship-class silicon for apps that gate features on the chipset.
-
-- **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the GPU name with a lower ban risk. **Full** ⚠️ also fakes the vendor, versions and other GPU values.
-
-- **/sys CPU + GPU** `PRO` ⚠️ — for apps that still show your real CPU or GPU with the spoofs on.
-
-- **Refresh-Rate Spoof** `FREE` ⚠️ — a custom panel refresh rate (120 / 144 / 165 Hz) plus the full supported-modes list.
-
-- **Sensor Spoof** `PRO` ⚠️ — a per-app sensor-list fingerprint (name + vendor) so sensor-hashing anti-fraud SDKs see a consistent device.
-
-**🧬 Identity & Fingerprint**
-
-- **Prop + Android ID** `PRO` — stealth prop spoof (fingerprint, build props) and per-app Android ID. *(CPU, device profiles, Build/serial and block-CPU stay `FREE`.)*
-
-- **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app, no risk gate).
-
-- **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
-
-- **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
-
-- **File Dates** `PRO` ⚠️ — different dates for the system files an app can see, for apps that recognise your phone by them even after a reinstall.
-
-- **Randomize IDs Each Launch** `PRO` — re-roll every derived ID (Android ID, serial, Advertising ID, App Set ID, GSF ID, OAID, IMEI, boot ID, MAC) on every cold launch; pair with the Random device profile for a brand-new identity each time.
-
-- **DRM / Widevine** `PRO` — report a higher Widevine security level (L1 / L2 / L3) and spoof the DRM device & system ID.
-
-- **Advertising ID** `PRO` — each app its own Google Advertising ID (auto per-app, or pin a UUID).
-
-- **App Set ID** `PRO` ⚠️ — each app its own Google App Set ID (auto per-app, or pin a UUID).
-
-- **GSF ID** `PRO` ⚠️ — each app its own Google Services Framework (GSF) ID, the 64-bit check-in anchor separate from Android ID (auto per-app, or pin a value).
-
-- **OAID** `PRO` ⚠️ — each app its own OAID, the Chinese-ecosystem MSA advertising / tracking ID read from Huawei / Xiaomi / vivo / OPPO / ASUS / Lenovo identifier providers (auto per-app, or pin a UUID).
-
-- **Wallpaper ID** `PRO` — a per-app wallpaper ID, a data-clear-surviving link signal fraud SDKs read. *(stealth)*
-
-- **getprop Consistency** `PRO` ⚠️ — keeps the spoofed props consistent for apps that cross-check them (pair with the prop spoof).
-
-- **Google Account** `PRO` — a different Google-account list per app: hide all accounts, or one fake email per persona. *(stealth — beats DoorDash / Forter linking)*
-
-**📡 Network & Location**
-
-- **SIM / Carrier** `PRO` — carrier name, operator code (MCC/MNC) & country, per app and per SIM slot; also per-app/slot IMSI & ICCID. **Safe** mode is stealth; **Aggressive** mode is detectable ⚠️.
-
-- **Cell Tower** `PRO` ⚠️ — a fake serving cell: area code (LAC/TAC), cell ID (CID/CI/NCI) + optional MCC/MNC.
-
-- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); works with map services too, and your own Wi-Fi and data keep working.
-
-- **Per-App Proxy** `PRO` — route one app through your own SOCKS5 / HTTP / SOCKS4 proxy (no VPN the app can see, ban-safe). Pair with a matching SIM/region so device, SIM and IP agree.
-
-- **Timezone + Language** `FREE` — a per-app timezone and language/region (BCP-47); apps read and even render in the fake locale. *(stealth)*
-
-**🧩 App & System**
-
-- **Play Source + PairIP Bypass** `PRO` — make an app look Play-installed and block Google's PairIP license check, so paid/locked apps open. *(stealth)*
-
-- **Tensor Feature Unlock** `PRO` — chosen apps see Google's Pixel **Tensor** system features (Tensor-gated AI). *(stealth)*
-
-- **WebView User-Agent** `PRO` — give any WebView app its own browser User-Agent, from a reusable named profile.
-
-- **WebView Canvas** `PRO` ⚠️ — per-app stable canvas-fingerprint noise (including iframes); breaks canvas tracking. *(WebGL is covered by GPU spoof.)*
-
-- **Fake Uptime** `PRO` — make an app think the device has run for days, useful against anti-fraud / referral flows.
-
-**🔒 Privacy & Unlocks**
-
-- **Privacy Hides** — **Hide VPN** (pairip-safe) `FREE` · **Mock-Location hide** `PRO` · **Hide Developer Options + USB debugging** `FREE` — pass the checks banking / privacy apps run.
-
-- **Screenshot + Storage** `FREE` — disable **FLAG_SECURE** device-wide to capture apps that block it (banking, chat, wallets); **No Storage Restrict** re-enables picking Android/data, obb, the SD-card root and Download in the file picker.
-
-- **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open, and in apps that warn about or block overlays (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
-
-- **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(This lowers a real security boundary; only install APKs you trust.)*
-
-- **Installer Details** `FREE` — the system install window shows the package name, both versions, upgrade / downgrade / reinstall, signature match, the app that started the install, SDK versions, size and file path. You choose the lines.
-
-- **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(no reboot)*
-
-- **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(no reboot)*
-
-**🎛️ Comfort Tweaks**
-
-- **Per-App Comfort Tweaks** `FREE` — auto Do-Not-Disturb, disable auto-brightness, keep screen on, stop logging, and a per-app screen DPI — applied only while a tagged game is active, then restored.
-
-- **Spoof Templates** — save an app's spoof settings under a name and apply them to any other apps in one go; each app still gets its own IDs.
-
-🔁 Add or remove devices, games & apps **without a reboot** · 🌍 10-language WebUI · 🎨 Light / Dark / AMOLED themes.
-
-## 🚀 Maximize Your Gaming
+More than 70 games and apps are set up from the start. Install, reboot once, play.
 
 Game
-Unlock
+What opens up
 
-**Call of Duty Mobile**
-120 FPS (BR / MP)
+**Call of Duty: Mobile**
+120 FPS in MP and BR
 
-**PUBG Mobile / BGMI**
-120 FPS · Haptic Feedback
-
-**Delta Force**
-120 FPS · HD Graphics
-
-**Free Fire / Free Fire MAX**
-144 FPS
+**PUBG Mobile, BGMI**
+120 FPS, haptic feedback
 
 **Mobile Legends: Bang Bang**
 144 FPS
+
+**Free Fire, Free Fire MAX**
+144 FPS
+
+**Delta Force**
+120 FPS, HD graphics
 
 **Fortnite**
 120 FPS
@@ -155,213 +49,314 @@ Unlock
 **Asphalt 9**
 120 FPS
 
-**Farlight 84**
-Max Graphics
-
 **Arena Breakout**
-90 / 120 FPS
+90 and 120 FPS
 
 **Honor of Kings**
-High‑FPS mode
+High FPS mode
 
-*…and 69+ more*
-Premium tiers unlocked
+**Farlight 84**
+Highest graphics
 
-#### 📱 App Enhancements
+**TikTok**
+Live streams in 1080p
 
-- **TikTok** — stream in full 1080p
+Your phone still has to be able to show the frames. COPG opens the option, the hardware does the work.
 
-## 🖼️ Screenshots
+While you play, COPG can also turn on Do Not Disturb, keep the screen on, stop auto brightness and set another screen density. Leave the game and everything is as it was.
 
-  
-    
-      ![](/assets/86108e2d2b9a1f9f.png)
-      
-**Dashboard** · System info
-    
-    
-      ![](/assets/99c278c0a91ae12d.png)
-      
-**Library** · Packages
-    
-    
-      ![](/assets/a95b7c400ebc5e7b.png)
-      
-**Per-App** · Spoof toggles
-    
-    
-      ![](/assets/5fb98bcc54ea7828.png)
-      
-**GPU** · Profile editor
-    
-  
+## For your apps
 
-## 📦 Installation
+![](/assets/62243bd33de96dce.png)
+Choose a phone from the library: REDMAGIC, ROG, Galaxy, Pixel, Xiaomi, OnePlus and more. Or build your own, share it as a code, or let COPG make up a new one at every start. Then go as deep as you like, from the processor to the name of the browser.
 
-### Requirements
+Done with one app? Save it as a template and give it to ten others with one tap. Clones and work profiles can have a phone of their own.
 
-- A **rooted** Android device (**9.0+**)
+## For your privacy
 
-- One root solution **+ a Zygisk implementation**:
+![](/assets/cd072bd6291d1f1c.png)
+Clearing an app's data does not make it forget you. Many IDs of your phone stay the same, and apps read them. With COPG each app gets its own: Android ID, advertising ID, serial, IMEI, Wi-Fi and Bluetooth address and many more. Keep them steady, or have new ones at every launch. This part is PRO.
+
+![](/assets/ccf00fe89caa9acd.png)
+Place, time zone, language, carrier, cell tower and a proxy, all for one app. 135 places are built in, or type your own coordinates. The rest of the phone notices nothing. Time zone and language are free, the others are PRO.
+
+## For everything Android says no to
+
+![](/assets/3e2ebf4ae22ec996.png)
+These work for the whole phone, and all of them are free.
+
+- **Two apps on one microphone.** Talk in the game's voice chat and record the screen with your voice at the same time. We know of no other module that does this.
+
+- **Screenshots everywhere**, also in apps that turn them off.
+
+- **Record the sound inside**, from apps that block it, like Discord, Spotify and AI voice chats. Phone calls are not included.
+
+- **Install what you want.** An older version over a newer one, or an app signed by somebody else. This takes away a real protection, so only use APKs you trust.
+
+- **See what you install.** The install window shows the package, both versions, the signature and who asked for it.
+
+- **Pick any folder** in the file picker, also Android/data, obb and Download.
+
+- **Keep your floating windows** in apps that hide or refuse them.
+
+## You see that it works
+
+![](/assets/b7b8011dc334ef3f.png)
+Open Hook Status and read what your apps were really told, which app asked, and when. No guessing.
+
+![](/assets/59fd19cc4e679a17.png)
+And it is nice to look at. Two styles, light, dark and pitch black, your own accent, 11 languages. Back everything up with a tap.
+
+## Free and PRO
+
+**Free is not a trial.** It has no end date and no ads, and it covers what most people come for. **PRO is for the ones who want every last value in their hands.**
+
+Free
+PRO
+
+Device for each app, the phone library, random phones
+✓
+✓
+
+Processor, refresh rate, time zone, language
+✓
+✓
+
+Microphone, screenshots, inside sound, install options
+✓
+✓
+
+Do Not Disturb, brightness, screen and density for each app
+✓
+✓
+
+Hide VPN and developer options
+✓
+✓
+
+Graphics chip and sensors
+
+✓
+
+Own IDs for each app, or new ones at every launch
+
+✓
+
+IMEI, SIM and carrier, cell tower
+
+✓
+
+Location, and a proxy for each app
+
+✓
+
+DRM level, Google accounts, browser identity
+
+✓
+
+Every PRO feature that comes later
+
+✓
+
+**$5** for 6 months · **$10** for a year · **$40** once, for life
+
+One payment, nothing renews by itself. One license is for one phone, and it moves with you after a reset or a new ROM.
+
+### [Get COPG PRO](https://copg.my/pricing)
+
+## Everything in it
+
+⚠️ means a strict app could notice it. COPG tells you before you switch it on. Do not use these with games that have anti-cheat.
+
+**Device and hardware**
+
+- **Device** `FREE` brand, model, fingerprint, Android version, baseband, serial, phone name and more
+
+- **Clones and work profiles** a phone of their own for each
+
+- **Processor** `FREE` the chip an app sees
+
+- **Graphics chip** `PRO` Stealth changes the name with a lower ban risk (Qualcomm Adreno), Full ⚠️ changes the rest too
+
+- **Deep CPU and GPU** `PRO` ⚠️ for apps that still find the real chip
+
+- **Refresh rate** `FREE` ⚠️ 120, 144, 165 Hz and the full list of modes
+
+- **Sensors** `PRO` ⚠️ the sensor list that fits the device
+
+**IDs**
+
+- **Android ID and system values** `PRO`
+
+- **IMEI** `PRO` for one app ⚠️, or one for the whole phone
+
+- **Wi-Fi and Bluetooth address** `PRO` ⚠️ steady, new at each launch, or your own. For the whole phone it is in Device
+
+- **Advertising ID** `PRO` for each app, `FREE` for the whole phone
+
+- **App Set ID, GSF ID, OAID, boot ID** `PRO` ⚠️
+
+- **File dates** `PRO` ⚠️ for apps that know your phone by them
+
+- **Wallpaper ID** `PRO`
+
+- **DRM** `PRO` Widevine level and device ID
+
+- **Google accounts** `PRO` hide yours from an app, or show it another address
+
+- **New IDs at every launch** `PRO`
+
+**Network and place**
+
+- **SIM and carrier** `PRO` name, operator and country for each SIM slot. Aggressive mode ⚠️
+
+- **Cell tower** `PRO` ⚠️
+
+- **Location** `PRO` ⚠️ 135 places or your own coordinates, also in map services
+
+- **Proxy for one app** `PRO` SOCKS5, HTTP or SOCKS4
+
+- **Time zone and language** `FREE`
+
+**Apps and privacy**
+
+- **Hide VPN** `FREE`
+
+- **Hide developer options and USB debugging** `FREE`
+
+- **Hide mock location** `PRO`
+
+- **Play source** `PRO` the app sees itself as installed from Google Play
+
+- **Pixel features** `PRO` chosen apps see the features of a Tensor Pixel
+
+- **Browser name and canvas** `PRO` for pages inside an app, canvas is ⚠️
+
+- **Uptime** `PRO` ⚠️ the app sees a phone that has been on for days
+
+**The whole phone**
+
+- **Two apps on one microphone** `FREE`
+
+- **Record internal audio** `FREE`
+
+- **Screenshots everywhere, any folder in the file picker** `FREE`
+
+- **Keep overlay windows** `FREE`
+
+- **Install patches, installer details** `FREE`
+
+- **Do Not Disturb, auto brightness, screen on, logging, density** `FREE` for each app
+
+- **Templates, backup and sync** `FREE`
+
+## Install
+
+You need a rooted phone with Android 9 or newer, and Zygisk from one of these: [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext), [ReZygisk](https://github.com/PerformanC/ReZygisk) or [NeoZygisk](https://github.com/JingMatrix/NeoZygisk).
 
 Root
-Min version
-Zygisk
+From version
 
-![](/assets/dc562a0698873cdf.svg)
-24
-[Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)
-
-![](/assets/a80fba0b9d23c241.svg)
+KernelSU
 0.6.6
-[Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)
 
-![](/assets/414c44a7baa553a8.svg)
+Magisk
+24
+
+APatch
 0.10
-[Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)
 
 Important
 
-Standard / built‑in **Magisk Zygisk is *not* supported** (not safe). Use one of the Zygisk
-implementations above.
+The Zygisk that is built into Magisk is not supported. Use one of the three above.
 
-### Get the module
+- Download `COPG.zip` from the [latest release](https://github.com/AlirezaParsi/COPG/releases/latest).
 
-[![](/assets/c63b82dc251eafa7.svg)](https://mmrl.dev/repository/zguectZGR/COPG)
-[![](/assets/e4fadea83141915c.svg)](https://github.com/Magisk-Modules-Alt-Repo/COPG)
-[![](/assets/e47c46d45f1d55a2.svg)](https://github.com/KernelSU-Modules-Repo/COPG)
+- In your root app open Modules, install the zip, and reboot.
 
-Install from **[MMRL](https://mmrl.dev/repository/zguectZGR/COPG)** (auto‑updates), from the
-**[Magisk Alt Repo](https://github.com/Magisk-Modules-Alt-Repo/COPG)** or the
-**[KernelSU Modules Repo](https://github.com/KernelSU-Modules-Repo/COPG)**, or grab the latest
-`COPG.zip` from **[Releases](https://github.com/AlirezaParsi/COPG/releases)**.
+- Open COPG in your root app. With Magisk, open it in the KSU WebUI app.
 
-### Steps
+It is also in the [KernelSU module repo](https://modules.kernelsu.org/en/modules/COPG/) and the [MMRL repo](https://github.com/MMRLApp/repo/tree/master/ksu/modules/COPG). Your root app tells you when there is a new version. What changed is in the [changelog](https://github.com/AlirezaParsi/COPG/blob/dfaa4484087b74e8ab5a82ce9472fc8f0f1b030a/changelog.md).
 
-- Download the latest **`COPG.zip`** from [Releases](https://github.com/AlirezaParsi/COPG/releases).
+## Questions
 
-- Install via your root manager → **Modules → Install from storage → select the ZIP**.
+**Can I get banned?**
 
-- **Reboot.**
+There is always some risk when you change what a game sees. COPG marks the options an app could notice and warns you first. It is not made to beat anti-cheat. Try it with an account you can live without.
 
-- Verify it shows up in your root manager (look for **✨ COPG spoof ✨**).
+**Does it make my phone slower?**
 
-- Open the module's **WebUI** to manage devices, games and tweaks.
+You will not feel it. Most of the work is done when an app starts, and apps you did not choose are left alone.
 
-## 🖥️ WebUI
+**Does it change my real phone?**
 
-A no‑reboot, on‑device control panel built into the module. On **KernelSU** and **APatch** it opens
-straight from the manager. On **Magisk**, install the **KSU WebUI** app and open COPG from there.
+No. The apps you choose see other values, the phone keeps its own. Remove the module, reboot, and every app sees your real phone again.
 
-- 📋 **Library** — add & manage **device profiles** and **per‑app spoof lists** with search,
-sort & filters
+**How do I get PRO?**
 
-- ➕ **Add Package** — pick any installed app, choose a device profile, toggle **CPU / GPU / SIM /
-Prop / Android ID / Advertising ID (GAID) / App Set ID / DRM / IMEI / Wi‑Fi MAC / Bluetooth MAC /
-Boot ID / Sensor / Canvas / Tensor / GPS / Proxy / Timezone / Language / WebView User‑Agent /
-Fake Uptime / Mock‑Location / Hide VPN / Hide Developer Options / Randomize IDs** and the
-**DND / Auto‑Brightness / Keep‑Screen‑On / Screen‑DPI** tweaks
+Choose a plan on [copg.my](https://copg.my/pricing). In COPG open Settings, License, Get License and send the code from there. You get a license for your phone back. Factory reset or new ROM? Send the new code, the time you have left comes with you.
 
-- 📊 **Dashboard** — live system info: Android, ABI, Zygisk variant, root & kernel
+**What does COPG mean?**
 
-- ✅ **Hook Status** — device‑wide board (Settings) showing the spoof values COPG has actually served
-recently (model, CPU, Android ID, sensors, carrier…) with which app and when
+**CO** for Call of Duty and **PG** for PUBG, the two games it was first made for. It grew, the name stayed.
 
-- 🆔 **Advertising ID** — view, randomize, set a custom one or restore your real ID (Settings · free)
+**Can I edit the profiles by hand?**
 
-- 📡 **Global Hooks** — device‑wide **Global IMEI** (Settings): one fake IMEI for every app, `*#06#`
-and the dialer
-
-- 💾 **Backup / Restore** & **Sync from GitHub**
-
-- 🎨 **Light / Dark / AMOLED** themes · 🌍 **10 languages** (EN, FA, AR, DE, ES, PT‑BR, ID, TH, TR, ZH)
-
-**⚙️ Advanced — edit profiles by hand**
-
-The WebUI is the recommended way to manage profiles, but you can also edit
-`/data/adb/modules/COPG/COPG.json` directly:
+You do not have to, but you can. They are in `/data/adb/modules/COPG/COPG.json`:
 
 ```
 {
   "PACKAGES_REDMAGIC_9_PRO": [
-    "com.mobilelegends.mi",
-    "com.supercell.brawlstars:with_cpu"
+    "com.supercell.brawlstars:blocked"
   ],
   "PACKAGES_REDMAGIC_9_PRO_DEVICE": {
-    "BRAND": "ZTE",
-    "MODEL": "NX769J",
-    "FINGERPRINT": "ZTE/NX769J/..."
+    "BRAND": "nubia",
+    "MODEL": "NX769J"
   }
 }
 
 ```
 
-Package **tags** are colon suffixes — e.g. `:cpu=<model>` (CPU spoof + pick the chip),
-`:gpu=<model>` (GPU spoof + pick the GPU), `:cow` (prop spoof), `:aid` (Android ID),
-`:serial` (per‑app serial), `:gaid` (Advertising ID), `:appset` (App Set ID), `:gsf` (GSF ID), `:oaid` (OAID), `:drm` (Widevine),
-`:imei` (IMEI), `:sim=<carrier>` / `:simx=<carrier>` (SIM · safe / aggressive), `:tz=<zone>` (timezone),
-`:lang=<bcp47>` (language / region), `:ua=<profile>` (WebView User‑Agent), `:uptime=<sec>` (fake uptime),
-`:sensor` (sensor‑roster spoof), `:webfp` (WebView canvas spoof), `:tensorfeat` (Pixel Tensor features),
-`:gps=<lat>,<lng>` (GPS location), `:proxy` (per‑app proxy),
-`:mac` / `:btmac` (Wi‑Fi / Bluetooth MAC), `:bootid` (boot ID), `:randid` (randomize IDs each launch),
-`:mock` (mock‑location hide), `:vpn` / `:vpnn` (VPN hide), `:hidedev` (hide developer options),
-`:blocked` (force real CPU), `:dnd` / `:dab` / `:kso` / `:nolog` / `:dpi=<n>` (comfort tweaks).
+## Talk to us
 
-## ❓ FAQ
+[![](/assets/5dfb3c9561ad897c.png)](https://t.me/COPG_module)
+[![](/assets/d6502032613e6213.png)](https://t.me/COPG_chat)
 
-**🤔 What does COPG stand for?**
+[![](/assets/3bbdbcf900086a69.png)](https://t.me/AlirezaParsi)
+[![](/assets/c382f30a45e2b0bd.png)](mailto:support@copg.my)
 
-Originally **CO** (Call of Duty) + **PG** (PUBG) — the two games it was first built for. It
-now supports most games and apps, but the name is kept for its history.
+[@COPG_module](https://t.me/COPG_module) · [@COPG_chat](https://t.me/COPG_chat) · [@AlirezaParsi](https://t.me/AlirezaParsi) · [support@copg.my](mailto:support@copg.my)
 
-**📌 Will this get me banned?**
+English and Persian are made here, the other languages come from people like you. Corrections are welcome.
 
-COPG is designed to be undetectable, but safety can't be guaranteed. **Use at your own risk.**
+## Also by me
 
-**⚡ Does it affect performance?**
+[![](/assets/25193bc6eeaf6e83.png)](https://ferret.copg.my/)
 
-Minimal. The spoof runs only at app launch and doesn't touch in‑game performance.
+**[Ferret](https://ferret.copg.my/)**
 
-**🔧 How do I open the WebUI?**
+Memory scanner and code injection for Android. Change the numbers in your games, add features to your apps.
+[![](/assets/e328917a9c0d0193.png)](https://github.com/AlirezaParsi/NextBoard)
 
-On **KernelSU** and **APatch**, open it straight from the manager. On **Magisk**, install
-the **KSU WebUI** app and open COPG from there.
+**[NextBoard](https://github.com/AlirezaParsi/NextBoard)**
 
-## 💬 Community
+More keyboard for your Gboard: an endless clipboard, PC keys, 58 fonts, every symbol and a scanner. Free and open source.
 
-[![](/assets/79a445a0f3bd2540.svg)](https://t.me/COPG_module)
-[![](/assets/3b071d18b069d933.svg)](https://t.me/TheAOSP)
-[![](/assets/d552fff8b686dffb.svg)](mailto:support@copg.my)
-
-**📧 Support email: [support@copg.my](mailto:support@copg.my)**
-
-🌐 **Translations are community‑driven.** Only English & Persian are maintained by the author —
-PRs for the other languages are very welcome!
-
-## ₿ Support COPG
-
-COPG is developed in my spare time and given away free. If it leveled up your games or apps, please consider
-supporting with **any amount you wish** — every bit is real motivation for stronger, continued
-development. And a ⭐ on GitHub helps a lot too!
+**Send a coffee**
 
 Network
 Address
 
-![](/assets/67735ec3bae1887b.svg)
+USDT, ERC20 or BEP20
 `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd`
 
-![](/assets/17645d307542b59e.svg)
-`0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd`
-
-![](/assets/57657d5f5c4d1c31.svg)
+GRAM, TON
 `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N`
 
-⚠️ Double‑check the **network** before sending — funds sent on the wrong chain can be lost.
+Check the network before you send. Money sent on the wrong one is lost.
 
-## 📈 Activity
+[![](/assets/ebbc1bfd53cbbe81.png)](https://copg.my/)
 
-![](/assets/a7d05b16bbc4c12d.svg)
+**COPG gave your phone a new life? Give it a ⭐, that is how others find it.**
 
-**If COPG leveled up your games or apps, drop a ⭐ — it really helps!**
-
-Made with ❤️ by **Alireza Parsi** · © 2026 COPG Project
+Made by **Alireza Parsi** · [copg.my](https://copg.my/) · [Telegram](https://t.me/COPG_module) · [support@copg.my](mailto:support@copg.my) · [Apache 2.0](https://github.com/AlirezaParsi/COPG/blob/dfaa4484087b74e8ab5a82ce9472fc8f0f1b030a/LICENSE)

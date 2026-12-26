@@ -3,12 +3,12 @@
 **A from-scratch, standalone implementation of the Zygisk Next API.**
 
 [![](/assets/ee245273888b189d.svg)](https://github.com/VeryBaaad/ZNNext/actions/workflows/ci.yml?query=branch%3Amaster+event%3Apush)
-[![](/assets/72e530aedb3f73a8.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
+[![](/assets/0462d3fd28f3979d.svg)](https://github.com/VeryBaaad/ZNNext/releases/latest)
 [![](/assets/a1e3733837cab913.svg)](https://github.com/VeryBaaad/ZNNext/releases/)
-[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE)
-[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE-DCLPL)
+[![](/assets/6935a7f3db58a90a.svg)](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/LICENSE)
+[![](/assets/24e9c4288888d264.svg)](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/LICENSE-DCLPL)
 
-[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/README_ru.md)
+[中文（简体）](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/README_zh-CN.md) [文言（華夏）](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/README_lzh.md) [Русский](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/README_ru.md)
 
 Important
 
@@ -67,6 +67,21 @@ Run:
 /data/adb/modules/zygisknextsu/bin/znnd --ctl plugin-install <plugin.so>
 
 ```
+
+### znmod command
+
+The command matches the one provided by Zygisk Next. The only difference is that ZNNext stores module states persistently.
+
+```
+znnctl znmod <enable|disable|reload> <mod[:lib]> [svc]
+
+```
+
+- `mod`: module ID
+
+- `:lib`: relative path or filename
+
+- `svc`: target path or process name
 
 ### Install
 
@@ -137,8 +152,8 @@ This project is made possible by the following open-source contributions:
 
 ZNNext is licensed under the:
 
-- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE).
+- [**GNU General Public License v3 (GPL-3)**](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/LICENSE).
 
-- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/65fbc2950fd01d87a7cd3eb3b512e509ba3001f2/LICENSE-DCLPL).
+- [**Developers And Contributors Are Lesbians Public License v2.0 (DCLPLv2)**](https://github.com/VeryBaaad/ZNNext/blob/ee9abb95e267415572f7d07164f254ddbf5ad2fa/LICENSE-DCLPL).
 
 Third-party license texts are bundled verbatim under `licenses/` in the module zip.
