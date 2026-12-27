@@ -1,6 +1,6 @@
 ![](/assets/0dae4436d01a4fb5.png)
 
-![](/assets/495e9874773b7fd3.svg) ![](/assets/9391be1deadfd65a.svg) ![](/assets/96d10c811fd00503.svg)
+![](/assets/7bb38f533b839e5d.svg) ![](/assets/b60e3ebeaa50b792.svg) ![](/assets/27d9ba5ae4dd6400.svg)
 
 A Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi devices.
 
