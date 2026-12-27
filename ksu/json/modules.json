@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798319391.576
+    "timestamp": 1798340846.062
   },
   "modules": [
     {
@@ -1367,7 +1367,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4b6804c0f27f12f5.png",
       "added": 1792694429,
-      "timestamp": 1798318914.095,
+      "timestamp": 1798320460.549,
       "size": 12133128,
       "permissions": [],
       "features": {},
@@ -2260,7 +2260,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 2006,
+      "stars": 2012,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -3087,8 +3087,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v8.1.1",
-      "versionCode": 259,
+      "version": "v8.1.2",
+      "versionCode": 261,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -3102,28 +3102,20 @@
         "tproxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
-      "added": 1795873930,
-      "timestamp": 1798293655,
-      "size": 3451,
+      "added": 1795878524,
+      "timestamp": 1798335095,
+      "size": 3448,
       "permissions": [],
       "features": {},
       "stars": 112,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795873930,
+        "added": 1795878524,
         "source": "https://github.com/vincentng295/Magic_V2Ray",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795873930,
-          "version": "v5.0",
-          "versionCode": 215,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0/magic_v2ray-v5.0-stub.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.md",
-          "size": 3444
-        },
         {
           "timestamp": 1795878524,
           "version": "v5.0.1",
@@ -3195,14 +3187,22 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.1/magic_v2ray-v8.1.1-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.1.md",
           "size": 3451
+        },
+        {
+          "timestamp": 1798335095,
+          "version": "v8.1.2",
+          "versionCode": 261,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.2/magic_v2ray-v8.1.2-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.2.md",
+          "size": 3448
         }
       ]
     },
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.32",
-      "versionCode": 10650,
+      "version": "v1.9.33",
+      "versionCode": 10651,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3215,28 +3215,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798088815,
-      "timestamp": 1798304692.289,
-      "size": 53165664,
+      "added": 1798094132,
+      "timestamp": 1798326317.953,
+      "size": 53166104,
       "permissions": [],
       "features": {},
       "stars": 259,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798088815,
+        "added": 1798094132,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798088815,
-          "version": "v1.9.23",
-          "versionCode": 10641,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.23/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.23.md",
-          "size": 53162336
-        },
         {
           "timestamp": 1798094132,
           "version": "v1.9.24",
@@ -3308,6 +3300,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.32/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.32.md",
           "size": 53165664
+        },
+        {
+          "timestamp": 1798326309,
+          "version": "v1.9.33",
+          "versionCode": 10651,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.33/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.33.md",
+          "size": 53166104
         }
       ]
     },
@@ -3630,8 +3630,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v9.2.0",
-      "versionCode": 1308,
+      "version": "v9.2.1",
+      "versionCode": 1312,
       "author": "Fanju",
       "description": "基于 sing-box 的跨平台透明代理工具；Android 模块支持 eBPF、TUN、订阅与应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3642,11 +3642,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
       "added": 1797946853,
-      "timestamp": 1798266807,
-      "size": 25453661,
+      "timestamp": 1798340052,
+      "size": 25463920,
       "permissions": [],
       "features": {},
-      "stars": 1588,
+      "stars": 1592,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797946853,
@@ -3694,6 +3694,14 @@
           "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.0/netproxy-1308-v9.2.0.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.0.md",
           "size": 25453661
+        },
+        {
+          "timestamp": 1798340052,
+          "version": "v9.2.1",
+          "versionCode": 1312,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.1/netproxy-1312-v9.2.1.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.1.md",
+          "size": 25463920
         }
       ]
     },
@@ -3721,7 +3729,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 888,
+      "stars": 896,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3913,7 +3921,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4373,
+      "stars": 4379,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -4101,7 +4109,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 232,
+      "stars": 236,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -4141,7 +4149,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 132,
+      "stars": 134,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4252,7 +4260,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 74,
+      "stars": 76,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
@@ -4523,8 +4531,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.67",
-      "versionCode": 3067,
+      "version": "v0.30.69",
+      "versionCode": 3069,
       "author": "LIghtJUNction",
       "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4535,28 +4543,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1798110567,
-      "timestamp": 1798318903,
-      "size": 7657551,
+      "added": 1798145812,
+      "timestamp": 1798328380,
+      "size": 7658563,
       "permissions": [],
       "features": {},
       "stars": 32,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798110567,
+        "added": 1798145812,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798110567,
-          "version": "v0.30.18",
-          "versionCode": 3018,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.18/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.18.md",
-          "size": 6676180
-        },
         {
           "timestamp": 1798145812,
           "version": "v0.30.25",
@@ -4628,6 +4628,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.67/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.67.md",
           "size": 7657551
+        },
+        {
+          "timestamp": 1798328380,
+          "version": "v0.30.69",
+          "versionCode": 3069,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.69/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.69.md",
+          "size": 7658563
         }
       ]
     },
@@ -5051,11 +5059,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1798161421.217,
+      "timestamp": 1798335105.946,
       "size": 2908660,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 44,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796144731,
@@ -5469,7 +5477,7 @@
       "size": 4908867,
       "permissions": [],
       "features": {},
-      "stars": 237,
+      "stars": 240,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796952656,
