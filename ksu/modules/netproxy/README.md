@@ -7,10 +7,10 @@
   Android · Windows · Linux · Web
 
   [
-    ![](/assets/fbc2d78420c87257.svg)
+    ![](/assets/7a3757db82de3f4c.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   [
-    ![](/assets/cc67d0b1f2fc383a.svg)
+    ![](/assets/7cb200bfa48b6225.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   ![](/assets/c31b0ef34ef98338.svg)
 
@@ -28,7 +28,7 @@ NetProxy 是基于 sing-box 的跨平台透明代理工具，支持 Android、Wi
 
 ## 界面预览
 
-  ![](/assets/ded6e6dd0f5fecb9.jpg)
+  ![](/assets/60c64a71e6b820ed.jpg)
 
 ## 主要功能
 

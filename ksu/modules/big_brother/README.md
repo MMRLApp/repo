@@ -2,9 +2,9 @@
 
 [![](/assets/ee9032de84d3f639.svg)](https://github.com/lihenggui/bigbrother/actions/workflows/ci.yml)
 [![](/assets/7684731e5962ae66.svg)](https://github.com/lihenggui/bigbrother/releases/latest)
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/README.zh-CN.md)
+English | [简体中文](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/README.zh-CN.md)
 
 Big Brother shows what the apps on a rooted Android phone do with your data:
 which files they open, when they use the camera, microphone or location, and
@@ -33,7 +33,7 @@ and an Android ID made for it, while Android still shows its permissions as
 granted. Each item can be changed for all isolated apps or for one, and you can
 block an app's network, record where it connects, or block single domains.
 
-The [user guide](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md) explains the records and every Jail item.
+The [user guide](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md) explains the records and every Jail item.
 
 ## Requirements
 
@@ -51,7 +51,7 @@ later have it. If you are not sure, install the app: it checks when you tap
 - Optional: [LSPosed](https://github.com/LSPosed/LSPosed) or
 [Vector](https://github.com/JingMatrix/Vector) (Xposed API 101 or newer),
 which adds the [features listed in the
-guide](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md#what-lsposed-or-vector-adds)
+guide](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md#what-lsposed-or-vector-adds)
 
 ## Installation
 
@@ -64,9 +64,9 @@ starts right away, and **Settings** shows **Recording**.
 
 - If you use LSPosed or Vector, enable Big Brother there, keep the suggested
 scope and restart the device. **Settings › LSPosed or Vector module** shows
-what is selected.
+what is selected and adds missing scopes.
 
-You can also [flash it as a root module](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md#installing-as-a-root-module)
+You can also [flash it as a root module](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md#installing-as-a-root-module)
 to manage it in your root manager.
 
 ## Isolate your first app
@@ -100,7 +100,7 @@ and the app, and install the latest release.
 ## Uninstalling
 
 - Export the files you want to keep from [isolated
-storage](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md#files-an-isolated-app-saves).
+storage](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md#files-an-isolated-app-saves).
 
 - Tap **Settings › Remove recording**. This ends all isolation, gives the apps
 their permissions and real data back and deletes the records. If you flashed the
@@ -114,7 +114,7 @@ module, remove it in your root manager and restart instead.
 
 Yes. Recording and most Jail items work with root alone. LSPosed or Vector adds
 [content provider records and hiding device identifiers and installed
-apps](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md#what-lsposed-or-vector-adds).
+apps](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md#what-lsposed-or-vector-adds).
 
 ### How do I send photos from an isolated app?
 
@@ -127,7 +127,7 @@ Android lets you choose the pictures it can read. **Allow photos and videos**
 ### Where are the files an isolated app saved?
 
 On its Jail page, under **Isolated storage**. You can
-[export them](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md#files-an-isolated-app-saves), also after ending
+[export them](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md#files-an-isolated-app-saves), also after ending
 isolation.
 
 ### How do I turn on an item marked "not in effect"?
@@ -144,23 +144,23 @@ and search text.
 
 ## Documentation
 
-- [User guide](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/guide.md): reading the records, Jail items and network rules
+- [User guide](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/guide.md): reading the records, Jail items and network rules
 
-- [Command line](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/commands.md): `bbd` in a root shell
+- [Command line](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/commands.md): `bbd` in a root shell
 
-- [How it works](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/how-it-works.md) and [Jail internals](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/sandbox.md)
+- [How it works](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/how-it-works.md) and [Jail internals](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/sandbox.md)
 
-- [Security](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/SECURITY.md): what changes on the device, and reporting a
+- [Security](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/SECURITY.md): what changes on the device, and reporting a
 vulnerability
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Attach the file from **Settings ›
 Export logs** to an [issue](https://github.com/lihenggui/bigbrother/issues), and
-read [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/CONTRIBUTING.md) for building and testing. The app is
-translated into 13 languages; [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/docs/translations.md)
+read [CONTRIBUTING.md](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/CONTRIBUTING.md) for building and testing. The app is
+translated into 13 languages; [docs/translations.md](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/docs/translations.md)
 explains how to improve one. Please follow the
-[Code of Conduct](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/CODE_OF_CONDUCT.md).
+[Code of Conduct](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -168,12 +168,12 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/LICENSE).
 
 The eBPF programs (`bb-ebpf/`) and the types they share with the daemon
 (`bb-common/`) are loaded into the kernel and are licensed under the GNU
 General Public License version 2 or, at your option, any later version. See
-[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/b495c0b7c168efc05ae36a7a97c059af49c4d025/LICENSE-GPL-2.0).
+[LICENSE-GPL-2.0](https://github.com/lihenggui/bigbrother/blob/a7e2d14d2889b17483a4b8fc0827b5b4cd4318ed/LICENSE-GPL-2.0).
 
 The app's module structure follows
 [Now in Android](https://github.com/android/nowinandroid), as used by
