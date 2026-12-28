@@ -235,7 +235,7 @@ no feed is reachable.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#7006145e000219064830001d5e1d15)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#0d7b69237d7f647b354d7d60236068)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

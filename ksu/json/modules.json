@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798429251.903
+    "timestamp": 1798469908.483
   },
   "modules": [
     {
@@ -416,7 +416,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 157,
+      "stars": 158,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -688,8 +688,8 @@
     {
       "id": "AZenith",
       "name": "AZenith火",
-      "version": "5.3 (2049-56aa3446-Stellars-Beta)",
-      "versionCode": 2049,
+      "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+      "versionCode": 3566,
       "author": "Liliya, Xia, Kanao",
       "description": "A Dynamic Performance Module to tweak gaming experience while keeping user preferences",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AZenith/README.md",
@@ -701,11 +701,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/1e142f7a865af89d.jpg",
       "added": 1792766759,
-      "timestamp": 1796044576.674,
-      "size": 9981861,
+      "timestamp": 1798442874,
+      "size": 11010199,
       "permissions": [],
       "features": {},
-      "stars": 162,
+      "stars": 163,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -721,6 +721,14 @@
           "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.3/AZenith-5.3-2049-56aa3446-Stellars-Beta.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AZenith/changelogs/5.3__2049-56aa3446-Stellars-Beta_.md",
           "size": 9981861
+        },
+        {
+          "timestamp": 1798442874,
+          "version": "5.6.0 (3566-b3eeeb4c-MoonShot)",
+          "versionCode": 3566,
+          "zipUrl": "https://github.com/Liliya2727/AZenith/releases/download/AZenith-5.6.0/AZenith-5.6.0-3566-b3eeeb4c-MoonShot.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AZenith/changelogs/5.6.0__3566-b3eeeb4c-MoonShot_.md",
+          "size": 11010199
         }
       ]
     },
@@ -740,7 +748,7 @@
       "size": 12164272,
       "permissions": [],
       "features": {},
-      "stars": 42,
+      "stars": 43,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796948063,
@@ -1595,7 +1603,7 @@
       "size": 3463918,
       "permissions": [],
       "features": {},
-      "stars": 55,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1753,7 +1761,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 978,
+      "stars": 980,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1800,7 +1808,7 @@
       "size": 12302337,
       "permissions": [],
       "features": {},
-      "stars": 570,
+      "stars": 571,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793515909,
@@ -2033,7 +2041,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 336,
+      "stars": 337,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -2353,11 +2361,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796087692,
-      "timestamp": 1798371467.042,
+      "timestamp": 1798465914.092,
       "size": 950499,
       "permissions": [],
       "features": {},
-      "stars": 85,
+      "stars": 86,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796087692,
@@ -2505,7 +2513,7 @@
       "size": 80353,
       "permissions": [],
       "features": {},
-      "stars": 312,
+      "stars": 314,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798288349,
@@ -2913,6 +2921,49 @@
       ]
     },
     {
+      "id": "LiteFont",
+      "name": "LiteFont",
+      "version": "v1.0.6",
+      "versionCode": 106,
+      "author": "LikeZHY",
+      "description": "极致轻量化的 ColorOS / Android 换字体模块 (~32 KB)：零裁剪主字体、默认零 XML 覆写、兼容 NoMount 与主流元模块、内置 Zygisk 字体预热与支持免重启预览的 Material You WebUI",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/README.md",
+      "support": "https://github.com/LikeZHY/LiteFont/issues",
+      "license": "MIT",
+      "categories": [
+        "font",
+        "coloros",
+        "zygisk",
+        "nomount",
+        "webui",
+        "customization"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/4b31e50693b63792.png",
+      "added": 1798349280,
+      "timestamp": 1798438111.557,
+      "size": 33131,
+      "permissions": [],
+      "features": {},
+      "stars": 4,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798349280,
+        "source": "https://github.com/LikeZHY/LiteFont",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798349280,
+          "version": "v1.0.6",
+          "versionCode": 106,
+          "zipUrl": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.6/LiteFont_v1.0.6.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/changelogs/v1.0.6.md",
+          "size": 33131
+        }
+      ]
+    },
+    {
       "id": "lkm4ctr",
       "name": "lkm4ctr Kernel Module",
       "version": "4.0.5",
@@ -2977,7 +3028,7 @@
       "size": 678561,
       "permissions": [],
       "features": {},
-      "stars": 40,
+      "stars": 41,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794832620,
@@ -3041,7 +3092,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 691,
+      "stars": 693,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3115,7 +3166,7 @@
       "size": 3449,
       "permissions": [],
       "features": {},
-      "stars": 114,
+      "stars": 113,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795878524,
@@ -3193,8 +3244,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.36",
-      "versionCode": 10654,
+      "version": "v1.9.37",
+      "versionCode": 10655,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3207,28 +3258,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798183289,
-      "timestamp": 1798412902.836,
-      "size": 53168165,
+      "added": 1798187946,
+      "timestamp": 1798434452.948,
+      "size": 53168103,
       "permissions": [],
       "features": {},
       "stars": 260,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798183289,
+        "added": 1798187946,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798183289,
-          "version": "v1.9.27",
-          "versionCode": 10645,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.27/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.27.md",
-          "size": 53164410
-        },
         {
           "timestamp": 1798187946,
           "version": "v1.9.28",
@@ -3300,6 +3343,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.36/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.36.md",
           "size": 53168165
+        },
+        {
+          "timestamp": 1798434380,
+          "version": "v1.9.37",
+          "versionCode": 10655,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.37/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.37.md",
+          "size": 53168103
         }
       ]
     },
@@ -3630,8 +3681,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v9.2.4",
-      "versionCode": 1336,
+      "version": "v9.2.5",
+      "versionCode": 1346,
       "author": "Fanju",
       "description": "基于 sing-box 的跨平台透明代理工具；Android 模块支持 eBPF、TUN、订阅与应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3642,11 +3693,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
       "added": 1797946853,
-      "timestamp": 1798396016,
-      "size": 24272281,
+      "timestamp": 1798429647,
+      "size": 24282389,
       "permissions": [],
       "features": {},
-      "stars": 1613,
+      "stars": 1616,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797946853,
@@ -3726,6 +3777,67 @@
           "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.4/netproxy-1336-v9.2.4.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.4.md",
           "size": 24272281
+        },
+        {
+          "timestamp": 1798429647,
+          "version": "v9.2.5",
+          "versionCode": 1346,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.5/netproxy-1346-v9.2.5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.5.md",
+          "size": 24282389
+        }
+      ]
+    },
+    {
+      "id": "nextboard",
+      "name": "NextBoard",
+      "version": "1.0.5",
+      "versionCode": 51,
+      "author": "AlirezaParsi",
+      "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/README.md",
+      "support": "https://github.com/AlirezaParsi/NextBoard/issues",
+      "license": "Apache-2.0",
+      "categories": [
+        "gboard",
+        "keyboard",
+        "clipboard",
+        "qr-scanner",
+        "fonts",
+        "emoji",
+        "symbols",
+        "zygisk"
+      ],
+      "icon": "https://modules.kernelsu.org/assets/8288a90ce24a72d0.png",
+      "added": 1798414944,
+      "timestamp": 1798439396,
+      "size": 363586,
+      "permissions": [],
+      "features": {},
+      "stars": 7,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798414944,
+        "source": "https://github.com/AlirezaParsi/NextBoard",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798414944,
+          "version": "1.0.4",
+          "versionCode": 49,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.4/NextBoard-1.0.4.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.4.md",
+          "size": 363273
+        },
+        {
+          "timestamp": 1798439396,
+          "version": "1.0.5",
+          "versionCode": 51,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.5/NextBoard-1.0.5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.5.md",
+          "size": 363586
         }
       ]
     },
@@ -3811,7 +3923,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 944,
+      "stars": 948,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4043,7 +4155,7 @@
       "size": 4852672,
       "permissions": [],
       "features": {},
-      "stars": 97,
+      "stars": 98,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791776363,
@@ -4555,10 +4667,10 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.72",
-      "versionCode": 3072,
+      "version": "v0.30.74",
+      "versionCode": 3074,
       "author": "LIghtJUNction",
-      "description": "安全共享 Android 设备的受控 MCP 资源，支持多中继与插件管理。 Secure MCP sharing with multi-relay and plugins.",
+      "description": "连接 SSMCP 中继服务器，让 AI Agent 经由单一 MCP 入口直接操作手机及本机其他 MCP 服务。Connect your phone to an SSMCP relay so AI agents can operate it and its local MCP servers via one MCP endpoint.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
       "support": "https://github.com/LIghtJUNction/ssmcp/issues",
       "license": "MIT",
@@ -4567,36 +4679,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1798161415,
-      "timestamp": 1798379592,
-      "size": 7655361,
+      "added": 1798246344,
+      "timestamp": 1798458266,
+      "size": 7658418,
       "permissions": [],
       "features": {},
       "stars": 32,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798161415,
+        "added": 1798246344,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798161415,
-          "version": "v0.30.27",
-          "versionCode": 3027,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.27/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.27.md",
-          "size": 6670945
-        },
-        {
-          "timestamp": 1798164753,
-          "version": "v0.30.29",
-          "versionCode": 3029,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.29/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.29.md",
-          "size": 6671147
-        },
         {
           "timestamp": 1798246344,
           "version": "v0.30.36",
@@ -4660,6 +4756,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.72/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.72.md",
           "size": 7655361
+        },
+        {
+          "timestamp": 1798455358,
+          "version": "v0.30.73",
+          "versionCode": 3073,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.73/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.73.md",
+          "size": 7655290
+        },
+        {
+          "timestamp": 1798458266,
+          "version": "v0.30.74",
+          "versionCode": 3074,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.74.md",
+          "size": 7658418
         }
       ]
     },
@@ -5298,7 +5410,7 @@
       "size": 4165333,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -5509,7 +5621,7 @@
       "size": 4908867,
       "permissions": [],
       "features": {},
-      "stars": 240,
+      "stars": 239,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796952656,
@@ -5733,7 +5845,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26424,
+      "stars": 26453,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -5751,12 +5863,12 @@
           "size": 6155062
         },
         {
-          "timestamp": 1798379148,
-          "version": "v2.2.3 (7992)",
-          "versionCode": 7992,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7992/LSPosed-v2.2.3-7992-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7992_.md",
-          "size": 6201335
+          "timestamp": 1798457488,
+          "version": "v2.2.3 (7993)",
+          "versionCode": 7993,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7993/LSPosed-v2.2.3-7993-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7993_.md",
+          "size": 6202084
         }
       ]
     },
@@ -5875,6 +5987,46 @@
       ]
     },
     {
+      "id": "zygiskfridafork",
+      "name": "ZygiskFridaFork",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "author": "lico-n, MoRanYue",
+      "description": "Injects Frida Gadget into Android app processes through Zygisk.",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygiskfridafork/README.md",
+      "support": "https://github.com/MoRanYue/ZygiskFridaFork/issues",
+      "license": "MIT",
+      "categories": [
+        "frida",
+        "zygisk",
+        "instrumentation",
+        "reverse-engineering"
+      ],
+      "added": 1798308767,
+      "timestamp": 1798438111.557,
+      "size": 45357153,
+      "permissions": [],
+      "features": {},
+      "stars": 1,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798308767,
+        "source": "https://github.com/MoRanYue/ZygiskFridaFork",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798308767,
+          "version": "0.1.0",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/MoRanYue/ZygiskFridaFork/releases/download/v0.1.0/zygiskfridafork-1-0.1.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygiskfridafork/changelogs/0.1.0.md",
+          "size": 45357153
+        }
+      ]
+    },
+    {
       "id": "zygisknextsu",
       "name": "ZNNext",
       "version": "v3.2.0 (568-ee9abb9-release)",
@@ -5970,7 +6122,7 @@
       "size": 6638473,
       "permissions": [],
       "features": {},
-      "stars": 11821,
+      "stars": 11853,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -5988,12 +6140,12 @@
           "size": 6638473
         },
         {
-          "timestamp": 1798189178,
-          "version": "1.5.3 (903-ee759c9-release)",
-          "versionCode": 903,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-903/Zygisk-Next-1.5.3-903-ee759c9-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__903-ee759c9-release_.md",
-          "size": 7172397
+          "timestamp": 1798467198,
+          "version": "1.5.3 (904-130c3fb-release)",
+          "versionCode": 904,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-904-52308823635-2/Zygisk-Next-1.5.3-904-130c3fb-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.3__904-130c3fb-release_.md",
+          "size": 7188460
         }
       ]
     }

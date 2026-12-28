@@ -7,10 +7,10 @@
   Android · Windows · Linux · Web
 
   [
-    ![](/assets/7a3757db82de3f4c.svg)
+    ![](/assets/a0209f86683131a7.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   [
-    ![](/assets/7cb200bfa48b6225.svg)
+    ![](/assets/741db573900e90b7.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   ![](/assets/c31b0ef34ef98338.svg)
 
