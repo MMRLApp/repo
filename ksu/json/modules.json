@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798407516.829
+    "timestamp": 1798429251.903
   },
   "modules": [
     {
@@ -25,7 +25,7 @@
       "size": 121650,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 20,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794280035,
@@ -307,7 +307,7 @@
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 84,
+      "stars": 85,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -591,7 +591,7 @@
       "size": 4673703,
       "permissions": [],
       "features": {},
-      "stars": 62,
+      "stars": 63,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -1371,7 +1371,7 @@
       "size": 12133128,
       "permissions": [],
       "features": {},
-      "stars": 460,
+      "stars": 459,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -2268,7 +2268,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 2012,
+      "stars": 2015,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2682,7 +2682,7 @@
       "size": 108380,
       "permissions": [],
       "features": {},
-      "stars": 35,
+      "stars": 36,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794039853,
@@ -3193,8 +3193,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.35",
-      "versionCode": 10653,
+      "version": "v1.9.36",
+      "versionCode": 10654,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3207,28 +3207,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798132157,
-      "timestamp": 1798391207.681,
-      "size": 53168204,
+      "added": 1798183289,
+      "timestamp": 1798412902.836,
+      "size": 53168165,
       "permissions": [],
       "features": {},
       "stars": 260,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798132157,
+        "added": 1798183289,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798132157,
-          "version": "v1.9.26",
-          "versionCode": 10644,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.26/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.26.md",
-          "size": 53163329
-        },
         {
           "timestamp": 1798183289,
           "version": "v1.9.27",
@@ -3300,6 +3292,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.35/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.35.md",
           "size": 53168204
+        },
+        {
+          "timestamp": 1798412782,
+          "version": "v1.9.36",
+          "versionCode": 10654,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.36/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.36.md",
+          "size": 53168165
         }
       ]
     },
@@ -3753,7 +3753,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 896,
+      "stars": 898,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3875,7 +3875,7 @@
       "size": 171816,
       "permissions": [],
       "features": {},
-      "stars": 15,
+      "stars": 16,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794161870,
@@ -3945,7 +3945,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4379,
+      "stars": 4384,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -4133,7 +4133,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 236,
+      "stars": 237,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -4173,7 +4173,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 134,
+      "stars": 141,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4284,7 +4284,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 76,
+      "stars": 78,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
@@ -4393,7 +4393,7 @@
       "size": 1257861,
       "permissions": [],
       "features": {},
-      "stars": 53,
+      "stars": 52,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658,
@@ -4739,7 +4739,7 @@
       "size": 200013,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791709999,
@@ -4970,7 +4970,7 @@
       "size": 66838805,
       "permissions": [],
       "features": {},
-      "stars": 146,
+      "stars": 147,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796657281,
@@ -5177,7 +5177,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
       "added": 1795971578,
-      "timestamp": 1798245207.141,
+      "timestamp": 1798407981.031,
       "size": 4995345,
       "permissions": [],
       "features": {},
@@ -5893,7 +5893,7 @@
       "size": 8502705,
       "permissions": [],
       "features": {},
-      "stars": 141,
+      "stars": 140,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,

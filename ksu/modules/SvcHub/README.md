@@ -33,7 +33,7 @@
       ![](/assets/4357bf62eba3a93a.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
-      ![](/assets/c03fe58869e2f0af.svg)
+      ![](/assets/e95019dd5a6a136a.svg)
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
