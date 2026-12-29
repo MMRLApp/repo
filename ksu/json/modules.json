@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798469908.483
+    "timestamp": 1798507195.432
   },
   "modules": [
     {
@@ -307,7 +307,7 @@
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 85,
+      "stars": 88,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -469,7 +469,7 @@
       "size": 1569983,
       "permissions": [],
       "features": {},
-      "stars": 241,
+      "stars": 246,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798208295,
@@ -491,8 +491,8 @@
     {
       "id": "ancli",
       "name": "AnCLI",
-      "version": "v1.2.678",
-      "versionCode": 90,
+      "version": "v1.3.0",
+      "versionCode": 101,
       "author": "AHLLX",
       "description": "在 Root 安卓设备上运行 Ubuntu Linux 命令行工具和 AI Agent。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/README.md",
@@ -506,52 +506,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/a8204981e4610cd4.png",
-      "added": 1795696784,
-      "timestamp": 1797313039.553,
-      "size": 1235910,
+      "added": 1797678766,
+      "timestamp": 1798502425,
+      "size": 1242633,
       "permissions": [],
       "features": {},
       "stars": 12,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795696784,
+        "added": 1797678766,
         "source": "https://github.com/AHLLX/AnCLI",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795696784,
-          "version": "v1.2.671",
-          "versionCode": 82,
-          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.671/ancli-82-v1.2.671.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.671.md",
-          "size": 1209324
-        },
-        {
-          "timestamp": 1796133481,
-          "version": "v1.2.675-beta",
-          "versionCode": 86,
-          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.675-beta/ancli-86-v1.2.675-beta.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.675-beta.md",
-          "size": 1211243
-        },
-        {
-          "timestamp": 1796373277,
-          "version": "v1.2.676-beta",
-          "versionCode": 87,
-          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.676-beta/ancli-87-v1.2.676-beta.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.676-beta.md",
-          "size": 1215742
-        },
-        {
-          "timestamp": 1797313006,
-          "version": "v1.2.678",
-          "versionCode": 90,
-          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.678/ancli-90-v1.2.678.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.678.md",
-          "size": 1235910
-        },
         {
           "timestamp": 1797678766,
           "version": "v1.2.679-beta",
@@ -567,6 +535,70 @@
           "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.680-beta/ancli-92-v1.2.680-beta.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.680-beta.md",
           "size": 1238288
+        },
+        {
+          "timestamp": 1798497526,
+          "version": "v1.2.682-beta",
+          "versionCode": 94,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.682-beta/ancli-94-v1.2.682-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.682-beta.md",
+          "size": 1239381
+        },
+        {
+          "timestamp": 1798498266,
+          "version": "v1.2.683-beta",
+          "versionCode": 95,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.683-beta/ancli-95-v1.2.683-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.683-beta.md",
+          "size": 1239369
+        },
+        {
+          "timestamp": 1798500075,
+          "version": "v1.2.684-beta",
+          "versionCode": 96,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.684-beta/ancli-96-v1.2.684-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.684-beta.md",
+          "size": 1240090
+        },
+        {
+          "timestamp": 1798500708,
+          "version": "v1.2.685-beta",
+          "versionCode": 97,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.685-beta/ancli-97-v1.2.685-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.685-beta.md",
+          "size": 1240320
+        },
+        {
+          "timestamp": 1798501082,
+          "version": "v1.2.686-beta",
+          "versionCode": 98,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.686-beta/ancli-98-v1.2.686-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.686-beta.md",
+          "size": 1241031
+        },
+        {
+          "timestamp": 1798501657,
+          "version": "v1.2.687-beta",
+          "versionCode": 99,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.687-beta/ancli-99-v1.2.687-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.687-beta.md",
+          "size": 1242187
+        },
+        {
+          "timestamp": 1798501990,
+          "version": "v1.2.688-beta",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.2.688-beta/ancli-100-v1.2.688-beta.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.2.688-beta.md",
+          "size": 1242648
+        },
+        {
+          "timestamp": 1798502425,
+          "version": "v1.3.0",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/AHLLX/AnCLI/releases/download/v1.3.0/ancli-101-v1.3.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ancli/changelogs/v1.3.0.md",
+          "size": 1242633
         }
       ]
     },
@@ -735,36 +767,28 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.7.7",
-      "versionCode": 25,
+      "version": "v0.8.0",
+      "versionCode": 26,
       "author": "Mercury Li",
       "description": "Records which apps access shared files or request device identifiers and other private data. Jail lets you isolate selected apps and control what they can access.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/README.md",
       "support": "https://github.com/lihenggui/bigbrother/issues",
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
-      "added": 1796948063,
-      "timestamp": 1798353100.69,
-      "size": 12164272,
+      "added": 1797108446,
+      "timestamp": 1798497098,
+      "size": 12377620,
       "permissions": [],
       "features": {},
-      "stars": 43,
+      "stars": 44,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796948063,
+        "added": 1797108446,
         "source": "https://github.com/lihenggui/bigbrother",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796948063,
-          "version": "v0.6.2",
-          "versionCode": 16,
-          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.2/big_brother-v0.6.2.apk.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.6.2.md",
-          "size": 10071271
-        },
         {
           "timestamp": 1797108446,
           "version": "v0.6.3",
@@ -836,6 +860,14 @@
           "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.7.7/big_brother-v0.7.7.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.7.7.md",
           "size": 12164272
+        },
+        {
+          "timestamp": 1798497098,
+          "version": "v0.8.0",
+          "versionCode": 26,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.8.0.md",
+          "size": 12377620
         }
       ]
     },
@@ -1115,7 +1147,7 @@
       "size": 3607838,
       "permissions": [],
       "features": {},
-      "stars": 47,
+      "stars": 48,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796328240,
@@ -1379,7 +1411,7 @@
       "size": 12133128,
       "permissions": [],
       "features": {},
-      "stars": 459,
+      "stars": 460,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1473,12 +1505,12 @@
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.26.1-vd",
-      "versionCode": 602601,
+      "version": "v6.27-vd",
+      "versionCode": 602700,
       "author": "VD171",
       "description": "Globally spoof your device fingerprint and build properties so that even system apps and the whole device see the forged values.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/README.md",
-      "support": "https://xdaforums.com/t/4807698",
+      "support": "https://xdaforums.com/t/COPG-VD.4807698/",
       "license": "AGPL-3.0-or-later",
       "categories": [
         "kernelsu",
@@ -1493,8 +1525,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/b4bb76883f8eb9e3.png",
       "added": 1796168420,
-      "timestamp": 1798018288,
-      "size": 927299,
+      "timestamp": 1798483823.968,
+      "size": 971654,
       "permissions": [],
       "features": {},
       "stars": 213,
@@ -1577,6 +1609,14 @@
           "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.26.1-vd.md",
           "size": 927299
+        },
+        {
+          "timestamp": 1798483798,
+          "version": "v6.27-vd",
+          "versionCode": 602700,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.27-vd/COPG-VD-v6.27-vd.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/COPG-VD/changelogs/v6.27-vd.md",
+          "size": 971654
         }
       ]
     },
@@ -1689,8 +1729,8 @@
     {
       "id": "deadhand",
       "name": "deadhand",
-      "version": "v0.3.2",
-      "versionCode": 5,
+      "version": "v0.3.3",
+      "versionCode": 6,
       "author": "VD171",
       "description": "Panic wipe module that crypto-shreds the FBE keys and factory-resets the device on a configurable key-hold gesture, shipping disarmed and in dry-run by default.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/README.md",
@@ -1708,8 +1748,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/46c774f6a23ecf28.png",
       "added": 1795823737,
-      "timestamp": 1796905495.971,
-      "size": 107273,
+      "timestamp": 1798471788,
+      "size": 107604,
       "permissions": [],
       "features": {},
       "stars": 16,
@@ -1736,6 +1776,14 @@
           "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.2/deadhand-v0.3.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/changelogs/v0.3.2.md",
           "size": 107273
+        },
+        {
+          "timestamp": 1798471788,
+          "version": "v0.3.3",
+          "versionCode": 6,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.3/deadhand-v0.3.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/changelogs/v0.3.3.md",
+          "size": 107604
         }
       ]
     },
@@ -2080,7 +2128,7 @@
       "size": 101044,
       "permissions": [],
       "features": {},
-      "stars": 4,
+      "stars": 5,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793104276,
@@ -3244,8 +3292,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.37",
-      "versionCode": 10655,
+      "version": "v1.9.39",
+      "versionCode": 10657,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3258,36 +3306,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798187946,
-      "timestamp": 1798434452.948,
-      "size": 53168103,
+      "added": 1798248260,
+      "timestamp": 1798499336.211,
+      "size": 53157154,
       "permissions": [],
       "features": {},
-      "stars": 260,
+      "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798187946,
+        "added": 1798248260,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798187946,
-          "version": "v1.9.28",
-          "versionCode": 10646,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.28/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.28.md",
-          "size": 53164652
-        },
-        {
-          "timestamp": 1798193346,
-          "version": "v1.9.29",
-          "versionCode": 10647,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.29/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.29.md",
-          "size": 53164881
-        },
         {
           "timestamp": 1798248260,
           "version": "v1.9.30",
@@ -3351,14 +3383,30 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.37/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.37.md",
           "size": 53168103
+        },
+        {
+          "timestamp": 1798477707,
+          "version": "v1.9.38",
+          "versionCode": 10656,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.38/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.38.md",
+          "size": 53157160
+        },
+        {
+          "timestamp": 1798499257,
+          "version": "v1.9.39",
+          "versionCode": 10657,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.39/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.39.md",
+          "size": 53157154
         }
       ]
     },
     {
       "id": "magisk-netbird",
       "name": "Magisk NetBird",
-      "version": "v1.5.11-0.85.2",
-      "versionCode": 10511,
+      "version": "v1.5.12-0.85.2",
+      "versionCode": 10512,
       "author": "ahsaboy",
       "description": "NetBird mesh VPN client for rooted Android devices",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/README.md",
@@ -3369,28 +3417,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/f02f1e5d4edd4fbe.png",
-      "added": 1796891985,
-      "timestamp": 1798357639,
-      "size": 3801214,
+      "added": 1797393238,
+      "timestamp": 1798477482,
+      "size": 3804072,
       "permissions": [],
       "features": {},
       "stars": 14,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796891985,
+        "added": 1797393238,
         "source": "https://github.com/ahsaboy/magisk-netbird",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796891985,
-          "version": "v1.5.2-0.85.0",
-          "versionCode": 10502,
-          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.2/magisk-netbird-10502-v1.5.2-0.85.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.2-0.85.0.md",
-          "size": 50535358
-        },
         {
           "timestamp": 1797393238,
           "version": "v1.5.3-0.85.1",
@@ -3462,6 +3502,14 @@
           "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.11/magisk-netbird-10511-v1.5.11-0.85.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.11-0.85.2.md",
           "size": 3801214
+        },
+        {
+          "timestamp": 1798477482,
+          "version": "v1.5.12-0.85.2",
+          "versionCode": 10512,
+          "zipUrl": "https://github.com/ahsaboy/magisk-netbird/releases/download/v1.5.12/magisk-netbird-10512-v1.5.12-0.85.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magisk-netbird/changelogs/v1.5.12-0.85.2.md",
+          "size": 3804072
         }
       ]
     },
@@ -3844,8 +3892,8 @@
     {
       "id": "nomount",
       "name": "NoMount",
-      "version": "v2.4.0 (875)",
-      "versionCode": 875,
+      "version": "v2.4.1 (900)",
+      "versionCode": 900,
       "author": "maxsteeel",
       "description": "A kernel-level VFS path redirection metamodule for KernelSU and APatch.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/README.md",
@@ -3859,13 +3907,13 @@
         "metamodule"
       ],
       "added": 1792687379,
-      "timestamp": 1797551703.623,
-      "size": 749216,
+      "timestamp": 1798496363,
+      "size": 829759,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 898,
+      "stars": 902,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -3897,6 +3945,14 @@
           "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.4.0/NoMount-v2.4.0-release-875.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/changelogs/v2.4.0__875_.md",
           "size": 749216
+        },
+        {
+          "timestamp": 1798496363,
+          "version": "v2.4.1 (900)",
+          "versionCode": 900,
+          "zipUrl": "https://github.com/maxsteeel/nomount/releases/download/v2.4.1/NoMount-v2.4.1-release-900.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nomount/changelogs/v2.4.1__900_.md",
+          "size": 829759
         }
       ]
     },
@@ -4505,7 +4561,7 @@
       "size": 1257861,
       "permissions": [],
       "features": {},
-      "stars": 52,
+      "stars": 53,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658,
@@ -4667,8 +4723,8 @@
     {
       "id": "ssmcp",
       "name": "SSMCP",
-      "version": "v0.30.74",
-      "versionCode": 3074,
+      "version": "v0.30.75",
+      "versionCode": 3075,
       "author": "LIghtJUNction",
       "description": "连接 SSMCP 中继服务器，让 AI Agent 经由单一 MCP 入口直接操作手机及本机其他 MCP 服务。Connect your phone to an SSMCP relay so AI agents can operate it and its local MCP servers via one MCP endpoint.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/README.md",
@@ -4679,28 +4735,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/59b4ddecefe95b23.png",
-      "added": 1798246344,
-      "timestamp": 1798458266,
-      "size": 7658418,
+      "added": 1798253330,
+      "timestamp": 1798501682,
+      "size": 7711708,
       "permissions": [],
       "features": {},
       "stars": 32,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798246344,
+        "added": 1798253330,
         "source": "https://github.com/LIghtJUNction/ssmcp",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798246344,
-          "version": "v0.30.36",
-          "versionCode": 3036,
-          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.36/ssmcp-magisk-arm64.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.36.md",
-          "size": 6716073
-        },
         {
           "timestamp": 1798253330,
           "version": "v0.30.39",
@@ -4772,6 +4820,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.74/ssmcp-magisk-arm64.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.74.md",
           "size": 7658418
+        },
+        {
+          "timestamp": 1798501682,
+          "version": "v0.30.75",
+          "versionCode": 3075,
+          "zipUrl": "https://github.com/LIghtJUNction/ssmcp/releases/download/v0.30.75/ssmcp-magisk-arm64.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/ssmcp/changelogs/v0.30.75.md",
+          "size": 7711708
         }
       ]
     },
@@ -5059,8 +5115,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.29",
-      "versionCode": 102900,
+      "version": "v1.30",
+      "versionCode": 103000,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -5077,28 +5133,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
-      "added": 1796657281,
-      "timestamp": 1798107209.168,
-      "size": 66838805,
+      "added": 1796674673,
+      "timestamp": 1798482428,
+      "size": 67033850,
       "permissions": [],
       "features": {},
       "stars": 147,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796657281,
+        "added": 1796674673,
         "source": "https://github.com/VD171/VD-Backup",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796657281,
-          "version": "v1.22.1",
-          "versionCode": 102201,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.22.1.md",
-          "size": 65589663
-        },
         {
           "timestamp": 1796674673,
           "version": "v1.23",
@@ -5170,14 +5218,22 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.29.md",
           "size": 66838805
+        },
+        {
+          "timestamp": 1798482428,
+          "version": "v1.30",
+          "versionCode": 103000,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.30.md",
+          "size": 67033850
         }
       ]
     },
     {
       "id": "vddropbear",
       "name": "VD Dropbear",
-      "version": "v1.21",
-      "versionCode": 102100,
+      "version": "v1.22",
+      "versionCode": 102200,
       "author": "VD171",
       "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk, with port, keys, passwords and start behaviour all set from its WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/README.md",
@@ -5195,8 +5251,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4590f3c034f69574.png",
       "added": 1796144731,
-      "timestamp": 1798335105.946,
-      "size": 2908660,
+      "timestamp": 1798482504,
+      "size": 3132071,
       "permissions": [],
       "features": {},
       "stars": 44,
@@ -5263,14 +5319,22 @@
           "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.21.md",
           "size": 2908660
+        },
+        {
+          "timestamp": 1798482504,
+          "version": "v1.22",
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vddropbear/changelogs/v1.22.md",
+          "size": 3132071
         }
       ]
     },
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.21",
-      "versionCode": 102100,
+      "version": "v1.22",
+      "versionCode": 102200,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
@@ -5288,28 +5352,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
-      "added": 1795971578,
-      "timestamp": 1798407981.031,
-      "size": 4995345,
+      "added": 1796762358,
+      "timestamp": 1798481679.174,
+      "size": 4227158,
       "permissions": [],
       "features": {},
-      "stars": 183,
+      "stars": 184,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795971578,
+        "added": 1796762358,
         "source": "https://github.com/VD171/VD-Google",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1795971578,
-          "version": "v1.16.1",
-          "versionCode": 20,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.16.1.md",
-          "size": 4812447
-        },
         {
           "timestamp": 1796762358,
           "version": "v1.16.2",
@@ -5381,14 +5437,22 @@
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.21.md",
           "size": 4995345
+        },
+        {
+          "timestamp": 1798481652,
+          "version": "v1.22",
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.22.md",
+          "size": 4227158
         }
       ]
     },
     {
       "id": "vdinstaller",
       "name": "VD Installer",
-      "version": "v1.12",
-      "versionCode": 101200,
+      "version": "v1.13",
+      "versionCode": 101300,
       "author": "VD171",
       "description": "Frictionless root sideload installer for single, batch and split APKs, with a Play Protect verifier toggle and install-source spoof, driven from a KernelSU/APatch/Magisk WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/README.md",
@@ -5406,8 +5470,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0575cd154727829d.png",
       "added": 1796105853,
-      "timestamp": 1798010509.672,
-      "size": 4165333,
+      "timestamp": 1798480815.197,
+      "size": 4200449,
       "permissions": [],
       "features": {},
       "stars": 56,
@@ -5490,6 +5554,14 @@
           "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.12.md",
           "size": 4165333
+        },
+        {
+          "timestamp": 1798480788,
+          "version": "v1.13",
+          "versionCode": 101300,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.13/VD-Installer-v1.13-universal.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdinstaller/changelogs/v1.13.md",
+          "size": 4200449
         }
       ]
     },
@@ -5715,8 +5787,8 @@
     {
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
-      "version": "1.249 (249-ed525fd-release)",
-      "versionCode": 249,
+      "version": "1.250 (250-ebe569a-release)",
+      "versionCode": 250,
       "author": "XiaoTong",
       "description": "Hide /sdcard paths per-UID in MediaProvider using Zygisk.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/README.md",
@@ -5729,28 +5801,20 @@
         "zygisk",
         "fusehide"
       ],
-      "added": 1796713556,
-      "timestamp": 1798255554,
+      "added": 1796918759,
+      "timestamp": 1798479337,
       "size": 9307505,
       "permissions": [],
       "features": {},
       "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796713556,
+        "added": 1796918759,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796713556,
-          "version": "1.239 (239-89c1e48-release)",
-          "versionCode": 239,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v239-89c1e48/FuseHide-1.239_239-89c1e48-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.239__239-89c1e48-release_.md",
-          "size": 7432730
-        },
         {
           "timestamp": 1796918759,
           "version": "1.240 (240-d642e7b-release)",
@@ -5821,6 +5885,14 @@
           "versionCode": 249,
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v249-ed525fd/FuseHide-1.249_249-ed525fd-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.249__249-ed525fd-release_.md",
+          "size": 9307505
+        },
+        {
+          "timestamp": 1798479337,
+          "version": "1.250 (250-ebe569a-release)",
+          "versionCode": 250,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v250-ebe569a/FuseHide-1.250_250-ebe569a-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.250__250-ebe569a-release_.md",
           "size": 9307505
         }
       ]
@@ -6029,8 +6101,8 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "version": "v3.2.0 (568-ee9abb9-release)",
-      "versionCode": 568,
+      "version": "v3.3.1 (573-8c7fffe-release)",
+      "versionCode": 573,
       "author": "VeryBaaad",
       "description": "A from-scratch, standalone implementation of the Zygisk Next API",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/README.md",
@@ -6041,11 +6113,11 @@
         "zygisk-next"
       ],
       "added": 1797073377,
-      "timestamp": 1798295428.35,
-      "size": 8502705,
+      "timestamp": 1798476763.871,
+      "size": 9040739,
       "permissions": [],
       "features": {},
-      "stars": 140,
+      "stars": 141,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
@@ -6101,6 +6173,14 @@
           "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.2.0/ZNNext-v3.2.0-568-ee9abb9-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.2.0__568-ee9abb9-release_.md",
           "size": 8502705
+        },
+        {
+          "timestamp": 1798476734,
+          "version": "v3.3.1 (573-8c7fffe-release)",
+          "versionCode": 573,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.3.1__573-8c7fffe-release_.md",
+          "size": 9040739
         }
       ]
     },
