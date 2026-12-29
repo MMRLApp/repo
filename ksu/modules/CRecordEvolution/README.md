@@ -3,7 +3,7 @@
 **Battery health written right into your root manager's module description — flash and go, zero configuration**
 
 [![](/assets/f1f7862f55c7c34e.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
-[![](/assets/1af9077b1807d932.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
+[![](/assets/0837c29ac664b686.svg)](https://github.com/f1owkang/CRecordEvolution/releases)
 [![](/assets/cede53b5340445cb.svg)](https://go.dev/)
 [![](/assets/83dc0fd4758526e3.svg)](#user-content-installation)
 [![](/assets/242cc50003eddf0f.svg)](https://github.com/f1owkang/CRecordEvolution/blob/f410ce97fa75e556bcf552fb7e41d846f76b3a1b/LICENSE)

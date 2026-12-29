@@ -23,7 +23,7 @@
 默认开启；自动清理中每天最多执行一次
 
 专项清理
-微信和 QQ 的聊天图片、视频、文件，系统回收站
+微信、QQ 与 Telegram 的聊天图片、视频、文件，系统回收站
 只在用户逐类勾选后执行
 
 深度清理掉的是可以重新下载或重新生成的缓存，应用会在需要时重新下载。
@@ -34,7 +34,7 @@
 内容
 
 🏠 首页
-一键清理：先显示可清理的大小，清理后按类别显示结果；查看模块与后台服务的状态
+一键清理：先显示可清理的大小，清理后立即按类别显示本次与累计的真实清理结果；查看模块与后台服务的状态
 
 🧽 清理
 逐个选择应用缓存、系统垃圾和卸载残留；深度清理卡片按类别分组显示；专项清理卡片处理聊天媒体
@@ -135,4 +135,4 @@ AutoPurge Pro 需要 Root 权限，会直接删除设备上的文件。**删除�
 
 [GitHub](https://github.com/yunyu614/AutoPurge-Pro) · [Releases](https://github.com/yunyu614/AutoPurge-Pro/releases) · [反馈与建议](https://github.com/yunyu614/AutoPurge-Pro/issues)
 
-本页为模块商店/管理器展示用的精简说明；功能细节以仓库 [README.md](https://github.com/yunyu614/AutoPurge-Pro/blob/810b0838c38dd230698d48bc6e5163f74e4069c3/README.md) 为准，两处不一致时以 README 为准。
+本页为模块商店/管理器展示用的精简说明；功能细节以仓库 [README.md](https://github.com/yunyu614/AutoPurge-Pro/blob/main/README.md) 为准，两处不一致时以 README 为准。

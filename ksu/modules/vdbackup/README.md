@@ -239,7 +239,7 @@ when the WebUI opens, and can be switched off there.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#f08694de80829986c8b0809dde9d95)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#3244561c42405b440a72425f1c5f57)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

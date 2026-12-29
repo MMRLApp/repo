@@ -1,4 +1,4 @@
-**Languages:** English · [العربية](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.ar.md) · [Čeština](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.cs.md) · [Deutsch](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.de.md) · [Español](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.es.md) · [فارسی](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.fa.md) · [Français](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.fr.md) · [हिन्दी](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.id.md) · [Italiano](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.it.md) · [日本語](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.ja.md) · [한국어](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.ko.md) · [Nederlands](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.nl.md) · [Polski](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.pl.md) · [Português](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.pt.md) · [Русский](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.ru.md) · [Svenska](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.sv.md) · [ไทย](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.th.md) · [Türkçe](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.tr.md) · [Українська](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.uk.md) · [Tiếng Việt](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.vi.md) · [中文](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/README.zh.md)
+**Languages:** English · [العربية](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.ar.md) · [Čeština](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.cs.md) · [Deutsch](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.de.md) · [Español](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.es.md) · [فارسی](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.fa.md) · [Français](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.fr.md) · [हिन्दी](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.hi.md) · [Bahasa Indonesia](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.id.md) · [Italiano](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.it.md) · [日本語](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.ja.md) · [한국어](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.ko.md) · [Nederlands](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.nl.md) · [Polski](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.pl.md) · [Português](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.pt.md) · [Русский](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.ru.md) · [Svenska](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.sv.md) · [ไทย](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.th.md) · [Türkçe](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.tr.md) · [Українська](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.uk.md) · [Tiếng Việt](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.vi.md) · [中文](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/README.zh.md)
 
   ![](/assets/e52078de7c66e57d.svg)
   ![](/assets/e8a83ebeb8386928.svg)
@@ -8,7 +8,7 @@
 # deadhand
 
 Fork of [nedorazrab0/abootloop](https://github.com/Magisk-Modules-Alt-Repo/abootloop) (MIT).
-Magisk / KernelSU module. One single function: **wipe the device** when you
+KernelSU / APatch / Magisk module. One single function: **wipe the device** when you
 **hold Volume-Down + Volume-Up together for 5 seconds**.
 
 ## WARNING: READ THIS BEFORE ANYTHING ELSE
@@ -92,7 +92,7 @@ If you keep holding for the full time it vibrates again and fires. Let go to can
 
 ## Installation
 
-- Install the zip via Magisk or KernelSU (Modules > Install from storage).
+- Install the zip via KernelSU, APatch or Magisk (Modules > Install from storage).
 
 - Reboot. The daemon starts on its own at boot (but **disarmed** and in **simulation**).
 
@@ -103,7 +103,7 @@ It asks nothing at install time and touches nothing until it is armed.
 ### 1. Test in simulation (mandatory before live mode)
 
 - 
-Arm it with the **Action** button on the module screen in the manager (Magisk/KSU).
+Arm it with the **Action** button on the module screen in the manager (KernelSU/APatch/Magisk).
 Since `DRY_RUN=1`, this is safe.
 
 - 
@@ -136,7 +136,7 @@ device**.
 
 ### 3. Arm / disarm day to day
 
-Use the **Action** button on the module screen (Magisk/KSU). It toggles armed/disarmed and
+Use the **Action** button on the module screen (KernelSU/APatch/Magisk). It toggles armed/disarmed and
 shows the current state + the last log lines. Keep it **disarmed** whenever you are not in a
 situation that justifies the risk.
 
@@ -157,7 +157,7 @@ Description
 `1` simulates (only logs). `0` = **live mode, wipes**.
 
 `HOLD_SECONDS`
-`5`
+`5` (≥ 3)
 How long both Volume keys must be held together to fire.
 
 `WIPE_REASON`
@@ -248,7 +248,7 @@ hold trigger, the crypto-shred, the factory reset and the safety rails belong to
 
 ## License
 
-deadhand is licensed under the MIT license, inherited from upstream abootloop. See [LICENSE](https://github.com/VD171/deadhand/blob/820899bb5bdacad88cdd9e25164c8e17e040c31c/LICENSE).
+deadhand is licensed under the MIT license, inherited from upstream abootloop. See [LICENSE](https://github.com/VD171/deadhand/blob/fad8ae96ecc291e6a1951640ddff2834996a31fd/LICENSE).
 It is provided WITHOUT WARRANTY OF ANY KIND. Use is entirely at your own risk.
 
 ## Trademarks

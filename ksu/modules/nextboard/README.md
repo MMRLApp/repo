@@ -8,17 +8,17 @@
 
   Zygisk module, free and open source.
 
-  [![](/assets/25721190a7f17529.svg)](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/releases/latest)
-  [![](/assets/502c09898814a8ee.svg)](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/releases)
+  [![](/assets/4f719d07c8b4a946.svg)](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/releases/latest)
+  [![](/assets/65fa77ea4755e7db.svg)](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/releases)
   ![](/assets/55ec9a2bfef05ca9.svg)
   ![](/assets/ecdbd31755b7f1dd.svg)
   ![](/assets/d01e37e029a0655b.svg)
-  [![](/assets/a78e1d1b894023c1.svg)](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/LICENSE)
+  [![](/assets/a78e1d1b894023c1.svg)](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/LICENSE)
 
-  [**Download**](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/releases/latest)  · 
+  [**Download**](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/releases/latest)  · 
   [**Install**](#user-content-install)  · 
-  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/changelog.md)  · 
-  [**Report a problem**](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/issues/new/choose)  · 
+  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/changelog.md)  · 
+  [**Report a problem**](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/issues/new/choose)  · 
   [**COPG and Ferret**](#user-content-also-by-me)
 
 You like how Gboard types. But it forgets what you copied an hour ago, it has no Ctrl key, and the symbol you need is never there.
@@ -26,35 +26,52 @@ You like how Gboard types. But it forgets what you copied an hour ago, it has no
 So you try another keyboard, and miss Gboard after a day. NextBoard keeps the Gboard you have, with your languages, your theme and its
 updates from Google, and puts the missing pages right into it.
 
-![](/assets/5883517e4b673f21.png)
+![](/assets/871d775b2a46a4fa.png)
+A new button sits beside the microphone. A tap opens the PC keys. Hold it, and there is everything: what you copied last, and a page for each
+thing Gboard does not have. You use another one more often? Put it behind that button instead.
+
+The colors come from your Gboard theme, and when you change the theme, they change with it.
+
+![](/assets/ceba7dd9e774f601.png)
 Texts, pictures and new screenshots stay until you delete them. Search in all of them, pin the ones you need every day, edit one before
 you paste it, or select ten and paste them together. Even a text as long as a book does not slow the keyboard down.
 
-![](/assets/17aa8be0b8ace6f4.png)
+Give your address a short word, type it in any app, and the address is there to tap. And what nobody else should see goes behind your
+fingerprint.
+
+![](/assets/482b5f6a82a9710f.png)
+Everybody sends you the whole message, and you only need the code in it. Links, numbers and email addresses have buttons of their own on each
+clip, and one tap pastes just that. Looking for a link from last week? One tap shows only the clips that have one.
+
+![](/assets/c53cb60903766f51.png)
 Somebody sent you a QR code, and now you need a second phone to scan it? Not anymore. Tap Scan, choose what is on the screen or the app you
 were in a moment ago, and the link is there to tap. It reads barcodes too, and text in apps that do not let you select it. The camera and your
 pictures work as well.
 
-![](/assets/83e703e51b54d01e.png)
+![](/assets/54217e6eeaa0761c.png)
 Esc, Tab, Ctrl, Alt, Shift, Win, Home, End, PgUp, PgDn, arrows and F1 to F12. Tap Ctrl, go back to the letters, press C, and it is Ctrl+C. For
 Termux, remote desktops, code editors and everything else that was made for a real keyboard.
 
 In Termux, Select all on the Edit page takes the whole line you are typing. Delete it, or type or paste over it.
 
-![](/assets/ba65e61317ff8593.png)
+![](/assets/cb9b961c9dd70850.png)
 In Termux Gboard only gives you letters. With NextBoard you can have its word suggestions there, with or without correction. It is off until you
 want it.
 
-![](/assets/3e624751081c1d27.png)
+![](/assets/8d4d864f7a8066b9.png)
 𝓼𝓬𝓻𝓲𝓹𝓽, 𝖌𝖔𝖙𝖍𝖎𝖈, 𝕠𝕦𝕥𝕝𝕚𝕟𝕖 and more. Type your words, see them in every font above the keys and tap one. For names, bios, captions and
 chats, and nobody has to install anything to see them. Persian and Arabic have fonts of their own.
 
-![](/assets/f3de9e7b4d17aeb7.png)
+![](/assets/ec87b13a36daeb7d.png)
 Brackets and math first, because you need them most. Then arrows, Greek, currency, hearts and cute ones, down to the pictures of old Egypt.
 Search by name, and the ones you use stay on top.
 
-![](/assets/667d4a27d0c7a619.png)
+![](/assets/6da318468df48eed.png)
 Take any font file from your storage and the whole keyboard wears it. Your own emoji set works the same way.
+
+![](/assets/c0fdd3b817e72d69.png)
+Type 12*8 in any app and the result stands above the letters, alone or with the sum. Tap the one you want to write. There is a page with roots,
+powers, π and sin too.
 
 ## Gboard alone, and with NextBoard
 
@@ -68,6 +85,22 @@ Still there
 Several clips pasted in one go
 No
 Yes
+
+Only the link or the number out of a message
+No
+One tap
+
+A short word for a long text
+In its personal dictionary
+Yes, for any clip
+
+Clips behind your fingerprint
+No
+Yes
+
+Words typed in the wrong language
+Delete and type again
+One tap types them again
 
 Ctrl, Alt, Esc, Tab, F1 to F12
 No
@@ -93,18 +126,26 @@ Your own font and emoji set
 No
 Yes
 
+Calculator
+No
+While you type 12*8, and on a page of its own with √, π and sin
+
+Your clips in a backup
+No
+Yes, with a password if you like
+
 Languages, themes, typing, updates
 Yes
 Yes, it is the same Gboard
 
 And a few things you find on the way:
 
-![](/assets/5f2a6509303bd056.png)
+![](/assets/3bbda43f652b80c7.png)
 Select, cut, undo and jump by word, with big buttons
-![](/assets/bdb1b9f7bf6d21fb.png)
+![](/assets/b5a3cd58e47cacf5.png)
 Find a symbol by its name
-![](/assets/b4ebd8b03ae12b93.png)
-Settings in your root app, in English and Persian
+![](/assets/b179ef58f2709580.png)
+Settings in your root app, in 12 languages
 
 ## Install
 
@@ -130,21 +171,24 @@ Keyboard
 
 - If Zygisk was off, switch it on and restart the phone once.
 
-- Download `NextBoard-x.y.z.zip` from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/releases/latest). Leave it zipped.
+- Download `NextBoard-x.y.z.zip` from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/releases/latest). Leave it zipped.
 
 - Open the modules page of your root app, choose to install from storage and pick the zip. The installer checks your phone and tells you if
 something is missing.
 
 - Restart the phone.
 
-- Tap into any text field. The new keys button beside Gboard's microphone opens NextBoard.
+- Tap into any text field. The new button beside Gboard's microphone opens the PC keys. Hold it for all the rest.
 
 ### Settings
 
 In KernelSU and APatch, tap NextBoard in the list of modules. In Magisk, open it with
 [KsuWebUI](https://github.com/5ec1cff/KsuWebUIStandalone).
 
-### If the keys button is missing
+Going to a new phone? Save a backup there, copy the file into Download on the new one, and bring it back on its settings page. A backup without
+a password can be read by anyone who gets the file.
+
+### If the button is missing
 
 - Zygisk is on, and NextBoard is on in the list of modules.
 
@@ -152,7 +196,7 @@ In KernelSU and APatch, tap NextBoard in the list of modules. In Magisk, open it
 
 - Gboard is not on the DenyList of Magisk or of your Zygisk module.
 
-- Still nothing? Open a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/issues/new/choose) with your phone, Android and Gboard version.
+- Still nothing? Write a report on the settings page, under Backup, and add it to a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/issues/new/choose).
 
 ### Update and remove
 
@@ -164,7 +208,7 @@ Gboard's storage in Android's settings.
 ## Your data
 
 You should not have to believe me, so here is the whole source, and GitHub builds the zip of every release from it
-[where everyone can watch](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/actions/workflows/release.yml).
+[where everyone can watch](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/actions/workflows/release.yml).
 
 - No server, no account, no ads. NextBoard sends nothing anywhere, there is no internet code in it.
 
@@ -172,12 +216,15 @@ You should not have to believe me, so here is the whole source, and GitHub build
 
 - Passwords that an app marks as such are not kept, and password fields are left alone.
 
+- Locked clips are hidden behind your fingerprint or PIN, not encrypted. An app that you gave root can still read them.
+
 - Scan reads with the Google Play services on your phone.
 
 - Gboard itself is still Google's app. What it learns and sends is up to you in its own settings.
 
-Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/java/dev/nextboard/Scan.java),
-[typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/java/dev/nextboard/Terminal.java) and [the part that runs with root](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/module/service.sh).
+Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/java/dev/nextboard/Scan.java),
+[typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/java/dev/nextboard/Terminal.java), [backups](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/java/dev/nextboard/Backup.java) and
+the parts that run with root, for [Scan](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/module/service.sh) and for [the settings page](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/module/settings.sh).
 
 ## Questions
 
@@ -195,9 +242,10 @@ paste.
 **Scan does not read my language.** Text on the screen comes out exact in every language. In pictures and through the camera it knows Latin
 letters, like English, Spanish or German. Codes work with all of them.
 
-**Can I build or change it myself?** Yes, [here is how](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/CONTRIBUTING.md).
+**Can I build or change it myself?** Yes, [here is how](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/CONTRIBUTING.md).
 
-**Something does not work.** Open a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/issues/new/choose) and write your phone, Android and Gboard version.
+**Something does not work.** On the settings page, under Backup, NextBoard writes a report into Download. Look through it, then open a
+[new issue](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/issues/new/choose) and add it.
 
 You like it? A star helps others to find it.
 
@@ -214,5 +262,5 @@ Your games see a flagship phone and open the high FPS and HD graphics they keep 
 
 999,999 coins in your games, gems, levels and speed too. Memory scanner and code injection, for players and for developers.
 
-Copyright 2026 AlirezaParsi, under the [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/0bec0b902e72a9bc6082e1f519196cc9fa562222/LICENSE). The name NextBoard and its logo are not part of the license.
+Copyright 2026 AlirezaParsi, under the [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/04b2ec8466e17f2428fe64e48997c1a921ca6368/LICENSE). The name NextBoard and its logo are not part of the license.
 NextBoard has no connection with Google. Gboard is a trademark of Google LLC.

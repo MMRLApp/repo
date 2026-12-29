@@ -97,7 +97,7 @@ python build.py
 
 - Flash it in magisk app, or using command line
 
-[![](/assets/66af9202b307e420.svg)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![](/assets/551080bc95995269.svg)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
+[![](/assets/e3aa495c594235d0.svg)](https://github.com/chkndrp/hyperos-accessibility-fix/releases) [![](/assets/c57a26c07eb4fd0c.svg)](https://sourceforge.net/projects/hyperos-accessibility-fix/files)
 
 ## Requirements
 
