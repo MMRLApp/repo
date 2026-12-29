@@ -7,7 +7,7 @@
   "description": "A decentralized ecosystem for sharing, distributing, and discovering Magisk modules.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798553197.604
+    "timestamp": 1798584882.669
   },
   "modules": [
     {
@@ -350,7 +350,7 @@
       "timestamp": 1787529600,
       "permissions": [],
       "features": {},
-      "stars": 775,
+      "stars": 777,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1771846972.662,
@@ -477,7 +477,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 1093,
+      "stars": 1101,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1773524551.091,
@@ -828,7 +828,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 126,
+      "stars": 127,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791802080.695,
@@ -1203,7 +1203,7 @@
       "timestamp": 1794355200,
       "permissions": [],
       "features": {},
-      "stars": 536,
+      "stars": 538,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1771491136.52,
@@ -1819,7 +1819,7 @@
       "timestamp": 1790812800,
       "permissions": [],
       "features": {},
-      "stars": 166,
+      "stars": 167,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1790213186.696,
@@ -2065,6 +2065,104 @@
           "versionCode": 1,
           "zipUrl": "https://github.com/KernelSU-Modules-Repo/meta-overlayfs/releases/download/1-stable/meta-overlayfs-1-stable.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/9SEMfT4HLm2Z/changelogs/1-stable.md"
+        }
+      ]
+    },
+    {
+      "id": "mi_xspace_pp",
+      "name": "MiXspacePlusPlus",
+      "version": "1.2.72",
+      "versionCode": 1272,
+      "author": "cherwing",
+      "description": "HyperOS 3 / HyperOS 4 双兼容九分身模块 | Magisk / KernelSU + LSPosed | 系统分身999 + 额外998~991，最多9个分身",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/README.md",
+      "license": "MIT",
+      "categories": [
+        "system"
+      ],
+      "verified": false,
+      "added": 1798522178.001,
+      "timestamp": 1798502400,
+      "permissions": [],
+      "features": {},
+      "stars": 0,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1798522178.001,
+        "source": "https://github.com/CHERWING/MiXspacePlusPlus",
+        "antifeatures": null,
+        "build_metadata": null
+      },
+      "versions": [
+        {
+          "timestamp": 1798522178.001,
+          "version": "1.2.71",
+          "versionCode": 1271,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.71/MiXspace%2B%2B-1.2.71-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.71.md"
+        },
+        {
+          "timestamp": 1798573551.003,
+          "version": "1.2.72",
+          "versionCode": 1272,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.72/MiXspace%2B%2B-1.2.72-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.72.md"
+        },
+        {
+          "timestamp": 1798573551.012,
+          "version": "1.2.39",
+          "versionCode": 1239,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.39/MiXspace%2B%2B-1.2.39-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.39.md"
+        },
+        {
+          "timestamp": 1798573551.015,
+          "version": "1.2.24",
+          "versionCode": 1224,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.24/MiXspace%2B%2B-1.2.24-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.24.md"
+        },
+        {
+          "timestamp": 1798573551.023,
+          "version": "1.2.23",
+          "versionCode": 1223,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.23/MiXspace%2B%2B-1.2.23-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.23.md"
+        },
+        {
+          "timestamp": 1798573551.027,
+          "version": "1.2.22",
+          "versionCode": 1222,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.22/MiXspace%2B%2B-1.2.22-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.22.md"
+        },
+        {
+          "timestamp": 1798573551.031,
+          "version": "1.2.21",
+          "versionCode": 1221,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.21/MiXspace%2B%2B-1.2.21-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.21.md"
+        },
+        {
+          "timestamp": 1798573551.035,
+          "version": "1.2.20",
+          "versionCode": 1220,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.20/MiXspace%2B%2B-1.2.20-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.20.md"
+        },
+        {
+          "timestamp": 1798573551.039,
+          "version": "1.2.19",
+          "versionCode": 1219,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.19/MiXspace%2B%2B-1.2.19-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.19.md"
+        },
+        {
+          "timestamp": 1798573551.047,
+          "version": "1.2.18",
+          "versionCode": 1218,
+          "zipUrl": "https://github.com/CHERWING/MiXspacePlusPlus/releases/download/v1.2.18/MiXspace%2B%2B-1.2.18-9clones.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/modules/7re4GWxyH0Rm/changelogs/1.2.18.md"
         }
       ]
     },
@@ -2451,7 +2549,7 @@
       "timestamp": 1798243200,
       "permissions": [],
       "features": {},
-      "stars": 3,
+      "stars": 4,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798312410.049,
@@ -3182,7 +3280,7 @@
       "timestamp": 1797811200,
       "permissions": [],
       "features": {},
-      "stars": 25,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797834017.759,

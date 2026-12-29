@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798553200.315
+    "timestamp": 1798584884.941
   },
   "modules": [
     {
@@ -469,7 +469,7 @@
       "size": 1569983,
       "permissions": [],
       "features": {},
-      "stars": 246,
+      "stars": 252,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798208295,
@@ -1127,8 +1127,8 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "v5.3.2",
-      "versionCode": 5320,
+      "version": "v5.3.3",
+      "versionCode": 5330,
       "author": "liancan",
       "description": "Android ARM64 纯开源 Root 清理与存储管理模块，提供一键清理、省流模式、可恢复安全隔离区、微信/QQ/Telegram 专项清理、目录钻取与趋势分析、电量温控感知调度与 WebUI 管理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
@@ -1142,28 +1142,20 @@
         "webui",
         "kernelsu"
       ],
-      "added": 1797328814,
-      "timestamp": 1798530509,
-      "size": 212785,
+      "added": 1797329514,
+      "timestamp": 1798555760,
+      "size": 215083,
       "permissions": [],
       "features": {},
       "stars": 49,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797328814,
+        "added": 1797329514,
         "source": "https://github.com/yunyu614/AutoPurge-Pro",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797328814,
-          "version": "v5.0.2",
-          "versionCode": 5002,
-          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.2/Clear_Rubbish-5002-v5.0.2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.2.md",
-          "size": 3531732
-        },
         {
           "timestamp": 1797329514,
           "version": "v5.0.3",
@@ -1235,6 +1227,14 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.2/Clear_Rubbish-5320-v5.3.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.3.2.md",
           "size": 212785
+        },
+        {
+          "timestamp": 1798555760,
+          "version": "v5.3.3",
+          "versionCode": 5330,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.3.3.md",
+          "size": 215083
         }
       ]
     },
@@ -1729,8 +1729,8 @@
     {
       "id": "deadhand",
       "name": "deadhand",
-      "version": "v0.3.4",
-      "versionCode": 7,
+      "version": "v0.3.5",
+      "versionCode": 8,
       "author": "VD171",
       "description": "Panic wipe module that crypto-shreds the FBE keys and factory-resets the device on a configurable key-hold gesture, shipping disarmed and in dry-run by default.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/README.md",
@@ -1748,8 +1748,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/46c774f6a23ecf28.png",
       "added": 1795823737,
-      "timestamp": 1798522406.532,
-      "size": 108455,
+      "timestamp": 1798560768,
+      "size": 108723,
       "permissions": [],
       "features": {},
       "stars": 16,
@@ -1792,6 +1792,14 @@
           "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.4/deadhand-v0.3.4.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/changelogs/v0.3.4.md",
           "size": 108455
+        },
+        {
+          "timestamp": 1798560768,
+          "version": "v0.3.5",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.5/deadhand-v0.3.5.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/deadhand/changelogs/v0.3.5.md",
+          "size": 108723
         }
       ]
     },
@@ -2402,8 +2410,8 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.6.1",
-      "versionCode": 261,
+      "version": "v2.6.2",
+      "versionCode": 262,
       "author": "Yudharn",
       "description": "Cuts overheating and battery drain on Qualcomm and MediaTek phones, with a built-in WebUI to choose what runs.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/README.md",
@@ -2416,28 +2424,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
-      "added": 1796087692,
-      "timestamp": 1798549978.92,
-      "size": 950499,
+      "added": 1796109871,
+      "timestamp": 1798582204,
+      "size": 956098,
       "permissions": [],
       "features": {},
-      "stars": 87,
+      "stars": 88,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796087692,
+        "added": 1796109871,
         "source": "https://github.com/yudharn/HyperCool",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796087692,
-          "version": "v2.5.2",
-          "versionCode": 252,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.2/HyperCool_v2.5.2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.5.2.md",
-          "size": 449477
-        },
         {
           "timestamp": 1796109871,
           "version": "v2.5.3",
@@ -2509,6 +2509,14 @@
           "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.1/HyperCool_v2.6.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.6.1.md",
           "size": 950499
+        },
+        {
+          "timestamp": 1798582204,
+          "version": "v2.6.2",
+          "versionCode": 262,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.6.2/HyperCool_v2.6.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/hypercool/changelogs/v2.6.2.md",
+          "size": 956098
         }
       ]
     },
@@ -3300,8 +3308,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.41",
-      "versionCode": 10659,
+      "version": "v1.9.42",
+      "versionCode": 10660,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3314,28 +3322,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798304623,
-      "timestamp": 1798542437.659,
-      "size": 53157532,
+      "added": 1798326309,
+      "timestamp": 1798564020.615,
+      "size": 53157685,
       "permissions": [],
       "features": {},
       "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798304623,
+        "added": 1798326309,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798304623,
-          "version": "v1.9.32",
-          "versionCode": 10650,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.32/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.32.md",
-          "size": 53165664
-        },
         {
           "timestamp": 1798326309,
           "version": "v1.9.33",
@@ -3407,6 +3407,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.41.md",
           "size": 53157532
+        },
+        {
+          "timestamp": 1798563918,
+          "version": "v1.9.42",
+          "versionCode": 10660,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.42.md",
+          "size": 53157685
         }
       ]
     },
@@ -3737,8 +3745,8 @@
     {
       "id": "netproxy",
       "name": "NetProxy",
-      "version": "v9.2.6",
-      "versionCode": 1350,
+      "version": "v9.2.7",
+      "versionCode": 1353,
       "author": "Fanju",
       "description": "基于 sing-box 的跨平台透明代理工具；Android 模块支持 eBPF、TUN、订阅与应用代理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/README.md",
@@ -3748,28 +3756,20 @@
         "proxy"
       ],
       "icon": "https://modules.kernelsu.org/assets/4bef947f9024d913.png",
-      "added": 1798204842,
-      "timestamp": 1798526797,
-      "size": 24296949,
+      "added": 1798213690,
+      "timestamp": 1798557147,
+      "size": 25126948,
       "permissions": [],
       "features": {},
-      "stars": 1624,
+      "stars": 1626,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798204842,
+        "added": 1798213690,
         "source": "https://github.com/NetProxy-Project/NetProxy-KernelSU",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798204842,
-          "version": "v9.1.0",
-          "versionCode": 1286,
-          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.1.0/netproxy-1286-v9.1.0.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.1.0.md",
-          "size": 25390495
-        },
         {
           "timestamp": 1798213690,
           "version": "v9.1.1",
@@ -3841,14 +3841,22 @@
           "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.6/netproxy-1350-v9.2.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.6.md",
           "size": 24296949
+        },
+        {
+          "timestamp": 1798557147,
+          "version": "v9.2.7",
+          "versionCode": 1353,
+          "zipUrl": "https://github.com/NetProxy-Project/NetProxy-KernelSU/releases/download/v9.2.7/netproxy-1353-v9.2.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/netproxy/changelogs/v9.2.7.md",
+          "size": 25126948
         }
       ]
     },
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "1.0.6",
-      "versionCode": 61,
+      "version": "1.0.7",
+      "versionCode": 87,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/README.md",
@@ -3866,8 +3874,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/8288a90ce24a72d0.png",
       "added": 1798414944,
-      "timestamp": 1798552459.955,
-      "size": 394066,
+      "timestamp": 1798554618.765,
+      "size": 460995,
       "permissions": [],
       "features": {},
       "stars": 18,
@@ -3902,6 +3910,14 @@
           "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.6/NextBoard-1.0.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.6.md",
           "size": 394066
+        },
+        {
+          "timestamp": 1798554592,
+          "version": "1.0.7",
+          "versionCode": 87,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.7.md",
+          "size": 460995
         }
       ]
     },
@@ -5678,7 +5694,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 71,
+      "stars": 72,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -5700,8 +5716,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10242",
-      "versionCode": 10242,
+      "version": "v0.7.0-10245",
+      "versionCode": 10245,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -5712,28 +5728,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1796952656,
-      "timestamp": 1798240881,
-      "size": 4908867,
+      "added": 1797018706,
+      "timestamp": 1798577024,
+      "size": 5026012,
       "permissions": [],
       "features": {},
-      "stars": 241,
+      "stars": 243,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796952656,
+        "added": 1797018706,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796952656,
-          "version": "v0.6.0-10190",
-          "versionCode": 10190,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48690211930/YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.6.0-10190.md",
-          "size": 4126377
-        },
         {
           "timestamp": 1797018706,
           "version": "v0.6.0-10215",
@@ -5805,6 +5813,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10242.md",
           "size": 4908867
+        },
+        {
+          "timestamp": 1798577024,
+          "version": "v0.7.0-10245",
+          "versionCode": 10245,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10245.md",
+          "size": 5026012
         }
       ]
     },
@@ -6125,8 +6141,8 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "version": "v3.3.1 (573-8c7fffe-release)",
-      "versionCode": 573,
+      "version": "v3.3.2 (576-f39886f-release)",
+      "versionCode": 576,
       "author": "VeryBaaad",
       "description": "A from-scratch, standalone implementation of the Zygisk Next API",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/README.md",
@@ -6137,11 +6153,11 @@
         "zygisk-next"
       ],
       "added": 1797073377,
-      "timestamp": 1798476763.871,
-      "size": 9040739,
+      "timestamp": 1798554820,
+      "size": 9064945,
       "permissions": [],
       "features": {},
-      "stars": 141,
+      "stars": 142,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
@@ -6205,6 +6221,14 @@
           "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.3.1__573-8c7fffe-release_.md",
           "size": 9040739
+        },
+        {
+          "timestamp": 1798554820,
+          "version": "v3.3.2 (576-f39886f-release)",
+          "versionCode": 576,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisknextsu/changelogs/v3.3.2__576-f39886f-release_.md",
+          "size": 9064945
         }
       ]
     },
@@ -6226,7 +6250,7 @@
       "size": 7203196,
       "permissions": [],
       "features": {},
-      "stars": 11877,
+      "stars": 11897,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -6244,20 +6268,20 @@
           "size": 6638473
         },
         {
-          "timestamp": 1798539570,
-          "version": "1.5.4 (905-8e766fa-release)",
-          "versionCode": 905,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__905-8e766fa-release__1.md",
-          "size": 7203196
-        },
-        {
           "timestamp": 1798539991,
           "version": "1.5.4 (905-8e766fa-release)",
           "versionCode": 905,
           "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__905-8e766fa-release_.md",
           "size": 7203196
+        },
+        {
+          "timestamp": 1798575077,
+          "version": "1.5.4 (907-b132649-release)",
+          "versionCode": 907,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-907-52603277025-1/Zygisk-Next-1.5.4-907-b132649-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__907-b132649-release_.md",
+          "size": 7192076
         }
       ]
     }
