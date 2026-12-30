@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798584884.941
+    "timestamp": 1798603007.195
   },
   "modules": [
     {
@@ -307,7 +307,7 @@
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 88,
+      "stars": 94,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -776,11 +776,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1797108446,
-      "timestamp": 1798497098,
+      "timestamp": 1798599041.645,
       "size": 12377620,
       "permissions": [],
       "features": {},
-      "stars": 44,
+      "stars": 54,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797108446,
@@ -1259,7 +1259,7 @@
       "size": 1504829,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791910273,
@@ -3049,7 +3049,7 @@
       "size": 27300879,
       "permissions": [],
       "features": {},
-      "stars": 56,
+      "stars": 57,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792255814,
@@ -3210,8 +3210,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v8.1.3",
-      "versionCode": 263,
+      "version": "v8.1.4",
+      "versionCode": 265,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -3226,8 +3226,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795878524,
-      "timestamp": 1798365475,
-      "size": 3449,
+      "timestamp": 1798599018,
+      "size": 3455,
       "permissions": [],
       "features": {},
       "stars": 114,
@@ -3302,14 +3302,22 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.3/magic_v2ray-v8.1.3-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.3.md",
           "size": 3449
+        },
+        {
+          "timestamp": 1798599018,
+          "version": "v8.1.4",
+          "versionCode": 265,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.4.md",
+          "size": 3455
         }
       ]
     },
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.42",
-      "versionCode": 10660,
+      "version": "v1.9.43",
+      "versionCode": 10661,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3322,28 +3330,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798326309,
-      "timestamp": 1798564020.615,
-      "size": 53157685,
+      "added": 1798369463,
+      "timestamp": 1798585564.974,
+      "size": 53157603,
       "permissions": [],
       "features": {},
       "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798326309,
+        "added": 1798369463,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798326309,
-          "version": "v1.9.33",
-          "versionCode": 10651,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.33/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.33.md",
-          "size": 53166104
-        },
         {
           "timestamp": 1798369463,
           "version": "v1.9.34",
@@ -3415,6 +3415,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.42/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.42.md",
           "size": 53157685
+        },
+        {
+          "timestamp": 1798585554,
+          "version": "v1.9.43",
+          "versionCode": 10661,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.43/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.43.md",
+          "size": 53157603
         }
       ]
     },
@@ -3945,7 +3953,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 902,
+      "stars": 911,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -4484,7 +4492,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 78,
+      "stars": 79,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
