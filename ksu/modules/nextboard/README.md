@@ -8,17 +8,17 @@
 
   Zygisk module, free and open source.
 
-  [![](/assets/4f719d07c8b4a946.svg)](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/releases/latest)
-  [![](/assets/65fa77ea4755e7db.svg)](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/releases)
+  [![](/assets/ae1c8ebee6864f76.svg)](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/releases/latest)
+  [![](/assets/c7abd5f29645d68a.svg)](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/releases)
   ![](/assets/55ec9a2bfef05ca9.svg)
   ![](/assets/ecdbd31755b7f1dd.svg)
   ![](/assets/d01e37e029a0655b.svg)
-  [![](/assets/a78e1d1b894023c1.svg)](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/LICENSE)
+  [![](/assets/a78e1d1b894023c1.svg)](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/LICENSE)
 
-  [**Download**](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/releases/latest)  · 
+  [**Download**](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/releases/latest)  · 
   [**Install**](#user-content-install)  · 
-  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/changelog.md)  · 
-  [**Report a problem**](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/issues/new/choose)  · 
+  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/changelog.md)  · 
+  [**Report a problem**](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/issues/new/choose)  · 
   [**Telegram channel**](https://t.me/NextBoard_Module)  · 
   [**Chat**](https://t.me/+c_ekegYaHdM2OGM8)  · 
   [**COPG and Ferret**](#user-content-also-by-me)
@@ -100,6 +100,18 @@ Clips behind your fingerprint
 No
 Yes
 
+30 Dec 2026 as ۹ دی ۱۴۰۵, and back
+No
+One tap, also times and other languages
+
+A copied command with broken lines and spaces
+Repair it by hand
+One tap, also right before you paste it into Termux
+
+Mistakes in a whole text
+One word at a time
+One tap, with an AI and a free key of your own
+
 Words typed in the wrong language
 Delete and type again
 One tap types them again
@@ -173,7 +185,7 @@ Keyboard
 
 - If Zygisk was off, switch it on and restart the phone once.
 
-- Download `NextBoard-x.y.z.zip` from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/releases/latest). Leave it zipped.
+- Download `NextBoard-x.y.z.zip` from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/releases/latest). Leave it zipped.
 
 - Open the modules page of your root app, choose to install from storage and pick the zip. The installer checks your phone and tells you if
 something is missing.
@@ -198,7 +210,7 @@ a password can be read by anyone who gets the file.
 
 - Gboard is not on the DenyList of Magisk or of your Zygisk module.
 
-- Still nothing? Write a report on the settings page, under Backup, and add it to a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/issues/new/choose).
+- Still nothing? Write a report on the settings page, behind the ⓘ on top, and add it to a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/issues/new/choose).
 
 ### Update and remove
 
@@ -210,9 +222,17 @@ Gboard's storage in Android's settings.
 ## Your data
 
 You should not have to believe me, so here is the whole source, and GitHub builds the zip of every release from it
-[where everyone can watch](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/actions/workflows/release.yml).
+[where everyone can watch](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/actions/workflows/release.yml).
 
-- No server, no account, no ads. NextBoard sends nothing anywhere, there is no internet code in it.
+- No server, no account, no ads. NextBoard sends nothing anywhere, with one exception that you switch on yourself: Fix and Cleaner on the Fix it
+page. They need a key from an AI provider that you enter in the settings. Without a key they do nothing. You can save several, and
+only the one you chose is asked.
+
+- With a key, the text in the field, or the part you selected, goes to that provider and nowhere else, and only when you tap Fix or Cleaner. In an
+empty field, a game or a terminal it can be your last clip, and you see it before. Never from password fields or in private mode, and in Termux
+a single word is not sent, because it could be a password. What the provider does with it is up to its own terms.
+
+- The key is locked with the key store of your phone. It is in no backup and in no report. The versions of your text are kept for one day.
 
 - What you copy is kept on your phone only, in Gboard's own folder. Other apps cannot open it, unless you gave them root.
 
@@ -224,9 +244,10 @@ You should not have to believe me, so here is the whole source, and GitHub build
 
 - Gboard itself is still Google's app. What it learns and sends is up to you in its own settings.
 
-Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/java/dev/nextboard/Scan.java),
-[typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/java/dev/nextboard/Terminal.java), [backups](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/java/dev/nextboard/Backup.java) and
-the parts that run with root, for [Scan](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/module/service.sh) and for [the settings page](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/module/settings.sh).
+Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/java/dev/nextboard/Scan.java),
+[typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/java/dev/nextboard/Terminal.java), [backups](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/java/dev/nextboard/Backup.java),
+[the only file that uses the internet](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/java/dev/nextboard/Ai.java) and the parts that run with root, for [Scan](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/module/service.sh) and for
+[the settings page](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/module/settings.sh).
 
 ## Questions
 
@@ -244,10 +265,10 @@ paste.
 **Scan does not read my language.** Text on the screen comes out exact in every language. In pictures and through the camera it knows Latin
 letters, like English, Spanish or German. Codes work with all of them.
 
-**Can I build or change it myself?** Yes, [here is how](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/CONTRIBUTING.md).
+**Can I build or change it myself?** Yes, [here is how](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/CONTRIBUTING.md).
 
-**Something does not work.** On the settings page, under Backup, NextBoard writes a report into Download. Look through it, then open a
-[new issue](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/issues/new/choose) and add it.
+**Something does not work.** On the settings page, behind the ⓘ on top, NextBoard writes a report into Download. Look through it, then open a
+[new issue](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/issues/new/choose) and add it.
 
 **Where do I ask, and where are the news?** Every new version is posted in the [Telegram channel](https://t.me/NextBoard_Module), and in the
 [chat](https://t.me/+c_ekegYaHdM2OGM8) you can ask or tell me what is missing.
@@ -267,5 +288,5 @@ Your games see a flagship phone and open the high FPS and HD graphics they keep 
 
 999,999 coins in your games, gems, levels and speed too. Memory scanner and code injection, for players and for developers.
 
-Copyright 2026 AlirezaParsi, under the [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/c23b2374a6fded955e2e941f028241abbc635650/LICENSE). The name NextBoard and its logo are not part of the license.
+Copyright 2026 AlirezaParsi, under the [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/bcd7d9eb533339e95ad1bb75842bb928ae62dafb/LICENSE). The name NextBoard and its logo are not part of the license.
 NextBoard has no connection with Google. Gboard is a trademark of Google LLC.

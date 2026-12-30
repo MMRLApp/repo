@@ -27,7 +27,7 @@
       ![](/assets/f54f2e8e64fd9c75.svg)
     ](https://t.me/mkbkhouse)
     [
-      ![](/assets/699e921bf6127d4b.svg)
+      ![](/assets/b17443021bcbb86e.svg)
     ](https://github.com/LimpidMo/SvcHub/releases)
     [
       ![](/assets/4357bf62eba3a93a.svg)
