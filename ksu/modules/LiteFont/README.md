@@ -1,11 +1,11 @@
 # LiteFont
 
-**极致轻量化的 ColorOS / Android 换字体模块**
+**极致轻量化的 ColorOS 16 / 17 换字体模块**
 
-仅 **~28 KB** · 零裁剪主字体 · 默认零 XML 覆写 · NoMount / 元模块通用 · 内置 6.7 KB Zygisk 预热 · Material You WebUI
+仅 **~34 KB** · 零裁剪主字体 · 默认零 XML 覆写 · 支持 NoMount / `meta-overlayfs` · 内置极简 Zygisk 预热 · Material You WebUI
 
 [![](/assets/c5c9141a4ed38cee.svg)](https://github.com/LikeZHY/LiteFont/releases)
-[![](/assets/47d376a103861b54.svg)](https://github.com/LikeZHY/LiteFont/blob/81e42c06e72395cbcc09586b5d4e41123707badc/LICENSE)
+[![](/assets/47d376a103861b54.svg)](https://github.com/LikeZHY/LiteFont/blob/9878671c72dd39068d48e78114d2d2f41fe2f26d/LICENSE)
 [![](/assets/ce4f82dcb71d2f8b.svg)](#user-content-%E5%85%BC%E5%AE%B9%E6%80%A7)
 
 ## WebUI 预览
@@ -67,7 +67,10 @@
 支持情况
 
 **系统**
-ColorOS 16 / 17（Android 16 / 17，已在 OnePlus ColorOS 17.0.2 / SDK 37 实机长期验证）
+**仅支持 ColorOS 16 / 17**（Android 16 / 17，已在 OnePlus ColorOS 17.0.2 / SDK 37 实机长期验证；其他品牌 ROM 不做适配保证）
+
+**Root 要求**
+**仅支持永久 Root**（应用字体后需完整重启生效；**不支持临时 Root 及软重启**）
 
 **架构**
 `arm64-v8a`
@@ -76,7 +79,7 @@ ColorOS 16 / 17（Android 16 / 17，已在 OnePlus ColorOS 17.0.2 / SDK 37 实�
 KernelSU / SukiSU / APatch（内置 WebUI）；Magisk 20.4+（配合 KsuWebUI Standalone / WebUI X 打开 WebUI，或手动放文件）
 
 **挂载方案 / 元模块**
-**NoMount**、**Hybrid Mount (`meta-hybrid_mount`)**、**mountify**、**`meta-overlayfs`**、**Magic Mount**、Magisk 原生挂载
+**NoMount**、**`meta-overlayfs`**（自动同步双目录 ext4 镜像与顶级 `system_ext/`）、**Hybrid Mount (`meta-hybrid_mount`)**、**mountify**、**Magic Mount**、Magisk 原生挂载
 
 **Zygisk 环境**
 KernelSU/SukiSU 内置 Zygisk、Zygisk Next、ReZygisk、NeoZygisk、Magisk 内置 Zygisk
@@ -99,9 +102,9 @@ KernelSU/SukiSU 内置 Zygisk、Zygisk Next、ReZygisk、NeoZygisk、Magisk 内�
 
 - （可选）按需设置独立英文、等宽或 Emoji 字体；留空则英文完整跟随主字体、等宽/Emoji 保持系统原生。
 
-- （可选）如需调整可变字体的粗细，展开 **「高级配置 · 字重微调与 XML」** 开启微调。
+- （可选）如需按档位校准可变字体粗细，展开 **「高级配置 · 字重微调与 XML」** 开启微调；ColorOS 下使用模块自定义字重时，请将系统「字体粗细」保持在默认标准档（若仅需整体加粗/变细，建议关闭模块微调、直接使用系统自带滑块）。
 
-- 点击底部 **「应用并重启」** 即可全局生效。
+- 点击底部 **「应用并重启」**（完整重启）即可全局生效。
 
 ### 3. 手动放置字体（无需 WebUI）
 
@@ -160,8 +163,8 @@ LiteFont/
 
 ## 致谢与许可
 
-- Zygisk API 头文件 [`zygisk.hpp`](https://github.com/LikeZHY/LiteFont/blob/81e42c06e72395cbcc09586b5d4e41123707badc/native/src/zygisk.hpp) 来自 [topjohnwu/zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample)。
+- Zygisk API 头文件 [`zygisk.hpp`](https://github.com/LikeZHY/LiteFont/blob/9878671c72dd39068d48e78114d2d2f41fe2f26d/native/src/zygisk.hpp) 来自 [topjohnwu/zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample)。
 
 - 字体预热思路参考了 [JingMatrix/FontLoader](https://github.com/JingMatrix/FontLoader) 与 ColorOS 字体体系实践。
 
-- 本项目基于 [MIT License](https://github.com/LikeZHY/LiteFont/blob/81e42c06e72395cbcc09586b5d4e41123707badc/LICENSE) 开源。
+- 本项目基于 [MIT License](https://github.com/LikeZHY/LiteFont/blob/9878671c72dd39068d48e78114d2d2f41fe2f26d/LICENSE) 开源。

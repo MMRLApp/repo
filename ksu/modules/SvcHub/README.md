@@ -37,7 +37,7 @@
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
-     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/57a99aeb65b63f4f382af436b99d709815b9615f/README.en.md) 
+     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad/README.en.md) 
   
     在线文档：[limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)
   
@@ -90,7 +90,7 @@ Tip
 
 Note
 
-对于 Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:5555`，默认密码 `admin`，首次登录强制修改。
+对于 Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:8888`，默认密码 `admin`，首次登录强制修改。
 
 ## 项目文档
 
@@ -131,10 +131,10 @@ Note
 若你觉得好用，欢迎给仓库来个 Star ⭐，你的支持是更新维护的最大动力~
 
 ![](/assets/94a630eb99d82ea9.gif)
-[![](/assets/fd7761efcdadb5fc.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
+[![](/assets/8c2494285efa9db6.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
 
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/57a99aeb65b63f4f382af436b99d709815b9615f/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad/LICENSE)
 
 Copyright (C) 2026 LimpidMo

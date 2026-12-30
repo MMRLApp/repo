@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798636659.628
+    "timestamp": 1798673898.27
   },
   "modules": [
     {
@@ -469,7 +469,7 @@
       "size": 1569983,
       "permissions": [],
       "features": {},
-      "stars": 252,
+      "stars": 254,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798208295,
@@ -767,36 +767,28 @@
     {
       "id": "big_brother",
       "name": "Big Brother",
-      "version": "v0.8.0",
-      "versionCode": 26,
+      "version": "v0.8.2",
+      "versionCode": 27,
       "author": "Mercury Li",
       "description": "Records which apps access shared files or request device identifiers and other private data. Jail lets you isolate selected apps and control what they can access.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/README.md",
       "support": "https://github.com/lihenggui/bigbrother/issues",
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
-      "added": 1797108446,
-      "timestamp": 1798607120.916,
-      "size": 12377620,
+      "added": 1797459842,
+      "timestamp": 1798649661,
+      "size": 12634396,
       "permissions": [],
       "features": {},
-      "stars": 55,
+      "stars": 56,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797108446,
+        "added": 1797459842,
         "source": "https://github.com/lihenggui/bigbrother",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797108446,
-          "version": "v0.6.3",
-          "versionCode": 17,
-          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.6.3/big_brother-v0.6.3.apk.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.6.3.md",
-          "size": 10250861
-        },
         {
           "timestamp": 1797459842,
           "version": "v0.7.0",
@@ -868,6 +860,14 @@
           "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.0/big_brother-v0.8.0.apk.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.8.0.md",
           "size": 12377620
+        },
+        {
+          "timestamp": 1798649661,
+          "version": "v0.8.2",
+          "versionCode": 27,
+          "zipUrl": "https://github.com/lihenggui/bigbrother/releases/download/v0.8.2/big_brother-v0.8.2.apk.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/big_brother/changelogs/v0.8.2.md",
+          "size": 12634396
         }
       ]
     },
@@ -1147,7 +1147,7 @@
       "size": 215083,
       "permissions": [],
       "features": {},
-      "stars": 49,
+      "stars": 50,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797329514,
@@ -1643,7 +1643,7 @@
       "size": 3463918,
       "permissions": [],
       "features": {},
-      "stars": 58,
+      "stars": 61,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -2105,7 +2105,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 338,
+      "stars": 339,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -2577,7 +2577,7 @@
       "size": 80353,
       "permissions": [],
       "features": {},
-      "stars": 319,
+      "stars": 323,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798288349,
@@ -2987,10 +2987,10 @@
     {
       "id": "LiteFont",
       "name": "LiteFont",
-      "version": "v1.0.6",
-      "versionCode": 106,
+      "version": "v1.0.7",
+      "versionCode": 107,
       "author": "LikeZHY",
-      "description": "极致轻量化的 ColorOS / Android 换字体模块 (~32 KB)：零裁剪主字体、默认零 XML 覆写、兼容 NoMount 与主流元模块、内置 Zygisk 字体预热与支持免重启预览的 Material You WebUI",
+      "description": "极致轻量化的 ColorOS 16/17 换字体模块 (~34 KB，仅支持永久 Root)：零裁剪主字体、默认零 XML 覆写、支持 NoMount 与 meta-overlayfs、内置 Zygisk 字体预热与免重启预览 WebUI",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/README.md",
       "support": "https://github.com/LikeZHY/LiteFont/issues",
       "license": "MIT",
@@ -3004,8 +3004,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4b31e50693b63792.png",
       "added": 1798349280,
-      "timestamp": 1798438111.557,
-      "size": 33131,
+      "timestamp": 1798640620.357,
+      "size": 34978,
       "permissions": [],
       "features": {},
       "stars": 8,
@@ -3024,6 +3024,14 @@
           "zipUrl": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.6/LiteFont_v1.0.6.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/changelogs/v1.0.6.md",
           "size": 33131
+        },
+        {
+          "timestamp": 1798640596,
+          "version": "v1.0.7",
+          "versionCode": 107,
+          "zipUrl": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.7/LiteFont_v1.0.7.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/changelogs/v1.0.7.md",
+          "size": 34978
         }
       ]
     },
@@ -3156,7 +3164,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 693,
+      "stars": 694,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3769,7 +3777,7 @@
       "size": 25126948,
       "permissions": [],
       "features": {},
-      "stars": 1626,
+      "stars": 1629,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798213690,
@@ -3863,8 +3871,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "1.0.7",
-      "versionCode": 87,
+      "version": "1.0.8",
+      "versionCode": 103,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/README.md",
@@ -3882,8 +3890,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/8288a90ce24a72d0.png",
       "added": 1798414944,
-      "timestamp": 1798629084.102,
-      "size": 460995,
+      "timestamp": 1798642265,
+      "size": 507984,
       "permissions": [],
       "features": {},
       "stars": 19,
@@ -3926,6 +3934,14 @@
           "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.7/NextBoard-1.0.7.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.7.md",
           "size": 460995
+        },
+        {
+          "timestamp": 1798642265,
+          "version": "1.0.8",
+          "versionCode": 103,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.8.md",
+          "size": 507984
         }
       ]
     },
@@ -4929,8 +4945,8 @@
     {
       "id": "SvcHub",
       "name": "SvcHub",
-      "version": "1.6.1",
-      "versionCode": 17,
+      "version": "1.6.2",
+      "versionCode": 18,
       "author": "LimpidMo",
       "description": "Termux and binary service launcher with boot auto-start, keep-alive, start/stop strategies, binary updates, and a unified WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/README.md",
@@ -4943,8 +4959,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791709999,
-      "timestamp": 1798186721.016,
-      "size": 200013,
+      "timestamp": 1798645663,
+      "size": 209668,
       "permissions": [],
       "features": {},
       "stars": 60,
@@ -5027,6 +5043,14 @@
           "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.1/SvcHub-17-1.6.1.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.6.1.md",
           "size": 200013
+        },
+        {
+          "timestamp": 1798645663,
+          "version": "1.6.2",
+          "versionCode": 18,
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.6.2.md",
+          "size": 209668
         }
       ]
     },
@@ -5724,8 +5748,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10245",
-      "versionCode": 10245,
+      "version": "v0.7.0-10246",
+      "versionCode": 10246,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -5736,28 +5760,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1797018706,
-      "timestamp": 1798577024,
-      "size": 5026012,
+      "added": 1797239913,
+      "timestamp": 1798658378,
+      "size": 5026079,
       "permissions": [],
       "features": {},
-      "stars": 243,
+      "stars": 245,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797018706,
+        "added": 1797239913,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797018706,
-          "version": "v0.6.0-10215",
-          "versionCode": 10215,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48861914317/YukiZygisk-v0.6.0-10215-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.6.0-10215.md",
-          "size": 4287063
-        },
         {
           "timestamp": 1797239913,
           "version": "v0.7.0-10223",
@@ -5829,6 +5845,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10245.md",
           "size": 5026012
+        },
+        {
+          "timestamp": 1798658378,
+          "version": "v0.7.0-10246",
+          "versionCode": 10246,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10246.md",
+          "size": 5026079
         }
       ]
     },
@@ -6165,7 +6189,7 @@
       "size": 9064945,
       "permissions": [],
       "features": {},
-      "stars": 142,
+      "stars": 143,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
@@ -6258,7 +6282,7 @@
       "size": 7203196,
       "permissions": [],
       "features": {},
-      "stars": 11910,
+      "stars": 11924,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -6284,12 +6308,12 @@
           "size": 7203196
         },
         {
-          "timestamp": 1798611039,
-          "version": "1.5.4 (908-c8ee503-release)",
-          "versionCode": 908,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-908/Zygisk-Next-1.5.4-908-c8ee503-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__908-c8ee503-release_.md",
-          "size": 7188088
+          "timestamp": 1798640364,
+          "version": "1.5.4 (909-a550005-release)",
+          "versionCode": 909,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-909/Zygisk-Next-1.5.4-909-a550005-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__909-a550005-release_.md",
+          "size": 7207799
         }
       ]
     }
