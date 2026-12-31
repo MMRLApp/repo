@@ -143,7 +143,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#daacbef4aaa8b3ace29aaab7f4b7bf)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#93e5f7bde3e1fae5abd3e3febdfef6)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798673898.27
+    "timestamp": 1798689829.792
   },
   "modules": [
     {
@@ -119,8 +119,8 @@
     {
       "id": "AD_Killer_By_NFQUEUE",
       "name": "AD Killer (by NFQUEUE)",
-      "version": "v1.2.17",
-      "versionCode": 13701,
+      "version": "v1.2.18",
+      "versionCode": 13801,
       "author": "fengwenhua",
       "description": "基于 NFQUEUE 的 Android 本地去广告模块，提供规则管理、应用名单和离线 WebUI。需要内核支持 NFQUEUE。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AD_Killer_By_NFQUEUE/README.md",
@@ -132,11 +132,11 @@
         "privacy"
       ],
       "added": 1794485636,
-      "timestamp": 1795571205,
-      "size": 828351,
+      "timestamp": 1798686652,
+      "size": 833632,
       "permissions": [],
       "features": {},
-      "stars": 23,
+      "stars": 24,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794485636,
@@ -176,6 +176,14 @@
           "zipUrl": "https://github.com/fengwenhua/AD_Killer_By_NFQUEUE/releases/download/v1.2.17/AD_Killer_By_NFQUEUE-v1.2.17.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AD_Killer_By_NFQUEUE/changelogs/v1.2.17.md",
           "size": 828351
+        },
+        {
+          "timestamp": 1798686652,
+          "version": "v1.2.18",
+          "versionCode": 13801,
+          "zipUrl": "https://github.com/fengwenhua/AD_Killer_By_NFQUEUE/releases/download/v1.2.18/AD_Killer_By_NFQUEUE-v1.2.18.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/AD_Killer_By_NFQUEUE/changelogs/v1.2.18.md",
+          "size": 833632
         }
       ]
     },
@@ -307,7 +315,7 @@
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 94,
+      "stars": 101,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -776,11 +784,11 @@
       "license": "GPL-3.0-only",
       "icon": "https://modules.kernelsu.org/assets/2ea2c0086123f942.png",
       "added": 1797459842,
-      "timestamp": 1798649661,
+      "timestamp": 1798687117.592,
       "size": 12634396,
       "permissions": [],
       "features": {},
-      "stars": 56,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797459842,
@@ -1825,7 +1833,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 983,
+      "stars": 985,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -1986,7 +1994,7 @@
       "size": 2208,
       "permissions": [],
       "features": {},
-      "stars": 135,
+      "stars": 136,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792015008,
@@ -3324,8 +3332,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.45",
-      "versionCode": 10663,
+      "version": "v1.9.46",
+      "versionCode": 10664,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3338,28 +3346,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798412782,
-      "timestamp": 1798629185.14,
-      "size": 53168042,
+      "added": 1798434380,
+      "timestamp": 1798675915.984,
+      "size": 53171888,
       "permissions": [],
       "features": {},
       "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798412782,
+        "added": 1798434380,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798412782,
-          "version": "v1.9.36",
-          "versionCode": 10654,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.36/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.36.md",
-          "size": 53168165
-        },
         {
           "timestamp": 1798434380,
           "version": "v1.9.37",
@@ -3431,6 +3431,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.45/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.45.md",
           "size": 53168042
+        },
+        {
+          "timestamp": 1798675828,
+          "version": "v1.9.46",
+          "versionCode": 10664,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.46.md",
+          "size": 53171888
         }
       ]
     },
@@ -3969,7 +3977,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 911,
+      "stars": 916,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -5726,7 +5734,7 @@
       "size": 3283835,
       "permissions": [],
       "features": {},
-      "stars": 72,
+      "stars": 73,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794790380,
@@ -5989,7 +5997,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26525,
+      "stars": 26534,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -6007,12 +6015,12 @@
           "size": 6155062
         },
         {
-          "timestamp": 1798635299,
-          "version": "v2.2.3 (7997)",
-          "versionCode": 7997,
-          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7997/LSPosed-v2.2.3-7997-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7997_.md",
-          "size": 6195546
+          "timestamp": 1798680905,
+          "version": "v2.2.3 (7998)",
+          "versionCode": 7998,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/ci-7998/LSPosed-v2.2.3-7998-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_lsposed/changelogs/v2.2.3__7998_.md",
+          "size": 6238843
         }
       ]
     },
