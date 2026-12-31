@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798724150.907
+    "timestamp": 1798757664.374
   },
   "modules": [
     {
@@ -424,7 +424,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 158,
+      "stars": 159,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -477,7 +477,7 @@
       "size": 1569983,
       "permissions": [],
       "features": {},
-      "stars": 254,
+      "stars": 263,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798208295,
@@ -519,7 +519,7 @@
       "size": 1242633,
       "permissions": [],
       "features": {},
-      "stars": 14,
+      "stars": 16,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797678766,
@@ -745,7 +745,7 @@
       "size": 11010199,
       "permissions": [],
       "features": {},
-      "stars": 165,
+      "stars": 167,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -2113,7 +2113,7 @@
       "size": 213346,
       "permissions": [],
       "features": {},
-      "stars": 339,
+      "stars": 338,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791795655,
@@ -2433,11 +2433,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796109871,
-      "timestamp": 1798635319.428,
+      "timestamp": 1798725428.311,
       "size": 956098,
       "permissions": [],
       "features": {},
-      "stars": 90,
+      "stars": 91,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796109871,
@@ -2585,7 +2585,7 @@
       "size": 80353,
       "permissions": [],
       "features": {},
-      "stars": 323,
+      "stars": 324,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798288349,
@@ -2703,7 +2703,7 @@
       "size": 37819482,
       "permissions": [],
       "features": {},
-      "stars": 23,
+      "stars": 24,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792659288,
@@ -3174,13 +3174,13 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/d03aff7290c7f834.png",
       "added": 1792146836,
-      "timestamp": 1798290520.928,
+      "timestamp": 1798730203.514,
       "size": 6227559,
       "permissions": [],
       "features": {
         "metamodule": true
       },
-      "stars": 694,
+      "stars": 696,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3254,7 +3254,7 @@
       "size": 3451,
       "permissions": [],
       "features": {},
-      "stars": 115,
+      "stars": 116,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795878524,
@@ -3801,7 +3801,7 @@
       "size": 25126948,
       "permissions": [],
       "features": {},
-      "stars": 1629,
+      "stars": 1630,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798213690,
@@ -4389,7 +4389,7 @@
       "size": 267182,
       "permissions": [],
       "features": {},
-      "stars": 240,
+      "stars": 243,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792750946,
@@ -4977,8 +4977,8 @@
     {
       "id": "SvcHub",
       "name": "SvcHub",
-      "version": "1.6.2",
-      "versionCode": 18,
+      "version": "1.6.3",
+      "versionCode": 19,
       "author": "LimpidMo",
       "description": "Termux and binary service launcher with boot auto-start, keep-alive, start/stop strategies, binary updates, and a unified WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/README.md",
@@ -4990,28 +4990,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
-      "added": 1791709999,
-      "timestamp": 1798645663,
-      "size": 209668,
+      "added": 1791976605,
+      "timestamp": 1798739849,
+      "size": 212815,
       "permissions": [],
       "features": {},
-      "stars": 60,
+      "stars": 61,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1791709999,
+        "added": 1791976605,
         "source": "https://github.com/LimpidMo/SvcHub",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1791709999,
-          "version": "1.3.5",
-          "versionCode": 8,
-          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.3.5/SvcHub-8-1.3.5.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.3.5.md",
-          "size": 70128
-        },
         {
           "timestamp": 1791976605,
           "version": "1.3.6",
@@ -5083,6 +5075,14 @@
           "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.2/SvcHub-18-1.6.2.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.6.2.md",
           "size": 209668
+        },
+        {
+          "timestamp": 1798739849,
+          "version": "1.6.3",
+          "versionCode": 19,
+          "zipUrl": "https://github.com/LimpidMo/SvcHub/releases/download/v1.6.3/SvcHub-19-1.6.3.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/SvcHub/changelogs/1.6.3.md",
+          "size": 212815
         }
       ]
     },
@@ -5429,8 +5429,8 @@
     {
       "id": "vdgoogle",
       "name": "VD Google",
-      "version": "v1.22",
-      "versionCode": 102200,
+      "version": "v1.23",
+      "versionCode": 102300,
       "author": "VD171",
       "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root, from a WebUI.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/README.md",
@@ -5448,28 +5448,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/289c4e44347ccc10.png",
-      "added": 1796762358,
-      "timestamp": 1798481679.174,
-      "size": 4227158,
+      "added": 1796836447,
+      "timestamp": 1798735799.238,
+      "size": 4241615,
       "permissions": [],
       "features": {},
       "stars": 184,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796762358,
+        "added": 1796836447,
         "source": "https://github.com/VD171/VD-Google",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796762358,
-          "version": "v1.16.2",
-          "versionCode": 101602,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.16.2.md",
-          "size": 4812700
-        },
         {
           "timestamp": 1796836447,
           "version": "v1.16.3",
@@ -5541,6 +5533,14 @@
           "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.22.md",
           "size": 4227158
+        },
+        {
+          "timestamp": 1798735780,
+          "version": "v1.23",
+          "versionCode": 102300,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdgoogle/changelogs/v1.23.md",
+          "size": 4241615
         }
       ]
     },
@@ -5780,8 +5780,8 @@
     {
       "id": "yukizygisk",
       "name": "YukiZygisk",
-      "version": "v0.7.0-10246",
-      "versionCode": 10246,
+      "version": "v0.7.0-10247",
+      "versionCode": 10247,
       "author": "Rouyashiki Developers",
       "description": "Standalone kernel-level Zygisk",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/README.md",
@@ -5792,28 +5792,20 @@
         "system"
       ],
       "icon": "https://modules.kernelsu.org/assets/015f8fe60dc9a038.png",
-      "added": 1797239913,
-      "timestamp": 1798658378,
-      "size": 5026079,
+      "added": 1797298924,
+      "timestamp": 1798748206,
+      "size": 5027361,
       "permissions": [],
       "features": {},
-      "stars": 245,
+      "stars": 248,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797239913,
+        "added": 1797298924,
         "source": "https://github.com/Rouyashiki/YukiZygisk",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797239913,
-          "version": "v0.7.0-10223",
-          "versionCode": 10223,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49251985500/YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10223.md",
-          "size": 4387727
-        },
         {
           "timestamp": 1797298924,
           "version": "v0.7.0-10225",
@@ -5885,6 +5877,14 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10246.md",
           "size": 5026079
+        },
+        {
+          "timestamp": 1798748206,
+          "version": "v0.7.0-10247",
+          "versionCode": 10247,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-53031289413/YukiZygisk-v0.7.0-10247-all-kmi-arm64-v8a.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.7.0-10247.md",
+          "size": 5027361
         }
       ]
     },
@@ -5910,7 +5910,7 @@
       "size": 9307505,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796918759,
@@ -6183,7 +6183,7 @@
       "size": 45357153,
       "permissions": [],
       "features": {},
-      "stars": 3,
+      "stars": 2,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798308767,
@@ -6221,7 +6221,7 @@
       "size": 9064945,
       "permissions": [],
       "features": {},
-      "stars": 143,
+      "stars": 144,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797073377,
@@ -6314,7 +6314,7 @@
       "size": 7203196,
       "permissions": [],
       "features": {},
-      "stars": 11924,
+      "stars": 11939,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -6340,12 +6340,12 @@
           "size": 7203196
         },
         {
-          "timestamp": 1798640364,
-          "version": "1.5.4 (909-a550005-release)",
-          "versionCode": 909,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-909/Zygisk-Next-1.5.4-909-a550005-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__909-a550005-release_.md",
-          "size": 7207799
+          "timestamp": 1798746548,
+          "version": "1.5.4 (911-9860e1b-release)",
+          "versionCode": 911,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-911/Zygisk-Next-1.5.4-911-9860e1b-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__911-9860e1b-release_.md",
+          "size": 7232192
         }
       ]
     }

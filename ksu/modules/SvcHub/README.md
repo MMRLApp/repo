@@ -131,7 +131,7 @@ Note
 若你觉得好用，欢迎给仓库来个 Star ⭐，你的支持是更新维护的最大动力~
 
 ![](/assets/94a630eb99d82ea9.gif)
-[![](/assets/8c2494285efa9db6.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
+[![](/assets/c87e4ec1b19f62ee.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
 
 ## 许可证
 

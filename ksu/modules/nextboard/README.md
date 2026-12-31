@@ -6,8 +6,8 @@
 
   Free, open source, no ads.
 
-  [![](/assets/0004ec4f335e4c33.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases/latest)
-  [![](/assets/6078cbb8fd15f613.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases)
+  [![](/assets/d2aa303072d9c14f.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases/latest)
+  [![](/assets/05b94f3bec456824.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases)
   [![](/assets/3a761be3167ff63b.svg)](#user-content-install)
 
   [**Install**](#user-content-install)  · 
