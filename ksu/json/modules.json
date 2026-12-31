@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798689829.792
+    "timestamp": 1798724150.907
   },
   "modules": [
     {
@@ -980,7 +980,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 99,
+      "stars": 100,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -1419,7 +1419,7 @@
       "size": 12133128,
       "permissions": [],
       "features": {},
-      "stars": 461,
+      "stars": 462,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1647,11 +1647,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/ef5a7662da7b1a2d.png",
       "added": 1792338984,
-      "timestamp": 1798385599,
+      "timestamp": 1798714148.82,
       "size": 3463918,
       "permissions": [],
       "features": {},
-      "stars": 61,
+      "stars": 62,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1880,7 +1880,7 @@
       "size": 12302337,
       "permissions": [],
       "features": {},
-      "stars": 574,
+      "stars": 577,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793515909,
@@ -2348,7 +2348,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 2021,
+      "stars": 2023,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2995,10 +2995,10 @@
     {
       "id": "LiteFont",
       "name": "LiteFont",
-      "version": "v1.0.7",
-      "versionCode": 107,
+      "version": "v1.0.8",
+      "versionCode": 108,
       "author": "LikeZHY",
-      "description": "极致轻量化的 ColorOS 16/17 换字体模块 (~34 KB，仅支持永久 Root)：零裁剪主字体、默认零 XML 覆写、支持 NoMount 与 meta-overlayfs、内置 Zygisk 字体预热与免重启预览 WebUI",
+      "description": "极致轻量化的 ColorOS 16/17 换字体模块 (~35 KB，仅支持永久 Root)：零裁剪主字体、默认零 XML 覆写、支持 NoMount / meta-overlayfs / HybridMount、内置 Zygisk 预热、智能字体解析与冲突检测 WebUI",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/README.md",
       "support": "https://github.com/LikeZHY/LiteFont/issues",
       "license": "MIT",
@@ -3012,11 +3012,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/4b31e50693b63792.png",
       "added": 1798349280,
-      "timestamp": 1798640620.357,
-      "size": 34978,
+      "timestamp": 1798714148.82,
+      "size": 38773,
       "permissions": [],
       "features": {},
-      "stars": 8,
+      "stars": 10,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798349280,
@@ -3040,6 +3040,14 @@
           "zipUrl": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.7/LiteFont_v1.0.7.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/changelogs/v1.0.7.md",
           "size": 34978
+        },
+        {
+          "timestamp": 1798714121,
+          "version": "v1.0.8",
+          "versionCode": 108,
+          "zipUrl": "https://github.com/LikeZHY/LiteFont/releases/download/v1.0.8/LiteFont_v1.0.8.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/LiteFont/changelogs/v1.0.8.md",
+          "size": 38773
         }
       ]
     },
@@ -3226,8 +3234,8 @@
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
-      "version": "v8.1.5",
-      "versionCode": 267,
+      "version": "v8.1.6",
+      "versionCode": 269,
       "author": "HuskyDG, vincentng295",
       "description": "System-level transparent proxy for rooted Android, built on Xray-core, with a full management app. Tap Action after installing to get the app.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/README.md",
@@ -3242,8 +3250,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/807cc18fde6f9e5f.png",
       "added": 1795878524,
-      "timestamp": 1798614146,
-      "size": 3453,
+      "timestamp": 1798707706,
+      "size": 3451,
       "permissions": [],
       "features": {},
       "stars": 115,
@@ -3326,14 +3334,22 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.5.md",
           "size": 3453
+        },
+        {
+          "timestamp": 1798707706,
+          "version": "v8.1.6",
+          "versionCode": 269,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.6/magic_v2ray-v8.1.6-stub.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v8.1.6.md",
+          "size": 3451
         }
       ]
     },
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.46",
-      "versionCode": 10664,
+      "version": "v1.9.47",
+      "versionCode": 10665,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3346,28 +3362,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798434380,
-      "timestamp": 1798675915.984,
-      "size": 53171888,
+      "added": 1798477707,
+      "timestamp": 1798693796.507,
+      "size": 53171945,
       "permissions": [],
       "features": {},
-      "stars": 261,
+      "stars": 262,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798434380,
+        "added": 1798477707,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798434380,
-          "version": "v1.9.37",
-          "versionCode": 10655,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.37/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.37.md",
-          "size": 53168103
-        },
         {
           "timestamp": 1798477707,
           "version": "v1.9.38",
@@ -3439,6 +3447,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.46/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.46.md",
           "size": 53171888
+        },
+        {
+          "timestamp": 1798693794,
+          "version": "v1.9.47",
+          "versionCode": 10665,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.47/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.47.md",
+          "size": 53171945
         }
       ]
     },
@@ -3879,8 +3895,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "1.0.8",
-      "versionCode": 103,
+      "version": "1.0.9",
+      "versionCode": 115,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/README.md",
@@ -3898,11 +3914,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/8288a90ce24a72d0.png",
       "added": 1798414944,
-      "timestamp": 1798642265,
-      "size": 507984,
+      "timestamp": 1798714824.554,
+      "size": 513670,
       "permissions": [],
       "features": {},
-      "stars": 19,
+      "stars": 21,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798414944,
@@ -3950,6 +3966,14 @@
           "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.8/NextBoard-1.0.8.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.8.md",
           "size": 507984
+        },
+        {
+          "timestamp": 1798714783,
+          "version": "1.0.9",
+          "versionCode": 115,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.9.md",
+          "size": 513670
         }
       ]
     },
@@ -4043,7 +4067,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 957,
+      "stars": 958,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4177,7 +4201,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4391,
+      "stars": 4392,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -4405,7 +4429,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 147,
+      "stars": 150,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -5165,7 +5189,7 @@
       "size": 4060477,
       "permissions": [],
       "features": {},
-      "stars": 30,
+      "stars": 31,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794605486,
@@ -5210,7 +5234,7 @@
       "size": 67033850,
       "permissions": [],
       "features": {},
-      "stars": 150,
+      "stars": 151,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796674673,
@@ -6047,7 +6071,7 @@
       "size": 1715311,
       "permissions": [],
       "features": {},
-      "stars": 37,
+      "stars": 39,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797441103,

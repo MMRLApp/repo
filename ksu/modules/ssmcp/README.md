@@ -2,7 +2,7 @@
   
 # SSMCP for KernelSU & Magisk
 
-![](/assets/3014dc2b90f62eca.gif)![](/assets/eb6e4855c86c97c2.svg)
+![](/assets/3014dc2b90f62eca.gif)![](/assets/1e498d50e2cd2d6e.svg)
 
 [![](/assets/ce17af87708fc10c.svg)](https://github.com/LIghtJUNction/ssmcp/releases/latest)
 [![](/assets/04372211758c657d.svg)](https://github.com/LIghtJUNction/ssmcp/blob/main/LICENSE)

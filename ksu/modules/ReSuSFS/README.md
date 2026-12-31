@@ -5,7 +5,7 @@
 
 [![](/assets/c971bf401f8d3ef6.svg)](https://github.com/ahmed-alnassif/ReSuSFS/actions/workflows/release.yml)
 [![](/assets/7bad82291f0bf241.svg)](https://github.com/ahmed-alnassif/ReSuSFS/releases)
-[![](/assets/1da01bec4cc79256.svg)](https://github.com/ahmed-alnassif/ReSuSFS/releases)
+[![](/assets/ca3833ddfc504242.svg)](https://github.com/ahmed-alnassif/ReSuSFS/releases)
 [![](/assets/18426a9a89678e36.svg)](https://t.me/ahmed_alnassif_tg)
 [![](/assets/f40939a322a17d6c.svg)](https://github.com/ahmed-alnassif/ReSuSFS/blob/cbca0e6a58b5fa48020fca4592d8fce99247b46e/LICENSE)
 [![](/assets/41355184b5f14ffb.svg)](https://gitlab.com/simonpunk/susfs4ksu)

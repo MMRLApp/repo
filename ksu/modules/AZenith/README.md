@@ -3,7 +3,7 @@
   ![](/assets/d9b69f00f36c268e.svg)
   ![](/assets/9d047b7163230935.svg)
   ![](/assets/5af850ead64b8467.svg)
-  ![](/assets/86e758f4b6443513.svg)
+  ![](/assets/a8cd7aaa6d839be9.svg)
 
   **English** · [简体中文](https://github.com/Liliya2727/AZenith/blob/5b9cee1a1627d6383c4ba4ba37160776d22ac961/docs/README_ZH.md) · [Русский](https://github.com/Liliya2727/AZenith/blob/5b9cee1a1627d6383c4ba4ba37160776d22ac961/docs/README_RU.md)
 

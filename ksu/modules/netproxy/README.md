@@ -10,7 +10,7 @@
     ![](/assets/ae8815fc23c97752.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   [
-    ![](/assets/bc437d25ddc914e6.svg)
+    ![](/assets/d43f10ee4446a71d.svg)
   ](https://github.com/NetProxy-Project/NetProxy/releases)
   ![](/assets/c31b0ef34ef98338.svg)
 
