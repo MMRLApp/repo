@@ -4,7 +4,7 @@
 
 仅 **~35 KB** · 零裁剪主字体 · 默认零 XML 覆写 · 支持 NoMount / `meta-overlayfs` / `HybridMount` · 内置极简 Zygisk 预热 · Material You WebUI
 
-[![](/assets/481c382c643534f1.svg)](https://github.com/LikeZHY/LiteFont/releases)
+[![](/assets/2a16838536088dd0.svg)](https://github.com/LikeZHY/LiteFont/releases)
 [![](/assets/47d376a103861b54.svg)](https://github.com/LikeZHY/LiteFont/blob/f3723bdb65c25c6efcd6056a7db3f0b5dd7037ce/LICENSE)
 [![](/assets/ce4f82dcb71d2f8b.svg)](#user-content-%E5%85%BC%E5%AE%B9%E6%80%A7)
 

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798777319.961
+    "timestamp": 1798812204.328
   },
   "modules": [
     {
@@ -788,7 +788,7 @@
       "size": 12634396,
       "permissions": [],
       "features": {},
-      "stars": 58,
+      "stars": 63,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797459842,
@@ -980,7 +980,7 @@
       "size": 5623227,
       "permissions": [],
       "features": {},
-      "stars": 100,
+      "stars": 101,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791735507,
@@ -1155,7 +1155,7 @@
       "size": 215083,
       "permissions": [],
       "features": {},
-      "stars": 50,
+      "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797329514,
@@ -1419,7 +1419,7 @@
       "size": 12133128,
       "permissions": [],
       "features": {},
-      "stars": 462,
+      "stars": 463,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792694429,
@@ -1651,7 +1651,7 @@
       "size": 3463918,
       "permissions": [],
       "features": {},
-      "stars": 62,
+      "stars": 63,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792338984,
@@ -1880,7 +1880,7 @@
       "size": 12302337,
       "permissions": [],
       "features": {},
-      "stars": 577,
+      "stars": 578,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793515909,
@@ -2348,7 +2348,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 2023,
+      "stars": 2029,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791694187,
@@ -2433,11 +2433,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/f94576f5a2403819.png",
       "added": 1796109871,
-      "timestamp": 1798725428.311,
+      "timestamp": 1798811359.342,
       "size": 956098,
       "permissions": [],
       "features": {},
-      "stars": 91,
+      "stars": 93,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796109871,
@@ -3016,7 +3016,7 @@
       "size": 38773,
       "permissions": [],
       "features": {},
-      "stars": 10,
+      "stars": 11,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798349280,
@@ -3348,8 +3348,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.48",
-      "versionCode": 10666,
+      "version": "v1.9.50",
+      "versionCode": 10668,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3362,36 +3362,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798499257,
-      "timestamp": 1798758519.918,
-      "size": 53172048,
+      "added": 1798542384,
+      "timestamp": 1798801414.273,
+      "size": 53172329,
       "permissions": [],
       "features": {},
-      "stars": 262,
+      "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798499257,
+        "added": 1798542384,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798499257,
-          "version": "v1.9.39",
-          "versionCode": 10657,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.39/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.39.md",
-          "size": 53157154
-        },
-        {
-          "timestamp": 1798526528,
-          "version": "v1.9.40",
-          "versionCode": 10658,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.40/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.40.md",
-          "size": 53157022
-        },
         {
           "timestamp": 1798542384,
           "version": "v1.9.41",
@@ -3455,6 +3439,22 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.48/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.48.md",
           "size": 53172048
+        },
+        {
+          "timestamp": 1798779835,
+          "version": "v1.9.49",
+          "versionCode": 10667,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.49/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.49.md",
+          "size": 53171977
+        },
+        {
+          "timestamp": 1798801335,
+          "version": "v1.9.50",
+          "versionCode": 10668,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.50/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.50.md",
+          "size": 53172329
         }
       ]
     },
@@ -3918,7 +3918,7 @@
       "size": 513670,
       "permissions": [],
       "features": {},
-      "stars": 21,
+      "stars": 28,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798414944,
@@ -4067,7 +4067,7 @@
       "size": 4511524,
       "permissions": [],
       "features": {},
-      "stars": 958,
+      "stars": 963,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1789532214,
@@ -4201,7 +4201,7 @@
       "size": 700760,
       "permissions": [],
       "features": {},
-      "stars": 4392,
+      "stars": 4396,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791813366,
@@ -4429,7 +4429,7 @@
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 150,
+      "stars": 151,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796292071,
@@ -4540,7 +4540,7 @@
       "size": 13619005,
       "permissions": [],
       "features": {},
-      "stars": 79,
+      "stars": 80,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793683375,
@@ -5106,7 +5106,7 @@
       "size": 32979,
       "permissions": [],
       "features": {},
-      "stars": 12,
+      "stars": 13,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793870109,
@@ -5234,7 +5234,7 @@
       "size": 67033850,
       "permissions": [],
       "features": {},
-      "stars": 151,
+      "stars": 153,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796674673,
@@ -5453,7 +5453,7 @@
       "size": 4241615,
       "permissions": [],
       "features": {},
-      "stars": 184,
+      "stars": 185,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796836447,
@@ -6314,7 +6314,7 @@
       "size": 7203196,
       "permissions": [],
       "features": {},
-      "stars": 11939,
+      "stars": 11956,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -6340,12 +6340,12 @@
           "size": 7203196
         },
         {
-          "timestamp": 1798746548,
-          "version": "1.5.4 (911-9860e1b-release)",
-          "versionCode": 911,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-911/Zygisk-Next-1.5.4-911-9860e1b-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__911-9860e1b-release_.md",
-          "size": 7232192
+          "timestamp": 1798805140,
+          "version": "1.5.4 (912-dd0e7a0-release)",
+          "versionCode": 912,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-912/Zygisk-Next-1.5.4-912-dd0e7a0-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__912-dd0e7a0-release_.md",
+          "size": 7238021
         }
       ]
     }

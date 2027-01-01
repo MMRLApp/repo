@@ -2,7 +2,7 @@
 
   ![](/assets/9282de0691661771.png)
 
-  [![](/assets/8a20cf9b0eed2690.svg)](https://github.com/VD171/VD-Google/releases/latest)
+  [![](/assets/0c5f88806002bcf1.svg)](https://github.com/VD171/VD-Google/releases/latest)
   [![](/assets/c8389cb4de9cf42f.svg)](https://github.com/VD171/VD-Google/blob/d29f7fccd354d0a82e2f2b40e08c51aae5c43c9f/LICENSE)
   [![](/assets/8d08b505801836ab.svg)](https://github.com/VD171/VD-Google/releases)
   [![](/assets/1f22b1196d609080.svg)](https://github.com/VD171/VD-Google/stargazers)
@@ -143,7 +143,7 @@ VD Google ships the **[VDLiveUpdate](https://github.com/VD171/VDLiveUpdate) (VDL
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#5620327826243f206e16263b783b33)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#4f392b613f3d2639770f3f2261222a)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
