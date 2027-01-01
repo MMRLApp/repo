@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798757664.374
+    "timestamp": 1798777319.961
   },
   "modules": [
     {
@@ -1833,7 +1833,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 985,
+      "stars": 988,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -2762,7 +2762,7 @@
       "size": 108380,
       "permissions": [],
       "features": {},
-      "stars": 36,
+      "stars": 37,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794039853,
@@ -3348,8 +3348,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.47",
-      "versionCode": 10665,
+      "version": "v1.9.48",
+      "versionCode": 10666,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3362,28 +3362,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798477707,
-      "timestamp": 1798693796.507,
-      "size": 53171945,
+      "added": 1798499257,
+      "timestamp": 1798758519.918,
+      "size": 53172048,
       "permissions": [],
       "features": {},
       "stars": 262,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798477707,
+        "added": 1798499257,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798477707,
-          "version": "v1.9.38",
-          "versionCode": 10656,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.38/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.38.md",
-          "size": 53157160
-        },
         {
           "timestamp": 1798499257,
           "version": "v1.9.39",
@@ -3455,6 +3447,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.47/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.47.md",
           "size": 53171945
+        },
+        {
+          "timestamp": 1798758515,
+          "version": "v1.9.48",
+          "versionCode": 10666,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.48/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.48.md",
+          "size": 53172048
         }
       ]
     },
@@ -4001,7 +4001,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 916,
+      "stars": 920,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -5570,7 +5570,7 @@
       "size": 4200449,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796105853,
@@ -6021,7 +6021,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26534,
+      "stars": 26569,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
