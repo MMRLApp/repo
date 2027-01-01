@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798812204.328
+    "timestamp": 1798844289.283
   },
   "modules": [
     {
@@ -315,7 +315,7 @@
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 101,
+      "stars": 102,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -424,7 +424,7 @@
       "size": 1465923,
       "permissions": [],
       "features": {},
-      "stars": 159,
+      "stars": 161,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792068909,
@@ -477,7 +477,7 @@
       "size": 1569983,
       "permissions": [],
       "features": {},
-      "stars": 263,
+      "stars": 273,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798208295,
@@ -631,7 +631,7 @@
       "size": 4673703,
       "permissions": [],
       "features": {},
-      "stars": 63,
+      "stars": 64,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1793534585,
@@ -745,7 +745,7 @@
       "size": 11010199,
       "permissions": [],
       "features": {},
-      "stars": 167,
+      "stars": 170,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792766759,
@@ -1135,10 +1135,10 @@
     {
       "id": "Clear_Rubbish",
       "name": "AutoPurge Pro",
-      "version": "v5.3.3",
-      "versionCode": 5330,
+      "version": "v5.4.2",
+      "versionCode": 5420,
       "author": "liancan",
-      "description": "Android ARM64 纯开源 Root 清理与存储管理模块，提供一键清理、省流模式、可恢复安全隔离区、微信/QQ/Telegram 专项清理、目录钻取与趋势分析、电量温控感知调度与 WebUI 管理。",
+      "description": "Android ARM64 源码公开（非商业许可）的 Root 清理与存储管理模块，提供一键清理、省流模式、可恢复安全隔离区、微信/QQ/Telegram 专项清理、目录钻取与趋势分析、电量温控感知调度与 WebUI 管理。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/README.md",
       "support": "https://github.com/yunyu614/AutoPurge-Pro/issues",
       "license": "PolyForm-Noncommercial-1.0.0",
@@ -1150,36 +1150,20 @@
         "webui",
         "kernelsu"
       ],
-      "added": 1797329514,
-      "timestamp": 1798555760,
-      "size": 215083,
+      "added": 1797937202,
+      "timestamp": 1798823460,
+      "size": 229910,
       "permissions": [],
       "features": {},
       "stars": 51,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1797329514,
+        "added": 1797937202,
         "source": "https://github.com/yunyu614/AutoPurge-Pro",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1797329514,
-          "version": "v5.0.3",
-          "versionCode": 5003,
-          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.3/Clear_Rubbish-5003-v5.0.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.3.md",
-          "size": 3533818
-        },
-        {
-          "timestamp": 1797933069,
-          "version": "v5.0.4",
-          "versionCode": 5004,
-          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.0.4/Clear_Rubbish-5004-v5.0.4.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.0.4.md",
-          "size": 3538211
-        },
         {
           "timestamp": 1797937202,
           "version": "v5.0.4-ui",
@@ -1243,6 +1227,14 @@
           "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.3.3/Clear_Rubbish-5330-v5.3.3.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.3.3.md",
           "size": 215083
+        },
+        {
+          "timestamp": 1798823460,
+          "version": "v5.4.2",
+          "versionCode": 5420,
+          "zipUrl": "https://github.com/yunyu614/AutoPurge-Pro/releases/download/v5.4.2/Clear_Rubbish-5420-v5.4.2.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/Clear_Rubbish/changelogs/v5.4.2.md",
+          "size": 229910
         }
       ]
     },
@@ -2585,7 +2577,7 @@
       "size": 80353,
       "permissions": [],
       "features": {},
-      "stars": 324,
+      "stars": 325,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798288349,
@@ -2703,7 +2695,7 @@
       "size": 37819482,
       "permissions": [],
       "features": {},
-      "stars": 24,
+      "stars": 25,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792659288,
@@ -3180,7 +3172,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 696,
+      "stars": 697,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836,
@@ -3254,7 +3246,7 @@
       "size": 3451,
       "permissions": [],
       "features": {},
-      "stars": 116,
+      "stars": 118,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795878524,
@@ -3348,8 +3340,8 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.50",
-      "versionCode": 10668,
+      "version": "v1.9.51",
+      "versionCode": 10669,
       "author": "LIghtJUNction",
       "description": "Android root 设备上的 sing-box 透明网络工作台，支持 TUN、eBPF、订阅导入、应用与热点分流，以及 WebUI、CLI 和 MCP。",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/README.md",
@@ -3362,28 +3354,20 @@
         "tools"
       ],
       "icon": "https://modules.kernelsu.org/assets/3c34d4d23d484c3b.png",
-      "added": 1798542384,
-      "timestamp": 1798801414.273,
-      "size": 53172329,
+      "added": 1798563918,
+      "timestamp": 1798823083.758,
+      "size": 53176604,
       "permissions": [],
       "features": {},
       "stars": 261,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1798542384,
+        "added": 1798563918,
         "source": "https://github.com/LIghtJUNction/MagicNet",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1798542384,
-          "version": "v1.9.41",
-          "versionCode": 10659,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.41/MagicNet-full.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.41.md",
-          "size": 53157532
-        },
         {
           "timestamp": 1798563918,
           "version": "v1.9.42",
@@ -3455,6 +3439,14 @@
           "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.50/MagicNet-full.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.50.md",
           "size": 53172329
+        },
+        {
+          "timestamp": 1798823008,
+          "version": "v1.9.51",
+          "versionCode": 10669,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.51/MagicNet-full.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/MagicNet/changelogs/v1.9.51.md",
+          "size": 53176604
         }
       ]
     },
@@ -3632,7 +3624,7 @@
       "size": 6833695,
       "permissions": [],
       "features": {},
-      "stars": 23,
+      "stars": 24,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579,
@@ -3801,7 +3793,7 @@
       "size": 25126948,
       "permissions": [],
       "features": {},
-      "stars": 1630,
+      "stars": 1635,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798213690,
@@ -3895,8 +3887,8 @@
     {
       "id": "nextboard",
       "name": "NextBoard",
-      "version": "1.0.9",
-      "versionCode": 115,
+      "version": "1.1.0",
+      "versionCode": 122,
       "author": "AlirezaParsi",
       "description": "More keyboard for your Gboard. A clipboard without a limit for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner that reads QR codes, barcodes and text from the camera, a picture or the screen.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/README.md",
@@ -3914,8 +3906,8 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/8288a90ce24a72d0.png",
       "added": 1798414944,
-      "timestamp": 1798714824.554,
-      "size": 513670,
+      "timestamp": 1798818636.197,
+      "size": 534019,
       "permissions": [],
       "features": {},
       "stars": 28,
@@ -3974,6 +3966,14 @@
           "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.0.9.md",
           "size": 513670
+        },
+        {
+          "timestamp": 1798815767,
+          "version": "1.1.0",
+          "versionCode": 122,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/nextboard/changelogs/1.1.0.md",
+          "size": 534019
         }
       ]
     },
@@ -4789,7 +4789,7 @@
       "size": 11109,
       "permissions": [],
       "features": {},
-      "stars": 6,
+      "stars": 7,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795266813,
@@ -4991,7 +4991,7 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/0a2dfed188db2b04.png",
       "added": 1791976605,
-      "timestamp": 1798739849,
+      "timestamp": 1798815790.77,
       "size": 212815,
       "permissions": [],
       "features": {},
@@ -5797,7 +5797,7 @@
       "size": 5027361,
       "permissions": [],
       "features": {},
-      "stars": 248,
+      "stars": 249,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797298924,

@@ -6,17 +6,17 @@
 
   Free, open source, no ads.
 
-  [![](/assets/d2aa303072d9c14f.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases/latest)
-  [![](/assets/05b94f3bec456824.svg)](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases)
+  [![](/assets/dc9ee32e76ddef5e.svg)](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/releases/latest)
+  [![](/assets/abe042b2166be08d.svg)](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/releases)
   [![](/assets/3a761be3167ff63b.svg)](#user-content-install)
 
   [**Install**](#user-content-install)  · 
-  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/changelog.md)  · 
+  [**What is new**](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/changelog.md)  · 
   [**Telegram**](https://t.me/NextBoard_Module)  · 
   [**Chat**](https://t.me/+c_ekegYaHdM2OGM8)
 
-  ![](/assets/b4107076a087f512.png)
-  ![](/assets/22cb57708f975420.png)
+  ![](/assets/a9bcef43bb535203.png)
+  ![](/assets/9ec24616f5db1031.png)
   ![](/assets/d94fdd5cd2c18f7d.png)
   ![](/assets/bb19a447db0ff288.png)
   ![](/assets/ca597b353aedb2e8.png)
@@ -35,6 +35,8 @@ It takes the colors of your Gboard theme, whichever you choose.
 - **PC keys:** Ctrl, Alt, Esc, Tab, arrows, Home, End and F1 to F12, for Termux and remote desktops
 
 - **Fix it:** Tidy repairs copied commands with broken lines. Fix and Cleaner correct your text with an AI and a free key of your own
+
+- **Format:** bold, code, lists and links with one tap, the way GitHub, .md files, Telegram, WhatsApp or Discord want them
 
 - **Scan:** QR codes, barcodes and text, from your screen, the last app, a picture or the camera
 
@@ -62,7 +64,7 @@ You need Android 12 or newer (arm64), [Gboard](https://play.google.com/store/app
 
 - **Zygisk on.** Magisk has it in its settings. KernelSU and APatch need the module [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) or [ReZygisk](https://github.com/PerformanC/ReZygisk).
 
-- **Get the zip** from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/releases/latest) and install it in your root app. Do not unpack it.
+- **Get the zip** from the [latest release](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/releases/latest) and install it in your root app. Do not unpack it.
 
 - **Restart** the phone.
 
@@ -76,7 +78,7 @@ Now tap into any text field. There is a new button beside the microphone: **tap 
 
 - Gboard must not be on the DenyList of Magisk or of your Zygisk module.
 
-- Still nothing? In the settings, behind the ⓘ on top, NextBoard writes a report. Look through it and add it to a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/issues/new/choose).
+- Still nothing? In the settings, behind the ⓘ on top, NextBoard writes a report. Look through it and add it to a [new issue](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/issues/new/choose).
 
 **Settings, backup and a new phone**
 In KernelSU and APatch, tap NextBoard in the list of modules. In Magisk, open it with [KsuWebUI](https://github.com/5ec1cff/KsuWebUIStandalone). The settings speak 12 languages.
@@ -98,7 +100,7 @@ To remove it, remove the module and restart. Gboard is then as it was. Your save
 
 - **One thing can go out, and only if you set it up:** when you tap Fix or Cleaner, the text goes to the AI you chose, with your own key. Without a key they do nothing
 
-- The whole source is here, and GitHub builds every release from it [in the open](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/actions/workflows/release.yml)
+- The whole source is here, and GitHub builds every release from it [in the open](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/actions/workflows/release.yml)
 
 **The small print**
 
@@ -112,7 +114,7 @@ To remove it, remove the module and restart. Gboard is then as it was. Your save
 
 - Gboard itself is still Google's app. What it learns and sends is up to you in its own settings.
 
-Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/java/dev/nextboard/Scan.java), [typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/java/dev/nextboard/Terminal.java), [backups](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/java/dev/nextboard/Backup.java), [the only file that uses the internet](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/java/dev/nextboard/Ai.java), and what runs with root, for [Scan](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/module/service.sh) and for [the settings](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/module/settings.sh).
+Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/java/dev/nextboard/Clips.java), [the scanner](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/java/dev/nextboard/Scan.java), [typing in Termux](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/java/dev/nextboard/Terminal.java), [backups](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/java/dev/nextboard/Backup.java), [the only file that uses the internet](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/java/dev/nextboard/Ai.java), and what runs with root, for [Scan](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/module/service.sh) and for [the settings](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/module/settings.sh).
 
 ## Questions
 
@@ -122,7 +124,7 @@ Look for yourself: [the clipboard](https://github.com/AlirezaParsi/NextBoard/blo
 
 **Scan does not read my language?** On the screen it reads every language. In pictures and through the camera it knows Latin letters. Codes always work.
 
-**Something is wrong, or missing?** Tell me in the [chat](https://t.me/+c_ekegYaHdM2OGM8) or open an [issue](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/issues/new/choose). Want to build or change it yourself? [Here is how](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/CONTRIBUTING.md).
+**Something is wrong, or missing?** Tell me in the [chat](https://t.me/+c_ekegYaHdM2OGM8) or open an [issue](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/issues/new/choose). Want to build or change it yourself? [Here is how](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/CONTRIBUTING.md).
 
 If you like it, a star helps others to find it.
 
@@ -131,8 +133,4 @@ If you like it, a star helps others to find it.
 [![](/assets/d5621531ec704df5.png)](https://github.com/AlirezaParsi/COPG)
 [![](/assets/659f208b0563aa07.png)](https://github.com/AlirezaParsi/ferret-releases)
 
-**[COPG](https://github.com/AlirezaParsi/COPG):** your games see a flagship phone and open the high FPS and HD graphics they keep for it.
-
-**[Ferret](https://github.com/AlirezaParsi/ferret-releases):** 999,999 coins in your games, gems, levels and speed too. Memory scanner and code injection.
-
-Copyright 2026 AlirezaParsi, [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/857ee55e60fa6172e1a97f514ffecd7e8abfa742/LICENSE). The name NextBoard and its logo are not part of the license. No connection with Google. Gboard is a trademark of Google LLC.
+Copyright 2026 AlirezaParsi, [Apache License 2.0](https://github.com/AlirezaParsi/NextBoard/blob/0fc8c7a9f2d93bfe0fecc81ff3301cb6ba0adc1b/LICENSE). The name NextBoard and its logo are not part of the license. No connection with Google. Gboard is a trademark of Google LLC.

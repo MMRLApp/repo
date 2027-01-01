@@ -37,7 +37,7 @@
     ](https://github.com/LimpidMo/SvcHub/stargazers)
   
 
-     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad/README.en.md) 
+     中文 | [English](https://github.com/LimpidMo/SvcHub/blob/c9655e26f8c65956af835177b46cbd6e8346d11e/README.en.md) 
   
     在线文档：[limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)
   
@@ -48,9 +48,9 @@
 服务配置
 功能设置
 
-![](/assets/94c580b56d04443c.png)
-![](/assets/04acd90c74566792.png)
-![](/assets/faf057f9fd4a8274.png)
+![](/assets/1a95571754f20938.png)
+![](/assets/c2812c50114516f2.png)
+![](/assets/e7f6cae59a95f69c.png)
 
 启停策略
 二进制更新
@@ -68,7 +68,7 @@
 
 - **多种启停策略**：支持定时窗口启停、亮屏启停、Wi-Fi 启停等策略满足多样化启停需求
 
-- **巡检保活**：默认 60 秒巡检一次（可配置 10~86400 秒），自动拉起带 `start` 标签的服务，日志自动轮转
+- **巡检保活**：默认 60 秒巡检一次（可配置 10~86400 秒），自动拉起带 auto 标签的服务，日志自动轮转
 
 - 下载与更新：支持来源于 GitHub 仓库的二进制/运行环境文件下载、更新，可按每小时/天/周检查版本，可开启自动更新，替换失败自动回滚
 
@@ -93,8 +93,6 @@ Note
 对于 Magisk 用户无管理器 WebUI 入口，首次安装默认开启外部访问；浏览器访问 `http://127.0.0.1:8888`，默认密码 `admin`，首次登录强制修改。
 
 ## 项目文档
-
-完整使用说明与开发文档见 [https://limpidmo.github.io/SvcHub](https://limpidmo.github.io/SvcHub)。
 
 - [简介](https://limpidmo.github.io/SvcHub/guide/) — 模块定位与基本概念
 
@@ -126,15 +124,15 @@ Note
 
 - 玩机有风险，请自行备份数据。代码全公开，请自行检阅后按需刷入
 
-## Star History
+## Star 历史
 
 若你觉得好用，欢迎给仓库来个 Star ⭐，你的支持是更新维护的最大动力~
 
 ![](/assets/94a630eb99d82ea9.gif)
-[![](/assets/c87e4ec1b19f62ee.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
+[![](/assets/ae740afdb5cf0906.svg)](https://star-history.com/#LimpidMo/SvcHub&Date)
 
 ## 许可证
 
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/14c67f18b95e468f2df4ef0ff16c3ce6ddacb7ad/LICENSE)
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) · 完整文本见 [LICENSE](https://github.com/LimpidMo/SvcHub/blob/c9655e26f8c65956af835177b46cbd6e8346d11e/LICENSE)
 
 Copyright (C) 2026 LimpidMo
