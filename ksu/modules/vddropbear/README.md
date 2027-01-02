@@ -4,7 +4,7 @@
 
   [![](/assets/7b8fdb7a9a64dd85.svg)](https://github.com/VD171/VD-dropbear/releases/latest)
   [![](/assets/2117d80ef9c1b439.svg)](https://github.com/VD171/VD-dropbear/blob/f72898bf25b1fa3e14a81d1109c4d44bb4aca454/LICENSE)
-  [![](/assets/6537e9bed5a8117d.svg)](https://github.com/VD171/VD-dropbear/releases)
+  [![](/assets/fdcf680590e31d95.svg)](https://github.com/VD171/VD-dropbear/releases)
   [![](/assets/480e6b114f0f30f5.svg)](https://github.com/VD171/VD-dropbear/stargazers)
 
   [Releases](https://github.com/VD171/VD-dropbear/releases) ·

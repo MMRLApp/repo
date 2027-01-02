@@ -7,8 +7,8 @@
 Per-app device, CPU, GPU, Android ID, IMEI, SIM and GPS spoofing · 120 FPS unlocker for games
 
 [![](/assets/057ca66250759382.svg)](https://github.com/AlirezaParsi/COPG/releases/latest)
-[![](/assets/3190e3f5038c9046.svg)](https://github.com/AlirezaParsi/COPG/releases)
-[![](/assets/bf007c1561e59a5d.svg)](https://github.com/AlirezaParsi/COPG)
+[![](/assets/1f082f68c33b08ac.svg)](https://github.com/AlirezaParsi/COPG/releases)
+[![](/assets/234b03ebe9330229.svg)](https://github.com/AlirezaParsi/COPG)
 [![](/assets/36041acc6389fee2.svg)](#user-content-installation)
 
 **[Download free](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[Get PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my/)** · **[Telegram](https://t.me/COPG_module)**

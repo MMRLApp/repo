@@ -1,8 +1,8 @@
 # ADBlocker
 
-[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/LICENSE)
+[![](/assets/abf31c9db5315655.svg)](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/LICENSE)
 
-English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/README.zh-CN.md) | [Русский](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/README.ru.md)
+English | [简体中文](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/README.zh-CN.md) | [Русский](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/README.ru.md)
 
 ADBlocker blocks ads and trackers in Android apps, browsers included. It uses
 the same filter lists as browser ad blockers, such as EasyList, uBlock Origin
@@ -12,7 +12,7 @@ You choose which apps are filtered. The filtering happens on your device, and
 ADBlocker sends no telemetry.
 
   ![](/assets/489b9a6912c8dbd2.png)
-  ![](/assets/6600947e470684d0.png)
+  ![](/assets/9adad2616701426a.png)
   ![](/assets/519fe54d8e7e26ec.png)
   ![](/assets/eebce07c3e6c9931.png)
 
@@ -112,7 +112,7 @@ Open the app in **Apps**, pause its filtering for an hour and try again. If that
 helps, turn off only **HTTPS filtering** or **Hide page elements** for it, or
 leave the app unfiltered. To find the rule that breaks it, resume filtering,
 start a recording in **Activity** and repeat what failed. The guide explains
-[what you can do from there](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/guide.md#see-what-was-blocked).
+[what you can do from there](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/guide.md#see-what-was-blocked).
 
 ### Filtering stopped
 
@@ -143,7 +143,7 @@ In VPN mode, set your proxy in ADBlocker under **Settings › Outbound proxy**.
 
 No. It only helps with apps that accept no certificate but their own, and only
 in root mode. See [apps that reject the
-certificate](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/guide.md#apps-that-reject-the-certificate).
+certificate](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/guide.md#apps-that-reject-the-certificate).
 
 ### Does it use much battery?
 
@@ -188,7 +188,7 @@ sensitive site, and you can add your own. To decrypt nothing at all, turn off
 **URL filtering** in **Settings**.
 
 By default, the logs do not contain the sites you visit. ADBlocker remembers on
-your device which sites reject its certificate. [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/SECURITY.md) has
+your device which sites reject its certificate. [SECURITY.md](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/SECURITY.md) has
 the details and says how to report a vulnerability.
 
 ## What it cannot do
@@ -206,20 +206,20 @@ connection it can filter. The few apps that need QUIC may not connect.
 
 ## Learn more
 
-- [Guide](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/guide.md): every feature, screen by screen
+- [Guide](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/guide.md): every feature, screen by screen
 
-- [Filter rules](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/filter-rules.md): for people who write their own rules
+- [Filter rules](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/filter-rules.md): for people who write their own rules
 
-- [How it works](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/how-it-works.md): the design
+- [How it works](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/how-it-works.md): the design
 
-- [Command line](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/command-line.md): `abd`, for root mode
+- [Command line](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/command-line.md): `abd`, for root mode
 
-- [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/CONTRIBUTING.md): building, tests and conventions
+- [CONTRIBUTING.md](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/CONTRIBUTING.md): building, tests and conventions
 
 Bug reports and pull requests are welcome, and so are corrections to the
-[translations](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/docs/translations.md) from native speakers. ADBlocker is
+[translations](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/docs/translations.md) from native speakers. ADBlocker is
 available in 13 languages. Please follow the [Code of
-Conduct](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/CODE_OF_CONDUCT.md).
+Conduct](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -227,11 +227,11 @@ Copyright (C) 2026 Mercury Li
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License version 3 as published by the Free
-Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/LICENSE).
+Software Foundation. See [LICENSE](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/LICENSE).
 
 Filter lists and [AdGuard HTTPS
 exclusions](https://github.com/AdguardTeam/HttpsExclusions) are downloaded from
 their maintainers. AdGuard declares the exclusions project under MIT in its
 [`package.json`](https://github.com/AdguardTeam/HttpsExclusions/blob/master/package.json).
-See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/31b00db3b8962340885d728d19adf8b74b27cc1a/THIRD_PARTY_NOTICES.md) for upstream attributions
+See [THIRD_PARTY_NOTICES.md](https://github.com/lihenggui/ADBlocker/blob/cfaec81a5b8ac64b03972f19b3b2b1a851584994/THIRD_PARTY_NOTICES.md) for upstream attributions
 and license materials distributed with releases.

@@ -7,7 +7,7 @@
   "description": "Modules for KernelSU, published from their authors' GitHub repositories as immutable releases.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798844289.283
+    "timestamp": 1798862013.798
   },
   "modules": [
     {
@@ -311,11 +311,11 @@
       ],
       "icon": "https://modules.kernelsu.org/assets/c3a4530bc036a62a.png",
       "added": 1796429740,
-      "timestamp": 1798385197,
+      "timestamp": 1798847627.248,
       "size": 24638174,
       "permissions": [],
       "features": {},
-      "stars": 102,
+      "stars": 103,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1796429740,
@@ -1825,7 +1825,7 @@
       "size": 928204,
       "permissions": [],
       "features": {},
-      "stars": 988,
+      "stars": 989,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1791799060,
@@ -3065,7 +3065,7 @@
       "size": 27300879,
       "permissions": [],
       "features": {},
-      "stars": 57,
+      "stars": 58,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792255814,
@@ -4001,7 +4001,7 @@
       "features": {
         "metamodule": true
       },
-      "stars": 920,
+      "stars": 925,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792687379,
@@ -4424,44 +4424,20 @@
         "zygisk",
         "props"
       ],
-      "added": 1796292071,
-      "timestamp": 1797631056.351,
+      "added": 1796410911,
+      "timestamp": 1798859895.788,
       "size": 576851,
       "permissions": [],
       "features": {},
-      "stars": 151,
+      "stars": 155,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796292071,
+        "added": 1796410911,
         "source": "https://github.com/Najip/RKP-Mfr-Auto-Match",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796292071,
-          "version": "v0.4.3",
-          "versionCode": 1799938201,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3/rkp-mfr-auto-v0.4.3.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.3.md",
-          "size": 95789
-        },
-        {
-          "timestamp": 1796306952,
-          "version": "v0.4.3-rc1",
-          "versionCode": 1799938449,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.3-rc1/rkp-mfr-auto-v0.4.3-rc1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.3-rc1.md",
-          "size": 95865
-        },
-        {
-          "timestamp": 1796361859,
-          "version": "v0.4.4-pre.1",
-          "versionCode": 1799939363,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4-pre.1/rkp-mfr-auto-v0.4.4-pre.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.4-pre.1.md",
-          "size": 95895
-        },
         {
           "timestamp": 1796410911,
           "version": "v0.4.4",
@@ -4469,14 +4445,6 @@
           "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.4/rkp-mfr-auto-v0.4.4.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.4.md",
           "size": 95892
-        },
-        {
-          "timestamp": 1796463390,
-          "version": "v0.4.5-pre.1",
-          "versionCode": 1799941056,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.5-pre.1/rkp-mfr-auto-v0.4.5-pre.1.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.5-pre.1.md",
-          "size": 96831
         },
         {
           "timestamp": 1796463739,
@@ -4511,11 +4479,11 @@
           "size": 576851
         },
         {
-          "timestamp": 1797631021,
-          "version": "v0.4.9-canary-233",
-          "versionCode": 1799960515,
-          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-233/rkp-mfr-auto-canary-v0.4.9-b9a4ddb.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.9-canary-233.md",
+          "timestamp": 1798855590,
+          "version": "v0.4.9-canary-241",
+          "versionCode": 1799980925,
+          "zipUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match/releases/download/v0.4.9-canary-241/rkp-mfr-auto-canary-v0.4.9-5f4c8be.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/rkp_mfr_auto/changelogs/v0.4.9-canary-241.md",
           "size": 784089
         }
       ]
@@ -4828,7 +4796,7 @@
       "size": 7688780,
       "permissions": [],
       "features": {},
-      "stars": 32,
+      "stars": 33,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1798288120,
@@ -5211,8 +5179,8 @@
     {
       "id": "vdbackup",
       "name": "VD Backup",
-      "version": "v1.30",
-      "versionCode": 103000,
+      "version": "v1.31",
+      "versionCode": 103100,
       "author": "VD171",
       "description": "Full app and data backup and restore as root, driven from a KernelSU/APatch/Magisk WebUI with no grant prompt.",
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/README.md",
@@ -5229,28 +5197,20 @@
         "webui"
       ],
       "icon": "https://modules.kernelsu.org/assets/e6e869bd4388e380.png",
-      "added": 1796674673,
-      "timestamp": 1798482428,
-      "size": 67033850,
+      "added": 1796850369,
+      "timestamp": 1798858009,
+      "size": 67732912,
       "permissions": [],
       "features": {},
-      "stars": 153,
+      "stars": 155,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1796674673,
+        "added": 1796850369,
         "source": "https://github.com/VD171/VD-Backup",
         "antifeatures": null,
         "build_metadata": null
       },
       "versions": [
-        {
-          "timestamp": 1796674673,
-          "version": "v1.23",
-          "versionCode": 102300,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-lite.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.23.md",
-          "size": 65612301
-        },
         {
           "timestamp": 1796850369,
           "version": "v1.24",
@@ -5322,6 +5282,14 @@
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-universal-lite.zip",
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.30.md",
           "size": 67033850
+        },
+        {
+          "timestamp": 1798858009,
+          "version": "v1.31",
+          "versionCode": 103100,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.31/VD-Backup-v1.31-universal-lite.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/vdbackup/changelogs/v1.31.md",
+          "size": 67732912
         }
       ]
     },
@@ -6021,7 +5989,7 @@
       "size": 6155062,
       "permissions": [],
       "features": {},
-      "stars": 26569,
+      "stars": 26609,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1797601997,
@@ -6314,7 +6282,7 @@
       "size": 7203196,
       "permissions": [],
       "features": {},
-      "stars": 11956,
+      "stars": 11976,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794069131,
@@ -6340,12 +6308,12 @@
           "size": 7203196
         },
         {
-          "timestamp": 1798805140,
-          "version": "1.5.4 (912-dd0e7a0-release)",
-          "versionCode": 912,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-912/Zygisk-Next-1.5.4-912-dd0e7a0-release.zip",
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__912-dd0e7a0-release_.md",
-          "size": 7238021
+          "timestamp": 1798856389,
+          "version": "1.5.4 (913-8337c42-release)",
+          "versionCode": 913,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-913/Zygisk-Next-1.5.4-913-8337c42-release.zip",
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisksu/changelogs/1.5.4__913-8337c42-release_.md",
+          "size": 7234566
         }
       ]
     }
