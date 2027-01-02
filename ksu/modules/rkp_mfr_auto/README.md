@@ -3,12 +3,12 @@
 # RKP Manufacturer Auto-Match
 
   [![](/assets/fac6453b727edc6d.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases/latest)
-  [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/LICENSE)
+  [![](/assets/6935a7f3db58a90a.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/LICENSE)
   ![](/assets/7fa420c24aa87d73.svg)
 
-  [![](/assets/392be3b462527209.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
+  [![](/assets/7e909f8293110530.svg)](https://github.com/Najip/RKP-Mfr-Auto-Match/releases)
 
-[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/README.zh-CN.md)
+[English](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/README.md) | [简体中文](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/README.zh-CN.md)
 
 KSU / APatch / Magisk module that matches the manufacturer apps see to your active RKP keybox, through its own kernel object first and Zygisk as fallback.
 
@@ -19,9 +19,23 @@ At boot it reads `map[3]` straight from the keybox that your keystore module act
     ![](/assets/16c476bd46810910.png)
   
 
+## Before you install
+
+- This module changes how your phone's system behaves. Use it on a device you own, and keep a backup and a way to recover it.
+
+- It is free and comes without warranty. You use it at your own risk. See the license for what you may do with the code.
+
+- Some apps do not allow rooted or modified phones. Following their terms is up to you.
+
+- Found a bug? Read the guide first, then include your version, device, root manager and log.
+
+**What it changes:** the manufacturer, and for the apps you pick the boot state, that apps are told. It reads your active keybox file to find the manufacturer recorded in it.
+
+**Internet:** only for downloads from GitHub that you start: updates of this module (the check when the WebUI opens is off by default) and TeeKa, from the WebUI or when you switch to it in the installer. The **More Modules** page (Settings > Links) loads its list from [najip.app](https://najip.app/) when you open it and downloads a module only when you tap **Install** or **Update**. Your keybox is not sent anywhere.
+
 ## Quick start
 
-- Have a keystore module (the original [Oh My Keymint](https://github.com/qwq233/OhMyKeymint) is preferred; TrickyStore, TrickyStore OSS, TEESimulator and TEESimulator-RS are detected too). A GKI kernel (`android12-5.10` to `android17-6.18`) runs the kernel object as is; a Zygisk provider (ReZygisk, Zygisk Next, BreZygisk, NeoZygisk, Magisk Zygisk, ...) is the fallback and is not required when the object loads.
+- Have a keystore module ([TeeKa](https://github.com/Najip/TeeKa) is preferred; TrickyStore, TrickyStore OSS, TEESimulator and TEESimulator-RS are detected too). A GKI kernel (`android12-5.10` to `android17-6.18`) runs the kernel object as is; a Zygisk provider (ReZygisk, Zygisk Next, BreZygisk, NeoZygisk, Magisk Zygisk, ...) is the fallback and is not required when the object loads.
 
 - Flash the zip from Releases in KSU / APatch / Magisk. Without Zygisk, the installer loads the kernel object and installs in LKM mode; if the object will not load there, it stops and tells you. Updates install hot; reboot only when the module card asks for it.
 
@@ -53,11 +67,11 @@ Set with `resetprop`, apps given their own back
 
 Home's **Mode** row says which one is working and why; in LKM mode the Zygisk row reads *LKM used, Zygisk not required*. Everything is in Settings, card **Green boot state for picked apps (kernel)**:
 
-- **One Hot load / Hot unload button**, no reboot. Module updates keep a loaded object loaded (the new one goes in only if it changed, and the old one stays if the new one fails), and **Hot Apply** also hands the new keybox state to the loaded object. **Load at every boot** has a boot guard, so a faulty object can't bootloop the phone. [RKP-08](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/troubleshooting.md#rkp-08)
+- **One Hot load / Hot unload button**, no reboot. Module updates keep a loaded object loaded (the new one goes in only if it changed, and the old one stays if the new one fails), and **Hot Apply** also hands the new keybox state to the loaded object. **Load at every boot** has a boot guard, so a faulty object can't bootloop the phone. [RKP-08](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/troubleshooting.md#rkp-08)
 
 - **Boot state.** When your keybox's RKP certificate records a boot state other than green, Duck Detector and the apps you turn on (a **Boot state** switch under each app in the Apps tab) read `green`. The signed certificate itself never changes.
 
-- **Other kernels.** A custom GKI kernel can pick its KMI by hand or **Make from the boot image** (greyed out while an object already works; tick **Make & load anyway** to use it, and the old object stays if the new one won't load). Non-GKI kernels can [build their own object](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/custom-lkm.md) in a fork, or use Zygisk.
+- **Other kernels.** A custom GKI kernel can pick its KMI by hand or **Make from the boot image** (greyed out while an object already works; tick **Make & load anyway** to use it, and the old object stays if the new one won't load). Non-GKI kernels can [build their own object](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/custom-lkm.md) in a fork, or use Zygisk.
 
 Found a problem? In the WebUI open **Settings > Report Issue**. If a keystore engine does not work for you, please report that too.
 
@@ -66,37 +80,37 @@ Found a problem? In the WebUI open **Settings > Report Issue**. If a keystore en
 Page
 What is in it
 
-[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/keystore.md)
+[Keystore modules](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/keystore.md)
 Supported modules, keybox locations, how the active keybox is chosen
 
-[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/how-it-works.md)
-The kernel object and LKM mode, Zygisk fallback, props, whitelist / blacklist mode, detector apps, Oh My Keymint attestation IDs
+[How it works](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/how-it-works.md)
+The kernel object and LKM mode, Zygisk fallback, props, whitelist / blacklist mode, detector apps, the keystore engine's attestation IDs
 
-[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/install.md)
+[Install](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/install.md)
 Install, hot-install, LKM mode without Zygisk, update, uninstall, dry-run
 
-[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/webui.md)
+[WebUI](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/webui.md)
 Home, Apps and Settings tabs
 
-[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/notes.md)
+[Notes](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/notes.md)
 Pixel Camera, strict banking / UPI apps
 
-[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/troubleshooting.md)
+[Troubleshooting](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/troubleshooting.md)
 Every error code in the WebUI, what it means and what to do
 
-[Your own rkpvb.ko](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/custom-lkm.md)
+[Your own rkpvb.ko](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/custom-lkm.md)
 Build the boot-state kernel object for a non-GKI or custom kernel in your fork
 
-[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/roadmap.md)
+[Roadmap](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/roadmap.md)
 What is planned and why
 
 ## Recommended pair
 
-[Najip/OhMyKeymint-webui-addon](https://github.com/Najip/OhMyKeymint-webui-addon): a separate KernelSU WebUI addon for the original [Oh My Keymint](https://github.com/qwq233/OhMyKeymint) by qwq233. It edits OMK's target list, trust values, device identity, filter and TEE / StrongBox keyboxes, and shows OMK's status on its first page and in the module manager.
+[TeeKa](https://github.com/Najip/TeeKa): a keystore engine with a built-in KernelSU WebUI. One module handles the target list, trust values, device identity, filter and TEE / StrongBox keyboxes, and shows its status on its first page and in the module manager — no separate WebUI addon needed.
 
-Installing both the original Oh My Keymint and this addon next to RKP Manufacturer Auto-Match is **optional but recommended**; the three are made to work together, and each one points to the others (the OhMyKeymint-webui-addon README recommends this module too). The installer of this module only prints a short note about them (🟢 installed / 🟡 optional, with the link); it never asks, installs or changes anything for them.
+Installing TeeKa next to RKP Manufacturer Auto-Match is **optional but recommended**; the two are made to work together, and each one points to the other. The installer of this module only prints a short note about it (🟢 installed / 🟡 optional, with the link); it never asks, installs or changes anything for it.
 
-The Home tab here has a **Recommended modules** card for it: 🔗 **Connected** when it is installed, 🟡 yellow with an **Install** button when it is not. The button downloads the latest full release from GitHub, or the newest pre-release while there is no full release yet, and never a canary build (that repository only, checked to be the addon) and installs it with your module manager, no browser needed. If it fails, nothing is changed.
+The Home tab here has a **Recommended modules** card for it: 🔗 **Connected** when it is installed, 🟡 yellow with an **Install** button when it is not. The button downloads the latest full release from GitHub, or the newest pre-release while there is no full release yet, and never a canary build (that repository only, checked to be TeeKa) and installs it with your module manager, no browser needed. If it fails, nothing is changed.
 
 ### Better together (optional)
 
@@ -114,7 +128,7 @@ Each module works on its own. Installed together, they also:
 
 ## Roadmap
 
-Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/docs/roadmap.md).
+Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/docs/roadmap.md).
 
 -  Auto-read `map[3]` manufacturer from the keybox
 
@@ -128,7 +142,7 @@ Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Aut
 
 -  In-WebUI updater with Release / Pre-release / Canary channels (rolling canary build from CI)
 
--  Oh My Keymint / TrickyStore / TrickyStore OSS / TEESimulator / TEESimulator-RS detection and keybox discovery
+-  TeeKa / CustomMyKeymint / TrickyStore / TrickyStore OSS / TEESimulator / TEESimulator-RS detection and keybox discovery
 
 -  English + Simplified Chinese WebUI that follows the system language
 
@@ -158,10 +172,10 @@ Easiest first. Details in [docs/roadmap.md](https://github.com/Najip/RKP-Mfr-Aut
 
 ## Credits
 
-- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/ee7fdeddca54495cae2495d694d86aa166a59b05/archive/fix-rkp.sh)). This module grew from it.
+- [dlagia](https://github.com/dlagia): original idea and RKP manufacturer fix script ([`archive/fix-rkp.sh`](https://github.com/Najip/RKP-Mfr-Auto-Match/blob/34f096be26725df78ea9ea5d3836556c1b550681/archive/fix-rkp.sh)). This module grew from it.
 
-- [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint): the original Oh My Keymint, the preferred keystore module.
+- [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint): the original Oh My Keymint, which the recommended engine, TeeKa, is a fork of. RKP no longer pairs with the original itself.
 
-- [ITxiao6666/OhMyKeymint](https://github.com/ITxiao6666/OhMyKeymint): a fork of it, the setup this was first tested against; still supported.
+- [ITxiao6666/CustomMyKeymint](https://github.com/ITxiao6666/CustomMyKeymint): a fork of it, the setup this was first tested against; still supported.
 
 - [5ec1cff/TrickyStore](https://github.com/5ec1cff/TrickyStore), [beakthoven/TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS), [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator), [Enginex0/TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS): supported keystore providers.

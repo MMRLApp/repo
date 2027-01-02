@@ -240,7 +240,7 @@ when the WebUI opens, and can be switched off there.
 
 - **Discord:** @VD.Priv8 [https://discord.com/users/1296831918989639721](https://discord.com/users/1296831918989639721)
 
-- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#1462703a64667d622c5464793a7971)
+- **E-mail:** [[email&#160;protected]](/cdn-cgi/l/email-protection#0573612b75776c733d4575682b6860)
 
 - **XDA-Developers:** @VD171 [https://xdaforums.com/m/vd171.4699873/](https://xdaforums.com/m/vd171.4699873/)
 
